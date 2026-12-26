@@ -71,11 +71,11 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. Arrow
 - **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`; the history keeps up to 200 entries. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
 - **Save** `Ctrl+S`. Page files are written atomically, the manifest last. The status bar shows Saved and the time.
 - **Open project** `Ctrl+O`, then choose a folder containing `vostok.project.json`. Recent projects appear on the start screen; missing folders are disabled.
-- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. There is no auto-save or crash recovery yet.
+- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. Auto-save can be enabled under Settings (off by default): after a 1.5 s pause changes are written to the project. Crash recovery and local history are not implemented.
 
 ## 9. Settings, themes, language
 
-Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. Grid/snap changes apply to all open pages. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
+Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
 
 **Help → About** shows the current version and scope. **Documentation** opens this guide in the default browser.
 
