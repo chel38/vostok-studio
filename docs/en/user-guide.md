@@ -14,10 +14,10 @@ The milestone note on the start screen states the real scope of this build. Sett
 
 1. Choose **New project** (or `Ctrl+N`).
 2. Select the **parent** folder. Studio creates a subfolder named after the project inside it.
-3. Enter a name, for example `My launcher`, and choose **OK**. Invalid folder characters are replaced; reserved Windows device names receive a `_` prefix.
+3. Enter a name, for example `My launcher`, and choose **OK**. Then choose a template in the picker: **Blank project**, **Launcher starter** or **News and updates**. Cancelling the picker aborts creation. Invalid folder characters are replaced; reserved Windows device names receive a `_` prefix.
 4. If that project folder already exists and is non-empty, an error is shown. Existing files are never overwritten; choose another name or parent folder.
 
-The project starts with one page, `Home`, at 1280×720 with background `#151515`. On disk:
+The project starts with one page, `Home`, at 1280×720 with background `#151515`. **Blank project** leaves it empty; **Launcher starter** adds 10 editable items (panel, heading, Play button, nickname input, status, content/news panel, heading, text, updates button); **News and updates** adds 7 editable items (heading, intro, news card, headings, text, Read more button). Template placeholder text is English and ordinary elements can be edited or deleted. On disk:
 
 ```text
 My launcher/
