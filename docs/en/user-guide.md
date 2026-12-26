@@ -1,6 +1,6 @@
 # Vostok Studio — user guide (technical build)
 
-> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The Tools menu checks an SA-MP folder, queries a server, extracts archives and verifies file integrity. The code editor, game launch, downloads, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
+> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The Tools menu opens a single-file code editor for `src/Scripts.cs`, checks an SA-MP folder, queries a server, extracts archives and verifies file integrity. Hybrid editing, Live Preview, game launch, downloads, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
 
 ## 1. Launch and start screen
 
@@ -81,12 +81,16 @@ Under **Settings** switch **Dark/Light** theme and **Русский/English** in
 
 ## 10. Tools menu
 
-These commands work without an open project and do not change project files.
+Most commands work without an open project; the code editor requires an open project.
 
-1. **Check SA-MP folder…** Choose a folder containing GTA San Andreas and SA-MP. The report shows whether required `gta_sa.exe`, `samp.exe`, `samp.dll` and recommended `data\gta.dat`, `models\gta3.img` exist, metadata versions and the compatibility policy result (`0.3.7`/`0.3DL`). `Unverified` does not mean supported; game files are not copied or modified.
-2. **Query SA-MP server…** Enter `host:port`, for example `127.0.0.1:7777`. Studio sends one UDP info request and shows server name, players/max, ping, gamemode, language and password flag. IPv4 only, 5-second timeout. Network access is required; RCON and player lists are not supported yet.
-3. **Extract archive…** Choose a `.zip`, `.7z`, `.tar`, `.gz` or `.tgz` archive and a destination folder. Entries with unsafe paths, links, encryption, duplicate names or exceeded limits are rejected before writing; existing files are not overwritten, and files created during a failure are removed. This is local extraction only, not an internet download.
-4. **Verify file integrity…** Choose a Vostok.Integrity JSON manifest and a folder. Full SHA-256 verification runs and the report shows file count and failing paths. Automatic repair and backup are not triggered from this menu yet.
+1. **Code editor…** Open a project and choose this Tools command. A separate Monaco window opens `src/Scripts.cs`; if the file does not exist yet, a small starter template is created. This is user code and the visual editor does not overwrite it. After editing, Roslyn shows errors/warnings as squiggles and in the list at the bottom; double-clicking a row moves the caret there. **Analyze** runs the check immediately; **Save** or `Ctrl+S` atomically writes the file; closing with changes asks whether to save. The editor does not compile or execute code. Only one file, a separate window and diagnostics are supported so far; Roslyn completion, quick fixes and hybrid mode are not connected. The installed WebView2 Runtime is required; if it is missing, the status line shows an error. When the file is corrupt or contains an error, Roslyn shows diagnostics instead of hiding them.
+
+   ![Monaco code editor with Roslyn diagnostics](../images/code-editor-ru.png)
+
+2. **Check SA-MP folder…** Choose a folder containing GTA San Andreas and SA-MP. The report shows whether required `gta_sa.exe`, `samp.exe`, `samp.dll` and recommended `data\gta.dat`, `models\gta3.img` exist, metadata versions and the compatibility policy result (`0.3.7`/`0.3DL`). `Unverified` does not mean supported; game files are not copied or modified.
+3. **Query SA-MP server…** Enter `host:port`, for example `127.0.0.1:7777`. Studio sends one UDP info request and shows server name, players/max, ping, gamemode, language and password flag. IPv4 only, 5-second timeout. Network access is required; RCON and player lists are not supported yet.
+4. **Extract archive…** Choose a `.zip`, `.7z`, `.tar`, `.gz` or `.tgz` archive and a destination folder. Entries with unsafe paths, links, encryption, duplicate names or exceeded limits are rejected before writing; existing files are not overwritten, and files created during a failure are removed. This is local extraction only, not an internet download.
+5. **Verify file integrity…** Choose a Vostok.Integrity JSON manifest and a folder. Full SHA-256 verification runs and the report shows file count and failing paths. Automatic repair and backup are not triggered from this menu yet.
 
 ## 11. Troubleshooting
 

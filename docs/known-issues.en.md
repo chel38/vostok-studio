@@ -4,9 +4,9 @@ Current as of 2026-12-27. This is an early technical foundation; the first-relea
 
 ## Not implemented yet
 
-Code editor, Monaco/WebView2/Roslyn, hybrid mode, Live Preview, visual action editor, game launch, download UI, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updates, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK. Menu entries and rail sections for these are intentionally absent.
+Hybrid code editing, multi-file code workspace, Roslyn completion/hover/signature/quick-fix providers in the editor, Live Preview, visual action editor, game launch, download UI, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updates, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK. Menu entries and rail sections for these are intentionally absent.
 
-The **Tools** menu already provides: SA-MP folder inspection by file presence and metadata versions (without launching the game), an SA-MP UDP server info query, local ZIP/7z/TAR/GZIP extraction, and full SHA-256 verification of an integrity manifest. There is no game launch, no server/nick management UI, no player/rules query, no repair UI, no download UI or queue yet.
+The **Tools** menu already provides a first **Code editor** for one project-owned `src/Scripts.cs` in a separate window: local Monaco syntax highlighting in WebView2, Roslyn diagnostics with a list/double-click goto, Save/Ctrl+S and a dirty-close prompt. It requires the installed WebView2 Runtime (not bundled), is not a central multi-file editor, does not do hybrid editing and does not execute code. It also provides SA-MP folder inspection by file presence and metadata versions (without launching the game), an SA-MP UDP server info query, local ZIP/7z/TAR/GZIP extraction, and full SHA-256 verification of an integrity manifest. There is no game launch, no server/nick management UI, no player/rules query, no repair UI, no download UI or queue yet.
 
 ## Current editor limitations
 
