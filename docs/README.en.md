@@ -6,7 +6,9 @@ Early technical foundation, version label `0.1.0-dev`. No installer or public EX
 
 Implemented in the internal build and described by the user guide: create/open/save projects; recent projects; visual canvas with seven basic elements (Text, Heading, Button, Rectangle, Ellipse, Panel, Input field); palette search, drag-drop and double-click add; single and modifier multi-selection; move; rotated resize with eight handles; snapping to grid/page/objects with guides; zoom 10–400 %; undo/redo; copy/cut/paste/duplicate/delete; alignment/distribution; visibility and lock; rotation; inspector page/item properties; multi-page projects and tabs; dark/light themes; Russian/English interface; locally persisted settings and resizable/hideable panels.
 
-Not implemented yet: code editor, hybrid mode, Live Preview, visual actions, SA-MP/game adapters, downloads, archives, integrity checks, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updater, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK.
+The **Tools** menu provides four real operations: read-only SA-MP installation folder inspection; an SA-MP UDP server info query; local extraction of ZIP, 7z, TAR, GZIP and TAR.GZ archives with path/link/encryption/limit checks and no-overwrite policy; full SHA-256 verification of a Vostok.Integrity JSON manifest. Downloads, guided archive/manifest creation, automatic repair UI, game launch and server management UI are not present yet.
+
+Not implemented yet: code editor, hybrid mode, Live Preview, visual actions, download UI/queue, game launch, launch-argument handling, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updater, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK.
 
 See [Known issues](known-issues.en.md) for UI-specific limitations.
 

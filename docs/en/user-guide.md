@@ -1,6 +1,6 @@
 # Vostok Studio — user guide (technical build)
 
-> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The code editor, SA-MP, downloads, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
+> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The Tools menu checks an SA-MP folder, queries a server, extracts archives and verifies file integrity. The code editor, game launch, downloads, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
 
 ## 1. Launch and start screen
 
@@ -29,7 +29,7 @@ Page and item ids are stable and independent of display names.
 
 ## 3. Workspace
 
-- **Top strip**: custom title bar with minimise/maximise/close and menus `File`, `Edit`, `View`, `Project`, `Components`, `Help`.
+- **Top strip**: custom title bar with minimise/maximise/close and menus `File`, `Edit`, `View`, `Project`, `Components`, `Tools`, `Help`.
 - **Left rail**: Explorer, Components, Pages, Layers, Settings. Sections that are not implemented are not shown.
 - **Centre**: open-page tabs and the visual canvas, with `−`, percentage, `+` zoom buttons. Zoom also responds to `Ctrl` + mouse wheel within 10–400 %.
 - **Right**: Inspector.
@@ -79,7 +79,16 @@ Under **Settings** switch **Dark/Light** theme and **Русский/English** in
 
 **Help → About** shows the current version and scope. **Documentation** opens this guide in the default browser.
 
-## 10. Troubleshooting
+## 10. Tools menu
+
+These commands work without an open project and do not change project files.
+
+1. **Check SA-MP folder…** Choose a folder containing GTA San Andreas and SA-MP. The report shows whether required `gta_sa.exe`, `samp.exe`, `samp.dll` and recommended `data\gta.dat`, `models\gta3.img` exist, metadata versions and the compatibility policy result (`0.3.7`/`0.3DL`). `Unverified` does not mean supported; game files are not copied or modified.
+2. **Query SA-MP server…** Enter `host:port`, for example `127.0.0.1:7777`. Studio sends one UDP info request and shows server name, players/max, ping, gamemode, language and password flag. IPv4 only, 5-second timeout. Network access is required; RCON and player lists are not supported yet.
+3. **Extract archive…** Choose a `.zip`, `.7z`, `.tar`, `.gz` or `.tgz` archive and a destination folder. Entries with unsafe paths, links, encryption, duplicate names or exceeded limits are rejected before writing; existing files are not overwritten, and files created during a failure are removed. This is local extraction only, not an internet download.
+4. **Verify file integrity…** Choose a Vostok.Integrity JSON manifest and a folder. Full SHA-256 verification runs and the report shows file count and failing paths. Automatic repair and backup are not triggered from this menu yet.
+
+## 11. Troubleshooting
 
 | Symptom | Cause and action |
 |---|---|

@@ -4,7 +4,9 @@ Current as of 2026-12-27. This is an early technical foundation; the first-relea
 
 ## Not implemented yet
 
-Code editor, Monaco/WebView2/Roslyn, hybrid mode, Live Preview, visual action editor, SA-MP adapter and game launch, downloads, archives, integrity verification, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updates, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK. Menu entries and rail sections for these are intentionally absent.
+Code editor, Monaco/WebView2/Roslyn, hybrid mode, Live Preview, visual action editor, game launch, download UI, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updates, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK. Menu entries and rail sections for these are intentionally absent.
+
+The **Tools** menu already provides: SA-MP folder inspection by file presence and metadata versions (without launching the game), an SA-MP UDP server info query, local ZIP/7z/TAR/GZIP extraction, and full SHA-256 verification of an integrity manifest. There is no game launch, no server/nick management UI, no player/rules query, no repair UI, no download UI or queue yet.
 
 ## Current editor limitations
 
