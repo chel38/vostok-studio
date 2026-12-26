@@ -1,0 +1,42 @@
+name: "Проблема обновления / Update issue"
+description: "Проверка, загрузка, подпись, установка обновления или откат предыдущей версии."
+title: "[Update] "
+labels: ["type/update", "status/needs-triage", "priority/normal"]
+body:
+  - type: markdown
+    attributes:
+      value: "Система обновлений ещё не реализована в текущей технической основе. Заполняйте форму только для сборки, где обновление действительно доступно. / Updates are not implemented in the current foundation. File this only for a build where updating is actually available."
+  - type: input
+    id: versions
+    attributes:
+      label: "Текущая и целевая версии / Current and target version"
+      placeholder: "00.01.a8f39c21d7e4.0001 → 00.01.a8f39c21d7e4.0002"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "Этап / Stage"
+      options:
+        - "Проверка обновлений / Checking for updates"
+        - "Загрузка / Download"
+        - "Проверка подписи или контрольной суммы / Signature or checksum verification"
+        - "Установка / Installation"
+        - "Откат / Rollback"
+        - "Другое / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Что произошло / What happened"
+      description: "Опишите шаги, сообщение об ошибке и результат. Не отключайте антивирус и защиту Windows ради воспроизведения."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "В отчёте нет секретов, токенов и личных данных. / This report contains no secrets, tokens or personal data."
+          required: true

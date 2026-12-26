@@ -1,0 +1,71 @@
+name: public-boundary
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  boundary:
+    name: Check public repository boundary
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Reject source files, private material and secrets
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $tracked = @(& git ls-files)
+          if ($LASTEXITCODE -ne 0) { throw 'git ls-files failed.' }
+          $findings = [System.Collections.Generic.List[string]]::new()
+          $forbiddenExtensions = @('.cs', '.csproj', '.sln', '.slnx', '.props', '.targets', '.xaml', '.resx', '.pfx', '.p12', '.snk', '.key', '.pem')
+          $forbiddenPaths = @('^src/', '^tests/', '^\.agents/', '^eng/', '^docs/decisions/', '^docs/architecture/', '^artifacts/')
+          $secretPatterns = @(
+            '(?i)(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})',
+            '(?i)-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----',
+            '(?i)AKIA[0-9A-Z]{16}'
+          )
+          foreach ($path in $tracked) {
+            $extension = [IO.Path]::GetExtension($path).ToLowerInvariant()
+            if ($extension -in $forbiddenExtensions) { $findings.Add("${path}: forbidden file extension") }
+            foreach ($pattern in $forbiddenPaths) {
+              if ($path -match $pattern) { $findings.Add("${path}: private path is not allowed in the public repository") }
+            }
+            if ((Test-Path -LiteralPath $path -PathType Leaf) -and ((Get-Item -LiteralPath $path).Length -lt 2MB)) {
+              $text = Get-Content -Raw -LiteralPath $path -ErrorAction SilentlyContinue
+              if ($null -ne $text) {
+                foreach ($pattern in $secretPatterns) {
+                  if ([regex]::IsMatch($text, $pattern)) { $findings.Add("${path}: matched secret pattern"); break }
+                }
+              }
+            }
+          }
+          $required = @(
+            'README.md', 'README.ru.md', 'SECURITY.md', 'SUPPORT.md', 'CONTRIBUTING.md',
+            'docs/ru/user-guide.md', 'docs/en/user-guide.md', 'docs/known-issues.ru.md', 'docs/known-issues.en.md',
+            '.github/ISSUE_TEMPLATE/bug-report.yml',
+            '.github/ISSUE_TEMPLATE/feature-request.yml',
+            '.github/ISSUE_TEMPLATE/installation.yml',
+            '.github/ISSUE_TEMPLATE/build-launcher.yml',
+            '.github/ISSUE_TEMPLATE/update.yml',
+            '.github/ISSUE_TEMPLATE/documentation.yml',
+            '.github/ISSUE_TEMPLATE/compatibility.yml',
+            '.github/ISSUE_TEMPLATE/config.yml'
+          )
+          foreach ($path in $required) {
+            if ($path -notin $tracked) { $findings.Add("${path}: required public file is missing") }
+          }
+          if ($findings.Count -gt 0) {
+            $findings | ForEach-Object { Write-Output "::error::$_" }
+            throw "Public boundary check failed with $($findings.Count) finding(s)."
+          }
+          Write-Output "Public boundary OK: $($tracked.Count) tracked file(s)."

@@ -1,0 +1,24 @@
+# Known issues and limitations
+
+Current as of 2026-12-27. This is an early technical foundation; the first-release criteria are not met.
+
+## Not implemented yet
+
+Code editor, Monaco/WebView2/Roslyn, hybrid mode, Live Preview, visual action editor, SA-MP adapter and game launch, downloads, archives, integrity verification, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updates, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK. Menu entries and rail sections for these are intentionally absent.
+
+## Current editor limitations
+
+- Seven basic components. No grouping/nesting, responsive layout, comments, distance labels, complete style/state/animation model, resource manager, custom fonts or actions.
+- Resize handles are available only for one unlocked element; a multi-selection can be moved, aligned, distributed and copied. Handle cursors do not account for rotation.
+- Inspector commits on focus loss. Invalid input shows a red border without a detailed explanation. Unlock a locked item in Layers before editing its properties.
+- No auto-save, backup, local history or crash recovery. Each file write is atomic, but a multi-file save is not one transaction.
+- Panels can be resized, hidden and restored, not moved/docked. No custom themes, shortcut remapping, multiple workspaces, zoom-to-fit or pan tool.
+- No application icon. Native title-bar behaviour and palette drag-drop still need a manual desktop check: desktop automation access was not granted in the first session.
+
+## Installation and updates
+
+There is no public installer. Clean install, uninstall, update and rollback checks on real Windows have not been performed. No signing certificate or timestamp configuration exists; signed manifests and release checksums are not available.
+
+## Reporting
+
+Use the GitHub Issues forms. Include the build version from the status bar, reproduction steps, expected/actual result and Windows version. Do not attach secrets, tokens or personal data. Report vulnerabilities privately as described in [SECURITY.md](../SECURITY.md).

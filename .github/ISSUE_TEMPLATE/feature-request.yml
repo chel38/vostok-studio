@@ -1,0 +1,46 @@
+name: "Предложение функции / Feature request"
+description: "Предложение новой возможности или улучшения. / Suggest a new capability or improvement."
+title: "[Feature] "
+labels: ["type/feature", "status/needs-triage", "priority/normal"]
+body:
+  - type: markdown
+    attributes:
+      value: "Опишите задачу пользователя, а не только желаемую кнопку. / Describe the user's task, not only a desired button."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Какую задачу нужно решить? / What problem should this solve?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Предлагаемое поведение / Proposed behaviour"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Рассмотренные варианты / Alternatives considered"
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Область / Area"
+      options:
+        - "Visual editor / Визуальный редактор"
+        - "Code editor and SDK / Редактор кода и SDK"
+        - "SA-MP and game adapters / SA-MP и игровые адаптеры"
+        - "Build and installer / Сборка и установщик"
+        - "Documentation and onboarding / Документация и обучение"
+        - "Other / Другое"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "Я проверил(а), что это не дубликат существующего предложения. / I checked that this is not a duplicate."
+          required: true
+        - label: "Предложение не содержит секретов или личных данных. / This request contains no secrets or personal data."
+          required: true

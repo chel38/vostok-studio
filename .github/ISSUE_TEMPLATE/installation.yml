@@ -1,0 +1,41 @@
+name: "Проблема установки / Installation issue"
+description: "Установка, запуск после установки, ярлыки или деинсталлятор Vostok Studio. / Installing, starting after install, shortcuts or uninstalling Vostok Studio."
+title: "[Installation] "
+labels: ["type/installation", "status/needs-triage", "priority/normal"]
+body:
+  - type: markdown
+    attributes:
+      value: "Публичный установщик пока не выпущен. Если релиза ещё нет, уточните это в Discussions, а не создавайте отчёт об установке. / No public installer exists yet. If no release is available, ask in Discussions instead of filing an installation report."
+  - type: input
+    id: installer
+    attributes:
+      label: "Имя и версия установщика / Installer name and version"
+      placeholder: "VostokStudioSetup.exe, версия из Release"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Windows, разрядность, права / Windows, architecture, rights"
+      placeholder: "Windows 11 x64, обычный пользователь без администратора"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Шаги и результат / Steps and result"
+      description: "На каком этапе появилась ошибка? Приложите очищенный журнал установки без личных данных."
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: "Папка установки / Install folder"
+      description: "Можно указать только букву диска и наличие пробелов/кириллицы. / Disk letter and whether the path has spaces/Cyrillic is enough."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "В отчёте нет секретов, токенов и личных данных. / This report contains no secrets, tokens or personal data."
+          required: true

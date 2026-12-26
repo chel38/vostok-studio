@@ -1,0 +1,36 @@
+name: "Проблема совместимости / Compatibility issue"
+description: "Windows, DPI, несколько мониторов, шрифты, путь с пробелами/кириллицей, игровой клиент или среда выполнения."
+title: "[Compatibility] "
+labels: ["type/compatibility", "status/needs-triage", "priority/normal"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: "Версия Vostok Studio / Vostok Studio build"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Windows, DPI, мониторы / Windows, DPI, displays"
+      placeholder: "Windows 11 x64, 150 %, два монитора"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Условия и результат / Conditions and result"
+      description: "Опишите, что именно несовместимо. Не прикладывайте оригинальные файлы игры и личные данные."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Ожидаемое поведение / Expected behaviour"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "В отчёте нет секретов, токенов, личных данных и защищённых игровых файлов. / This report contains no secrets, tokens, personal data or restricted game files."
+          required: true

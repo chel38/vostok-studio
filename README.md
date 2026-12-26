@@ -1,0 +1,28 @@
+# Vostok Studio
+
+**Vostok Studio** is a Windows development environment for game launchers. Design custom interfaces, configure game file downloads, connect game servers, edit source code, and build ready-to-distribute installers in a single application. Author: **chel38**. Initial game platform: SA-MP.
+
+> **Development status.** Vostok Studio is at an early foundation stage. **No installer or public build is available yet.** The current internal build has a visual editor foundation: projects, canvas, selection, move/resize, snapping, layers, inspector, undo/redo, pages, dark/light themes and Russian/English UI. Code editing, SA-MP integration, download/integrity, installer generation and updates are not implemented yet. Only capabilities listed in the [current status](docs/README.en.md) are present.
+
+## Documentation
+
+- [Documentation index](docs/README.en.md) / [Документация на русском](docs/README.ru.md)
+- [User guide — English](docs/en/user-guide.md) / [Руководство пользователя — русский](docs/ru/user-guide.md)
+- [Known issues — English](docs/known-issues.en.md) / [Известные проблемы — русский](docs/known-issues.ru.md)
+
+Actual screenshots of the current interface:
+
+![Vostok Studio start screen](docs/images/studio-start-ru.png)
+
+![Vostok Studio editor with a sample composition](docs/images/studio-ru-dark.png)
+
+## Feedback
+
+- Use [GitHub Issues](https://github.com/chel38/vostok-studio/issues) and the provided forms for bugs, installation, build, update, documentation and compatibility reports.
+- Use [GitHub Discussions](https://github.com/chel38/vostok-studio/discussions) for questions and examples.
+- Report security issues privately as described in [SECURITY.md](SECURITY.md).
+- This public repository contains product documentation, screenshots, examples and release files only. The studio source code is private.
+
+## Language
+
+[Русская версия описания](README.ru.md)

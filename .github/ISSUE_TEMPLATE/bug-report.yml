@@ -1,0 +1,52 @@
+name: "Сообщение об ошибке / Bug report"
+description: "Ошибка в уже доступной функции Vostok Studio. / A defect in an available Vostok Studio feature."
+title: "[Bug] "
+labels: ["type/bug", "status/needs-triage", "priority/normal"]
+body:
+  - type: markdown
+    attributes:
+      value: "Пишите по-русски или по-английски. Не прикладывайте секреты, токены и личные данные. / Use Russian or English. Never attach secrets, tokens or personal data."
+  - type: input
+    id: build
+    attributes:
+      label: "Версия сборки / Build version"
+      description: "Строка «Сборка» из строки состояния или версия из GitHub Releases. / Build label from the status bar or release page."
+      placeholder: "0.1.0-dev или MM.mm.HASH.BBBB"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Шаги воспроизведения / Steps to reproduce"
+      placeholder: "1. Открыть…\n2. Нажать…\n3. Увидеть…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Ожидаемый результат / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Фактический результат / Actual result"
+      description: "Можно приложить очищенный текст ошибки или скриншот без личных данных. / Redacted error text or a privacy-safe screenshot is welcome."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Windows и окружение / Windows and environment"
+      placeholder: "Windows 11 x64, 24H2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "Я проверил(а) известные проблемы и не нашёл(ла) это описание. / I checked known issues and did not find this problem described."
+          required: true
+        - label: "В отчёте нет секретов, токенов и личных данных. / This report contains no secrets, tokens or personal data."
+          required: true

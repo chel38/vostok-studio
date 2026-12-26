@@ -1,0 +1,96 @@
+# Vostok Studio — user guide (technical build)
+
+> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The code editor, SA-MP, downloads, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
+
+## 1. Launch and start screen
+
+Start `Vostok.Studio.exe` from the build output (a developer can produce it with `eng/verify.ps1`; users will receive an installer in a later release). The start screen offers **New project**, **Open project** and recent projects.
+
+![Vostok Studio start screen](../images/studio-start-ru.png)
+
+The milestone note on the start screen states the real scope of this build. Settings are stored locally in `%LOCALAPPDATA%\Vostok Studio\settings.json`.
+
+## 2. Create a project
+
+1. Choose **New project** (or `Ctrl+N`).
+2. Select the **parent** folder. Studio creates a subfolder named after the project inside it.
+3. Enter a name, for example `My launcher`, and choose **OK**. Invalid folder characters are replaced; reserved Windows device names receive a `_` prefix.
+4. If that project folder already exists and is non-empty, an error is shown. Existing files are never overwritten; choose another name or parent folder.
+
+The project starts with one page, `Home`, at 1280×720 with background `#151515`. On disk:
+
+```text
+My launcher/
+  vostok.project.json
+  project/pages/page-<12hex>.json
+```
+
+Page and item ids are stable and independent of display names.
+
+## 3. Workspace
+
+- **Top strip**: custom title bar with minimise/maximise/close and menus `File`, `Edit`, `View`, `Project`, `Components`, `Help`.
+- **Left rail**: Explorer, Components, Pages, Layers, Settings. Sections that are not implemented are not shown.
+- **Centre**: open-page tabs and the visual canvas, with `−`, percentage, `+` zoom buttons. Zoom also responds to `Ctrl` + mouse wheel within 10–400 %.
+- **Right**: Inspector.
+- **Bottom**: Problems (N) and the status bar (project, active page, saved state, errors, zoom, mode, build version, message).
+
+![Editor with a sample composition](../images/studio-ru-dark.png)
+
+Drag the dividers to resize the left, right or bottom panel. Toggle visibility under **View**. **View → Reset panel layout** restores defaults. Panel sizes/visibility, theme, language and grid settings persist between runs.
+
+## 4. Add components
+
+1. Open **Components** from the left rail.
+2. Search by name or use the list: `Text`, `Heading`, `Button`, `Rectangle`, `Ellipse`, `Panel`, `Input field`.
+3. Add a component by dragging its row onto the canvas (the future item is centred on the drop point and snaps to the grid if enabled), by double-clicking the row (adds at page centre), or with the **Components** menu.
+
+New items are selected immediately. Rename them and edit their text in the Inspector.
+
+## 5. Select, move, resize and rotate
+
+- Click an element on the canvas or in **Layers** to select it. Hold `Ctrl` or `Shift` for multiple selection. The canvas toolbar shows the selected count. A multi-selection can be moved, aligned and distributed; resize handles appear only for a single unlocked element.
+- Drag selected items to move them. Edit → Cut/Copy/Paste/Duplicate/Delete operates on the selection; pasted/duplicated copies are offset by 16 design units.
+- Drag one of the eight yellow handles to resize. Minimum size is 8×8. Deltas for rotated items are converted into the item's local axes.
+- Edit **Rotation, °** in the Inspector to rotate around the element centre.
+- While moving, items snap to the grid, page and neighbour edges/centres and show dashed yellow guides. Configure **Show grid**, **Snap to grid**, **Snap to objects** and grid step (2–256) under **Settings → Canvas**.
+- In **Layers**, the lock button prevents moves/property edits; the eye button hides an element on the canvas while keeping it in the layer list. Unlock before editing. Layer order currently equals creation/document order; there are no move-up/down layer buttons yet.
+
+## 6. Inspector
+
+The Inspector always shows active page properties: name, background, width, height. With a selected element it adds name, multiline text; X, Y, width, height, rotation, opacity (0–1); background, text colour, font size, corner radius; border colour/thickness.
+
+Values commit on `Tab` or when focus leaves the field. Colours accept `Transparent`, `#RGB`, `#RRGGBB`, `#AARRGGBB`. Invalid input highlights the field red and is not saved. Locked items disable fields and show a hint. The remaining future property groups are not present until implemented.
+
+## 7. Pages and tabs
+
+Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. Arrow buttons reorder the selected page; the bin deletes it after confirmation. The last page cannot be deleted. Clicking a page in Explorer, Pages, or its tab activates it. The tab close button closes only the tab; the page can be opened again. The project remembers page order on save; unsaved pages show a yellow dot.
+
+## 8. Undo, redo and save
+
+- **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`; the history keeps up to 200 entries. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
+- **Save** `Ctrl+S`. Page files are written atomically, the manifest last. The status bar shows Saved and the time.
+- **Open project** `Ctrl+O`, then choose a folder containing `vostok.project.json`. Recent projects appear on the start screen; missing folders are disabled.
+- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. There is no auto-save or crash recovery yet.
+
+## 9. Settings, themes, language
+
+Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. Grid/snap changes apply to all open pages. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
+
+**Help → About** shows the current version and scope. **Documentation** opens this guide in the default browser.
+
+## 10. Troubleshooting
+
+| Symptom | Cause and action |
+|---|---|
+| Folder already exists and is not empty | Choose a different name or parent folder; existing files are protected. |
+| Inspector field turns red | The value failed validation (width ≤ 0, malformed colour, opacity outside 0–1, etc.). Correct it. |
+| Element cannot move or fields are disabled | Unlock it in Layers. |
+| Added element is not visible | Check the eye toggle, position and zoom/scroll; it may be hidden by an ancestor panel or outside the current view. |
+| Project fails to open | Missing/corrupt page, invalid structure or unsupported schema. The message lists code, path and issue. No automatic migration exists. |
+| Build/Run/Repository menus are missing | Those features are not implemented; non-working menu entries were intentionally not added. |
+
+## Related
+
+- [Known issues](../known-issues.en.md)
+- [Product description and status](../README.en.md)

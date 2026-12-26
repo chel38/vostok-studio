@@ -1,0 +1,19 @@
+# Vostok Studio documentation
+
+## Current status
+
+Early technical foundation, version label `0.1.0-dev`. No installer or public EXE release exists yet.
+
+Implemented in the internal build and described by the user guide: create/open/save projects; recent projects; visual canvas with seven basic elements (Text, Heading, Button, Rectangle, Ellipse, Panel, Input field); palette search, drag-drop and double-click add; single and modifier multi-selection; move; rotated resize with eight handles; snapping to grid/page/objects with guides; zoom 10–400 %; undo/redo; copy/cut/paste/duplicate/delete; alignment/distribution; visibility and lock; rotation; inspector page/item properties; multi-page projects and tabs; dark/light themes; Russian/English interface; locally persisted settings and resizable/hideable panels.
+
+Not implemented yet: code editor, hybrid mode, Live Preview, visual actions, SA-MP/game adapters, downloads, archives, integrity checks, data sources, Git, launcher compilation, installer editor/generator, uninstaller, updater, extensions, full template library, showcase launcher, interactive lessons, offline documentation viewer and public SDK.
+
+See [Known issues](known-issues.en.md) for UI-specific limitations.
+
+## Guides
+
+- [User guide — English](en/user-guide.md)
+- [User guide — Russian](ru/user-guide.md)
+- [Известные проблемы — русский](known-issues.ru.md)
+
+This public repository has no source code. Source, internal architecture and build configuration are kept private.

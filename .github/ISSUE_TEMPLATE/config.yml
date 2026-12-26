@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Вопросы и ответы / Questions and answers"
+    url: https://github.com/chel38/vostok-studio/discussions/categories/q-a
+    about: "Задайте вопрос о продукте, документации или текущем статусе. / Ask about the product, docs or current status."
+  - name: "Примеры и идеи / Show and tell and ideas"
+    url: https://github.com/chel38/vostok-studio/discussions
+    about: "Поделитесь примером или предложите идею для обсуждения. / Share an example or discuss an idea."
+  - name: "Безопасность / Security"
+    url: https://github.com/chel38/vostok-studio/security/advisories/new
+    about: "Сообщите об уязвимости приватно. / Report a vulnerability privately."

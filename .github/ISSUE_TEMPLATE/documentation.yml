@@ -1,0 +1,36 @@
+name: "Ошибка документации / Documentation issue"
+description: "Неточность, устаревший шаг, неработающая ссылка или неясное место в руководстве."
+title: "[Docs] "
+labels: ["type/documentation", "status/needs-triage", "priority/normal"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Файл или ссылка на страницу / File or page URL"
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: "Язык / Language"
+      placeholder: "Русский / English"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Что неверно или непонятно / What is wrong or unclear"
+      description: "Укажите фрагмент и фактическое поведение. Не прикладывайте токены и личные данные."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Предлагаемая формулировка / Suggested correction"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "Я проверил(а) страницу на актуальной версии сайта. / I checked the page on the current site."
+          required: true

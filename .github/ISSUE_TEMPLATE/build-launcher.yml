@@ -1,0 +1,41 @@
+name: "Проблема сборки лаунчера / Launcher build issue"
+description: "Ошибка сборки, экспорта исходников, установщика или архива результата, созданного в Vostok Studio."
+title: "[Launcher build] "
+labels: ["type/build", "status/needs-triage", "priority/normal"]
+body:
+  - type: markdown
+    attributes:
+      value: "Сборка лаунчеров ещё не реализована в текущей технической основе. Если функция недоступна в вашей сборке, это не ошибка сборки. / Launcher building is not implemented in the current foundation. If it is absent, that is not a build defect."
+  - type: input
+    id: build
+    attributes:
+      label: "Версия Vostok Studio / Vostok Studio build"
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: "Тип проекта и шаблон / Project type and template"
+      placeholder: "SA-MP, пустой проект"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Что делали и что произошло / Steps and actual result"
+      description: "Укажите этап сборки и очищенный фрагмент журнала. Не прикладывайте исходники, которые не хотите публиковать."
+    validations:
+      required: true
+  - type: textarea
+    id: accepted
+    attributes:
+      label: "Ожидаемый результат / Expected result"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Проверки / Checks"
+      options:
+        - label: "В отчёте нет секретов, токенов и личных данных. / This report contains no secrets, tokens or personal data."
+          required: true
