@@ -2,7 +2,7 @@
 
 **Vostok Studio** is a Windows development environment for game launchers. Design custom interfaces, configure game file downloads, connect game servers, edit source code, and build ready-to-distribute installers in a single application. Author: **chel38**. Initial game platform: SA-MP.
 
-> **Development status.** Vostok Studio is at an early foundation stage. **No installer or public build is available yet.** The current internal build has a visual editor foundation: projects, canvas, selection, move/resize, snapping, layers, inspector, undo/redo, pages, dark/light themes and Russian/English UI. Code editing, SA-MP integration, download/integrity, installer generation and updates are not implemented yet. Only capabilities listed in the [current status](docs/README.en.md) are present.
+> **Development status.** Vostok Studio is at an early foundation stage. **No installer or public build is available yet.** The current internal build has a visual editor foundation: projects, canvas, selection, move/resize, snapping, layers, inspector, undo/redo, pages, dark/light themes and Russian/English UI. Its Tools menu can check an SA-MP folder, query an SA-MP server over UDP, extract local ZIP/7z/TAR/GZIP archives and verify a Vostok integrity manifest (SHA-256). Code editing, game launch, downloads, launcher builds, installer generation and updates are not implemented yet. Only capabilities listed in the [current status](docs/README.en.md) are present.
 
 ## Documentation
 
