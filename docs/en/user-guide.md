@@ -71,7 +71,7 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. Arrow
 - **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`; the history keeps up to 200 entries. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
 - **Save** `Ctrl+S`. Page files are written atomically, the manifest last. The status bar shows Saved and the time.
 - **Open project** `Ctrl+O`, then choose a folder containing `vostok.project.json`. Recent projects appear on the start screen; missing folders are disabled.
-- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. Auto-save can be enabled under Settings (off by default): after a 1.5 s pause changes are written to the project. Crash recovery and local history are not implemented.
+- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. Auto-save can be enabled under Settings (off by default): after a 1.5 s pause changes are written to the project. In addition, Studio writes one local recovery snapshot 0.5 s after an edit; the next time the project is opened after a crash it asks whether to restore unsaved changes. Saving, declining recovery or a normal clean close removes the snapshot. Version history and automatic backups are still not implemented.
 
 ## 9. Settings, themes, language
 
