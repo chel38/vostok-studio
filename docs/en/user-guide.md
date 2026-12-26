@@ -1,6 +1,6 @@
 # Vostok Studio — user guide (technical build)
 
-> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The Tools menu opens a single-file code editor for `src/Scripts.cs`, checks an SA-MP folder, queries a server, extracts archives and verifies file integrity, and downloads one HTTPS file. Hybrid editing, quick fixes, Live Preview, game launch, download queue, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
+> Status: early technical build `0.1.0-dev`. There is no public EXE installer yet. This guide covers only features that actually work. The Tools menu opens a single-file code editor for `src/Scripts.cs`, checks an SA-MP folder, queries a server, extracts archives, verifies file integrity, repairs integrity from a chosen local source folder, and downloads one HTTPS file. Hybrid editing, quick fixes, Live Preview, game launch, download queue, installer build and updates are not connected. See [known issues](../known-issues.en.md) for the complete limitation list.
 
 ## 1. Launch and start screen
 
@@ -92,6 +92,7 @@ Most commands work without an open project; the code editor requires an open pro
 4. **Extract archive…** Choose a `.zip`, `.7z`, `.tar`, `.gz` or `.tgz` archive and a destination folder. Entries with unsafe paths, links, encryption, duplicate names or exceeded limits are rejected before writing; existing files are not overwritten, and files created during a failure are removed. This is local extraction only, not an internet download.
 5. **Verify file integrity…** Choose a Vostok.Integrity JSON manifest and a folder. Full SHA-256 verification runs and the report shows file count and failing paths. Automatic repair and backup are not triggered from this menu yet.
 6. **Download file…** Enter an absolute HTTPS URL, then an optional expected SHA-256 (leave empty for no hash verification) and choose the save path. The file downloads with resume support and length/hash verification; a result dialog appears at the end. There is no queue, progress window or cancel button; one file per command. An existing valid target can be reused without the network, and checksum failures remove staged data per the downloader rules.
+7. **Repair file integrity from folder…** Choose a JSON manifest, the target folder and a folder with verified source copies. Studio first runs full verification, then replaces only problem entries whose stream matches the expected size and SHA-256; the existing file is backed up first and the backup directory is shown in the result. Excluded files and user-preserved entries are never overwritten. Missing source copies leave the target unchanged. There is no automatic source discovery or download-based repair.
 
 ## 11. Troubleshooting
 
