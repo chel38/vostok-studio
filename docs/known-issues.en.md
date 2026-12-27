@@ -19,7 +19,7 @@ The **Tools** menu already provides a first **Code editor** for one project-owne
 
 ## Installation and updates
 
-There is no public installer. The development build reports `0.1.0-dev`; an extracted locally produced candidate bundle can display a version read from its unsigned `build-manifest.json` beside the executable (display only; no PE/file metadata embedding, signing or clean-machine verification). Clean install, uninstall, update and rollback checks on real Windows have not been performed. No signing certificate or timestamp configuration exists; signed manifests and release checksums are not available.
+There is no public installer. The development build reports `0.1.0-dev`; an extracted locally produced candidate bundle can display a version read from its unsigned `build-manifest.json` beside the executable; when produced by the internal build script it also carries the planned numeric `FileVersion`/`AssemblyVersion` and display version in assembly/PE metadata (unsigned values; no live candidate UI run, signing or clean-machine verification). Clean install, uninstall, update and rollback checks on real Windows have not been performed. No signing certificate or timestamp configuration exists; signed manifests and release checksums are not available.
 
 ## Reporting
 
