@@ -31,7 +31,7 @@ Page and item ids are stable and independent of display names.
 
 - **Top strip**: custom title bar with minimise/maximise/close and menus `File`, `Edit`, `View`, `Project`, `Components`, `Tools`, `Help`.
 - **Left rail**: Explorer, Components, Pages, Layers, Settings. Sections that are not implemented are not shown.
-- **Centre**: open-page tabs and the visual canvas, with `−`, percentage, `+` zoom buttons. Zoom also responds to `Ctrl` + mouse wheel within 10–400 %.
+- **Centre**: open-page tabs and the visual canvas, with `−`, percentage, `+` zoom buttons. Zoom also responds to `Ctrl` + mouse wheel within 10–400 %. New keyboard shortcuts `Ctrl+=` (zoom in), `Ctrl+-` (zoom out) and `Ctrl+0` (reset to 100%) are registered in the window and shown in the View menu; their bindings are smoke-checked but the keys were not pressed manually/automatically.
 - **Right**: Inspector.
 - **Bottom**: Problems (N) and the status bar (project, active page, saved state, errors, zoom, mode, build version, message).
 
