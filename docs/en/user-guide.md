@@ -49,7 +49,7 @@ New items are selected immediately. Rename them and edit their text in the Inspe
 
 ## 5. Select, move, resize and rotate
 
-- Click an element on the canvas or in **Layers** to select it. Hold `Ctrl` or `Shift` for multiple selection. The canvas toolbar shows the selected count. A multi-selection can be moved, aligned and distributed; resize handles appear only for a single unlocked element.
+- Click an element on the canvas or in **Layers** to select it. Hold `Ctrl` or `Shift` for multiple selection. **Edit → Select all** (`Ctrl+A` outside text fields) selects every item on the page; **Edit → Clear selection** (`Esc` when not moving/resizing) clears the selection. Selection changes are not undo steps. The canvas toolbar shows the selected count. A multi-selection can be moved, aligned and distributed; resize handles appear only for a single unlocked element. The new commands are smoke-invoked; the keyboard shortcuts were not manually checked.
 - Drag selected items to move them. Edit → Cut/Copy/Paste/Duplicate/Delete operates on the selection; pasted/duplicated copies are offset by 16 design units.
 - Drag one of the eight yellow handles to resize. Minimum size is 8×8. Deltas for rotated items are converted into the item's local axes.
 - Edit **Rotation, °** in the Inspector to rotate around the element centre.
