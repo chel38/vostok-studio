@@ -77,7 +77,7 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. Arrow
 
 Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
 
-**Help → About** shows the current version and scope. **Documentation** opens this guide in the default browser.
+**Help → About** shows the current version and scope. **Documentation** opens this guide in the default browser. The development build shows `0.1.0-dev`; in an extracted candidate archive with `build-manifest.json` beside the EXE, About shows the version computed from that manifest (the file is unsigned and PE/EXE metadata is not changed yet).
 
 ## 10. Tools menu
 
