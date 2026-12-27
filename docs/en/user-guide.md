@@ -58,7 +58,7 @@ New items are selected immediately. Rename them and edit their text in the Inspe
 
 ## 6. Inspector
 
-The Inspector always shows active page properties: name, background, width, height and a multiline **Page notes** field (plain text, up to 2000 characters; committed on focus loss and one undo step; saved with the page). Page notes are not canvas comments or rich text. With a selected element it adds name, multiline text; X, Y, width, height, rotation, opacity (0–1); background, text colour, font size, corner radius; border colour/thickness.
+The Inspector always shows active page properties: name, background, width, height and a multiline **Page notes** field (plain text, up to 2000 characters; committed on focus loss and one undo step; saved with the page). Page notes are not canvas comments or rich text. With a selected element it adds name, multiline text; X, Y, width, height, rotation, opacity (0–1); background, text colour, font size, corner radius; an **Italic** checkbox for the four text-bearing components (Text, Heading, Button, Input field; participates in normal undo); border colour/thickness. The Italic checkbox was not manually clicked and italic rendering is not pixel-asserted; the property JSON round-trip is tested.
 
 Values commit on `Tab` or when focus leaves the field. Colours accept `Transparent`, `#RGB`, `#RRGGBB`, `#AARRGGBB`. Invalid input highlights the field red and is not saved. Locked items disable fields and show a hint. The remaining future property groups are not present until implemented.
 
