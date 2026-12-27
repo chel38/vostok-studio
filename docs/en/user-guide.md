@@ -64,7 +64,7 @@ Values commit on `Tab` or when focus leaves the field. Colours accept `Transpare
 
 ## 7. Pages and tabs
 
-Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. Arrow buttons reorder the selected page; the bin deletes it after confirmation. The last page cannot be deleted. Clicking a page in Explorer, Pages, or its tab activates it. The tab close button closes only the tab; the page can be opened again. The project remembers page order on save; unsaved pages show a yellow dot.
+Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. **Project → Duplicate page** inserts a copy right after the active page with a `copy` suffix and fresh page/item identities, preserving all element positions and styles; repeated copies get numbers. Arrow buttons reorder the selected page; the bin deletes it after confirmation. The last page cannot be deleted. Clicking a page in Explorer, Pages, or its tab activates it. The tab close button closes only the tab; the page can be opened again. The project remembers page order on save; unsaved pages show a yellow dot.
 
 ## 8. Undo, redo and save
 
