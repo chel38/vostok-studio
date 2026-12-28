@@ -1,21 +1,21 @@
 # Vostok Studio
 
-[Документация на русском](README.ru.md)
+[English](README.en.md)
 
-A Windows editor for game launchers. Design the interface, set up page navigation, check SA-MP servers and prepare game files.
+Редактор игровых лаунчеров для Windows. В студии можно нарисовать интерфейс, настроить переходы между страницами, проверить сервер SA-MP и подготовить файлы игры.
 
-**Version 0.1.0-dev.** A public installer has yet to be released. The guides below introduce the interface and can be followed if you have a test build. Creating a finished executable and launching the game are currently unavailable.
+**Версия 0.1.0-dev.** Публичный установщик пока не выпущен. Инструкции ниже предназначены для знакомства с интерфейсом и работы при наличии тестовой сборки. Создание готового EXE и запуск игры ещё недоступны.
 
-![Launcher layout in the editor](docs/images/studio-en-light.png)
+![Макет лаунчера в редакторе](docs/images/studio-ru-dark.png)
 
-Development-build screenshot with the local path hidden.
+Снимок проверочной сборки. Локальный путь скрыт.
 
-## Getting started
+## Начать работу
 
-1. [First project](docs/en/getting-started.md) — create a page, add a button and save.
-2. [Practice course](docs/en/practice.md) — make three pages with navigation.
-3. [User guide](docs/en/user-guide.md) — components, styling, pages, templates and settings.
-4. [Files and servers](docs/en/tools.md) — SA-MP checks, downloads and archives.
-5. [Limitations and issues](docs/known-issues.en.md) — what is available in this version.
+1. [Первый проект](docs/ru/getting-started.md) — создать страницу, добавить кнопку и сохранить.
+2. [Практикум](docs/ru/practice.md) — сделать три страницы с переходами.
+3. [Руководство](docs/ru/user-guide.md) — компоненты, оформление, страницы, шаблоны и настройки.
+4. [Файлы и серверы](docs/ru/tools.md) — проверка SA-MP, загрузки и архивы.
+5. [Ограничения и ошибки](docs/known-issues.ru.md) — что доступно в этой версии.
 
-[Documentation index](docs/README.en.md) · [Releases](https://github.com/chel38/vostok-studio/releases) · [Support](SUPPORT.md)
+[Все разделы документации](docs/README.ru.md) · [Релизы](https://github.com/chel38/vostok-studio/releases) · [Помощь](SUPPORT.md)

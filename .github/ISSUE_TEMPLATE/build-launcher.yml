@@ -1,5 +1,5 @@
 name: "Проблема сборки лаунчера / Launcher build issue"
-description: "Ошибка сборки, экспорта исходников, установщика или архива результата, созданного в Vostok Studio."
+description: "Проблема создания готового лаунчера после появления функции сборки. / Problems creating a launcher once building becomes available."
 title: "[Launcher build] "
 labels: ["type/build", "status/needs-triage", "priority/normal"]
 body:
@@ -23,7 +23,7 @@ body:
     id: steps
     attributes:
       label: "Что делали и что произошло / Steps and actual result"
-      description: "Укажите этап сборки и очищенный фрагмент журнала. Не прикладывайте исходники, которые не хотите публиковать."
+      description: "Укажите действие, сообщение об ошибке и версию студии. / Include the action, error message and Studio version."
     validations:
       required: true
   - type: textarea
