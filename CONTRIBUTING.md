@@ -1,19 +1,17 @@
-# Contributing to the public repository
+# Как помочь / Contributing
 
-Thank you for helping improve the public Vostok Studio documentation, examples and feedback.
+## Документация и примеры
 
-## Issues and Discussions
-
-- Use the matching issue form. One report per issue; include steps, expected/actual result, Windows version and build version.
-- Use Discussions for usage questions and showing your work.
-- Do not post secrets, private server credentials or copyrighted game files.
-- Security reports go through GitHub private vulnerability reporting, not public issues.
+- Укажите страницу руководства и конкретный шаг, который нужно исправить.
+- Предлагайте изменения сразу на русском и английском языках.
+- Для снимков используйте реальную сборку; укажите версию и скройте личные пути, адреса и ключи.
+- Примеры макетов и советы по работе публикуйте в [Discussions](https://github.com/chel38/vostok-studio/discussions).
+- Для ошибок используйте [формы Issues](https://github.com/chel38/vostok-studio/issues/new/choose). Об уязвимостях сообщайте [приватно](SECURITY.md).
 
 ## Documentation and examples
 
-- Product documentation is bilingual: update both Russian and English pages when their meaning changes.
-- Screenshots must come from the real current interface. Do not edit them to show features that do not exist.
-- Code examples must be complete, self-contained and state which public SDK version they require. The SDK is not available yet, so examples for unimplemented APIs are not accepted.
-- Do not submit source files from the private studio, decompiled code, internal architecture notes or leaked material.
-
-This public repository accepts product docs, approved examples, issue templates and release files only. The studio source is maintained privately.
+- Identify the manual page and exact step that needs correction.
+- Submit Russian and English changes together.
+- Use screenshots from a real build, state its version and hide personal paths, addresses and keys.
+- Share layout examples and usage tips in [Discussions](https://github.com/chel38/vostok-studio/discussions).
+- Use [issue forms](https://github.com/chel38/vostok-studio/issues/new/choose) for bugs and [private reporting](SECURITY.md) for vulnerabilities.
