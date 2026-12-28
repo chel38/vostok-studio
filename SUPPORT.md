@@ -1,10 +1,15 @@
-# Support
+# Поддержка / Support
 
-Vostok Studio is in early development and there is no public installer yet.
+## Как получить помощь
 
-- **Questions and examples:** use [GitHub Discussions](https://github.com/chel38/vostok-studio/discussions), including the Q&A and Show and tell categories.
-- **Bugs and feature requests:** use the [issue forms](https://github.com/chel38/vostok-studio/issues/new/choose). Choose the form that matches the problem: bug, feature, installation, launcher build, update, documentation or compatibility.
-- **Security:** follow [SECURITY.md](SECURITY.md); do not post exploit details publicly.
-- Include your Windows version and the build version shown in the status bar or release notes. Do not include tokens, passwords or personal data.
+- [Руководство пользователя](docs/README.ru.md) — инструкции и типичные ошибки.
+- [Discussions](https://github.com/chel38/vostok-studio/discussions) — вопросы о работе в студии и примеры макетов.
+- [Сообщить об ошибке](https://github.com/chel38/vostok-studio/issues/new/choose) — выберите подходящую форму. Укажите версию Windows, версию студии из строки состояния, шаги, ожидаемый и фактический результат. Приложите снимок без личных данных, если он поможет.
+- [Уязвимость](SECURITY.md) — приватный отчёт.
 
-The public repository is for product documentation, examples, feedback and releases. Source code is not published here.
+## Getting help
+
+- [User manual](docs/README.en.md) — instructions and common issues.
+- [Discussions](https://github.com/chel38/vostok-studio/discussions) — usage questions and layout examples.
+- [Report an issue](https://github.com/chel38/vostok-studio/issues/new/choose) — choose a form. Include Windows and Studio versions (see the status bar), steps, expected and actual results. Attach a screenshot with personal details hidden if helpful.
+- [Vulnerabilities](SECURITY.md) — private reporting.

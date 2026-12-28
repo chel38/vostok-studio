@@ -1,18 +1,13 @@
-# Security policy
+# Безопасность / Security
 
-Vostok Studio is at an early foundation stage. There is no public installer, updater, game adapter or network client yet. Do not assume capabilities that are not listed in [current status](docs/README.en.md).
+## Сообщить об уязвимости
 
-## Reporting a vulnerability
+Откройте [Security → Report a vulnerability](https://github.com/chel38/vostok-studio/security/advisories/new). Укажите версию студии и Windows, шаги воспроизведения и возможные последствия. Для файла укажите название и SHA-256. Уберите токены, пароли и личные данные. Подробности уязвимости передавайте только через приватный отчёт.
 
-Please use **GitHub private vulnerability reporting** through the repository Security tab (Security → Report a vulnerability). Do not publish exploit details in a public issue or discussion. Include the affected build version, Windows version, reproduction steps and impact. Do not send tokens, passwords or unrelated personal data.
+Скачивайте файлы из доверенных источников. При экспорте очереди загрузок сохраняются полные ссылки, включая параметры доступа. Не публикуйте такие списки. При получении ошибки проверки файла используйте исходную копию с известной контрольной суммой. Публичный установщик пока недоступен.
 
-Security issues in downloadable release artifacts should include the file name and SHA-256. We will acknowledge the report in the GitHub advisory thread; no response-time guarantee is made.
+## Report a vulnerability
 
-## Current security-relevant behaviour
+Open [Security → Report a vulnerability](https://github.com/chel38/vostok-studio/security/advisories/new). Include Studio and Windows versions, reproduction steps and impact. For a file, include its name and SHA-256. Remove tokens, passwords and personal data. Share vulnerability details only through a private report.
 
-- The internal foundation build stores project files in user-selected folders and small settings in `%LOCALAPPDATA%\Vostok Studio`.
-- It has no telemetry, advertising, automatic network requests, updater or administrator-privilege request.
-- Help → Documentation opens a public GitHub page only when the user selects it.
-- Project input is structurally validated; writes are atomic per file. See the user guide and known issues for limitations.
-
-Never ask users to disable antivirus or add exclusions. Only use virus-scanning services that the user chooses explicitly; do not upload files automatically.
+Download from trusted sources. Exported download queues include full URLs and access parameters. Keep such lists private. If file verification fails, use a trusted copy with a known checksum. A public installer is currently unavailable.
