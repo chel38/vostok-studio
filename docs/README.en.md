@@ -1,6 +1,6 @@
 # Vostok Studio manual
 
-[Русский](README.ru.md) · [Home](../README.md)
+[Русский](README.ru.md) · [Home](../README.en.md)
 
 | Task | Guide |
 | --- | --- |

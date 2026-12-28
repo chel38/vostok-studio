@@ -28,7 +28,7 @@ body:
       label: "Область / Area"
       options:
         - "Visual editor / Визуальный редактор"
-        - "Code editor and SDK / Редактор кода и SDK"
+        - "Project management / Работа с проектами"
         - "SA-MP and game adapters / SA-MP и игровые адаптеры"
         - "Build and installer / Сборка и установщик"
         - "Documentation and onboarding / Документация и обучение"
