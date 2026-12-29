@@ -72,6 +72,39 @@ jobs:
           for path in required:
               if path not in tracked:
                   findings.append(f"{path}: required public file is missing")
+          # Every public help chapter has a Russian and an English counterpart.
+          docs = pathlib.Path("docs")
+          language_files = {
+              lang: {p.relative_to(docs / lang).as_posix() for p in (docs / lang).rglob("*.md")}
+              for lang in ("ru", "en")
+          }
+          for relative in sorted(language_files["ru"] ^ language_files["en"]):
+              findings.append(f"docs/{relative}: missing language counterpart")
+          for lang, other in (("ru", "en"), ("en", "ru")):
+              for relative in sorted(language_files[lang]):
+                  page = docs / lang / relative
+                  content = page.read_text(encoding="utf-8")
+                  author = "Автор проекта: chel38" if lang == "ru" else "Project author: chel38"
+                  if author not in content:
+                      findings.append(f"{page}: missing project author")
+                  if re.search(r"vostok-studio-source|C:\\Users\\|AGENTS\.md|\.codex/|CODEMAP\.md|STATE\.md|ROADMAP\.md", content, re.I):
+                      findings.append(f"{page}: private reference")
+                  fenced = False
+                  for line in content.splitlines():
+                      if line.lstrip().startswith(chr(96) * 3):
+                          fenced = not fenced
+                          continue
+                      if fenced:
+                          continue
+                      for target in re.findall(r"\[[^\]\n]*\]\(([^)\s]+)\)", line):
+                          if "://" in target or target.startswith("#"):
+                              continue
+                          resolved = (page.parent / target.split("#")[0]).resolve()
+                          if not resolved.is_relative_to(pathlib.Path.cwd()) or not resolved.exists():
+                              findings.append(f"{page}: missing or unsafe link {target}")
+          for lang in ("ru", "en"):
+              if "README.md" not in language_files[lang]:
+                  findings.append(f"docs/{lang}/README.md: missing Wiki index")
           if findings:
               for finding in findings:
                   print(f"::error::{finding}")
