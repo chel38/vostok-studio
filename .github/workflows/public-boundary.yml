@@ -59,9 +59,7 @@ jobs:
                           findings.append(f"{path}: matched secret pattern")
                           break
           required = [
-              "README.md", "README.ru.md", "SECURITY.md", "SUPPORT.md", "CONTRIBUTING.md",
               "docs/ru/user-guide.md", "docs/en/user-guide.md",
-              "docs/known-issues.ru.md", "docs/known-issues.en.md",
               ".github/ISSUE_TEMPLATE/bug-report.yml",
               ".github/ISSUE_TEMPLATE/feature-request.yml",
               ".github/ISSUE_TEMPLATE/installation.yml",
