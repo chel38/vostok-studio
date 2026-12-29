@@ -401,6 +401,7 @@ Details: [Launcher window](launcher-window.md).
 | Control | Purpose |
 |---|---|
 | Allow resizing | Enables or disables the indicated launcher window option. |
+| Start fullscreen (F11, Esc to exit) | Opens the launcher on the entire current monitor; F11 toggles the mode, Esc restores the window. |
 | Fit (enlarge and shrink) | Determines whether layout enlarges when the window grows. |
 | Shrink only (up to 100%) | Determines whether layout enlarges when the window grows. |
 | Use custom frame | Enables or disables the indicated launcher window option. |

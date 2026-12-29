@@ -14,7 +14,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
 | Gradients, opacity, borders, fonts, PNG | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
-| Window size and frame | 0.1.0-dev | Separate scenario checked; monitor tests pending | [Window](launcher-window.md) |
+| Window size, frame and fullscreen | 0.1.0-dev | Preview/EXE checked locally in RU/EN, including window restoration; final acceptance and physical checks pending | [Window](launcher-window.md) |
 | Checkboxes, sliders, local JSON/CSV and bindings | 0.1.0-dev | Training-data checks | [Data](data-sources.md) |
 | Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Development checks, not release | [Code](code-and-build.md) |
