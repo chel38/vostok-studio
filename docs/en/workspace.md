@@ -21,6 +21,8 @@ Project author: chel38. Version 0.1.0-dev, development build. [Русский](.
 4. Before deleting, check which buttons lead to it. Deleting is not the same as hiding.
 5. Open layers. The eye hides an object; the lock prevents moving it. Hidden layers are not deleted.
 
+Ctrl+Z undoes adding, duplicating, deleting and reordering pages, and Ctrl+Y repeats the action. These operations share a history with element edits. A restored page retains its identifiers and contents. A new edit clears the previous redo branch.
+
 ## Settings
 
 ![Studio settings](../images/settings-en.png)

@@ -11,7 +11,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
 | New Studio application design (glass, motion, gradients, forms, states and progress) | Future version | Separate planned stage; not claimed in the current build | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
-| Pages, layers, groups, grid, navigation | 0.1.0-dev | Present; acceptance pending | [From scratch](from-scratch.md) |
+| Pages, layers, groups, grid, navigation | 0.1.0-dev | Page lifecycle and structural Undo/Redo checked locally in RU/EN; final acceptance pending | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
 | Gradients, opacity, borders, fonts, PNG | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
 | Window size and frame | 0.1.0-dev | Separate scenario checked; monitor tests pending | [Window](launcher-window.md) |
