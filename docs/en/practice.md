@@ -1,8 +1,10 @@
 # Practice course: three launcher pages
 
-[Русский](../ru/practice.md) · [User guide](user-guide.md)
+See the [feature matrix](features.md) for Demo 2 and 0.1.0-dev availability. Development screenshots illustrate the interface.
 
-For build `0.1.0-dev`. Complete the exercises in a new practice project named `PracticeLauncher`, in a separate folder. You will create an editable layout with navigation between pages inside Studio. Executable launcher generation is pending. Check each result against the right-hand column.
+[Русский](../ru/practice.md) | [User guide](user-guide.md)
+
+For build `0.1.0-dev`. Complete the exercises in a new practice project named `PracticeLauncher`, in a separate folder. The exercises produce an editable layout with navigation between pages inside Studio. After saving, [build an EXE](code-and-build.md). Check each result against the right-hand column.
 
 ## Layout and navigation
 

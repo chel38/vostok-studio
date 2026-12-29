@@ -1,8 +1,10 @@
 # Files and servers
 
-[Русский](../ru/tools.md) · [All guides](../README.en.md)
+See the [feature matrix](features.md) for Demo 2 and 0.1.0-dev availability. Development screenshots illustrate the interface.
 
-Use a separate empty test folder and a server you are authorized to access. These tools operate independently of the layout.
+[Русский](../ru/tools.md) | [All guides](README.md)
+
+Use a separate empty test folder and a server with authorized access. These tools operate independently of the layout.
 
 ## SA-MP servers and nickname
 
@@ -17,12 +19,10 @@ Server window in build `0.1.0-dev`, English interface.
 ## Create and edit a queue
 
 1. To start with an empty list, choose **Tools → New download queue…** and select a destination folder.
-2. Enter your own HTTPS URL following the pattern `https://example.invalid/client.zip`. Optionally add a space and SHA-256. Click **Add** or **Replace** before changing rows or the edit will be lost. If disabled, check the URL, checksum and duplicate file names.
+2. Enter the desired HTTPS URL following the pattern `https://example.invalid/client.zip`. Optionally add a space and SHA-256. Click **Add** or **Replace** before changing rows or the edit will be lost. If disabled, check the URL, checksum and duplicate file names.
 3. Reorder the selected row using the arrows. Choose 1–4 concurrent downloads. Choose 1 to run in sequence.
 4. **Save list…** writes ordered URLs and checksums to TXT. URLs can contain access parameters. Keep such lists private. Comments and download progress are omitted.
-5. Click **Start downloads**. Other files continue if one fails. **Cancel** stops active and pending transfers. Completed files remain in the folder.
-
-## Other tools
+5. Click **Start downloads**. Other files continue if one fails. **Cancel** stops active and pending transfers. Completed files remain in the folder. To recover, reopen the queue for the same folder, review the list and click Start downloads.
 
 ## Other tools
 
@@ -34,9 +34,15 @@ Server window in build `0.1.0-dev`, English interface.
 6. **Verify file integrity…** Choose a JSON verification manifest and a folder. Full SHA-256 verification runs and the report shows file count and failing paths. Automatic repair and backup are not triggered from this menu yet.
 7. **Download file…** Enter an absolute HTTPS URL, then an optional expected SHA-256 (leave empty for no hash verification) and choose the save path. The file downloads with resume support and length/hash verification. A progress window shows received/total bytes, percent, speed, attempt and remaining time when the size is known, or received bytes, speed and attempt otherwise. **Cancel** or closing the window cancels the download: the `.part` data remains for a later resume, the destination is not committed and the status bar shows "Download cancelled". A result dialog appears after completion. For multiple files choose **New download queue…**. An existing valid target can be reused without the network, and checksum failures remove staged data per the downloader rules.
 8. **Download file list…** Choose a UTF-8 text file (`.txt`) and a destination folder. Put one absolute HTTPS URL on each non-empty line; append an optional expected SHA-256 (64 hex chars) after whitespace; lines starting with `#` are comments. Up to 50 URLs; file names are derived from URLs and duplicate names are rejected. Review the URLs in the queue window and click **Start downloads**. See “Create and edit a queue”.
-9. **Repair file integrity from folder…** Choose a JSON manifest, the target folder and a folder with verified source copies. Studio first runs full verification, then replaces only problem entries whose stream matches the expected size and SHA-256; the existing file is backed up first and the backup directory is shown in the result. Excluded files and user-preserved entries are never overwritten. Missing source copies leave the target unchanged. There is no automatic source discovery or download-based repair.
+9. **Repair file integrity from folder…** Choose a JSON manifest, the target folder and a folder with verified source copies. Studio first runs full verification, then replaces only problem entries whose stream matches the expected size and SHA-256; the existing file is backed up first and the backup directory is shown in the result. Excluded files and user-preserved entries are never overwritten. Missing source copies leave the target unchanged. Network repair is available as a separate tool. Select a trusted manifest with specified HTTPS sources and the target folder.
 
 
 ![Download queue window](../images/download-queue-en.png)
 
 `0.1.0-dev`, local path hidden. Addresses shown are examples.
+
+10. **Generate file manifest…** Choose a reference folder, enter an identifier and version, and save JSON outside the folder.
+11. **Repair files over HTTPS…** Choose a trusted manifest with source URLs and the target folder, then confirm the sources. A hash failure does not replace an existing file.
+
+12. **Launch SA-MP client…** Select the installed game, enter the endpoint and nickname, review compatibility and confirm launch. Real client validation remains pending.
+13. In Inspector, configure buttons with Download files, Repair files and Launch game. Confirm the action test to open the corresponding tool. External effects in the exported EXE require a configured host.

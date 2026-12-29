@@ -1,14 +1,16 @@
-# Your first project
+# First project
 
-[Русский](../ru/getting-started.md) · [All guides](../README.en.md)
+See the [feature matrix](features.md) for Demo 2 and 0.1.0-dev availability. Development screenshots illustrate the interface.
+
+[Русский](../ru/getting-started.md) | [All guides](README.md)
 
 ## 1. Start Studio
 
-You need a Vostok Studio test build and Windows x64. The public installer will be listed in [Releases](https://github.com/chel38/vostok-studio/releases) when released. If you already have a build, extract the entire folder and open `Vostok.Studio.exe`.
+[Demo 2](https://github.com/chel38/vostok-studio/releases/tag/demo-20261228-v2) is available for Windows x64. See [installation and first launch](installation.md).
 
-![Start screen with New project and Open project buttons](../images/studio-start-ru.png)
+![Early Studio start screen, Russian interface](../images/studio-start-ru.png)
 
-Start screen from an earlier Russian-language `0.1.0-dev` build. See [limitations](../known-issues.en.md) for current features.
+Start screen from an earlier Russian-language `0.1.0-dev` build. See [limitations](known-issues.md) for current features.
 
 ## 2. Create a project
 
@@ -23,17 +25,14 @@ Start screen from an earlier Russian-language `0.1.0-dev` build. See [limitation
 
 Explorer and pages on the left, canvas in the middle, Inspector on the right. `0.1.0-dev` screenshot with the local path hidden.
 
-```text
-┌──────────────────── Menu ────────────────────┐
-│ Pages and  │ Canvas: future │ Inspector:    │
-│ components │ launcher UI   │ item properties│
-│ Layers     │               │                │
-├────────────┴───────────────┴────────────────┤
-│ Problems, save status, zoom                 │
-└─────────────────────────────────────────────┘
-```
+| Area | Purpose |
+| --- | --- |
+| Left | Explorer, layers, components |
+| Center | Canvas |
+| Right | Inspector |
+| Bottom | Status, problems and zoom |
 
-The canvas is where you design the launcher screen. A component is a button, label or other object on it. The Inspector contains the selected object's properties.
+The canvas is where the launcher screen is designed. A component is a button, label or other object on it. The Inspector contains the selected object's properties.
 
 ## 4. Create a button
 
@@ -45,3 +44,8 @@ The canvas is where you design the launcher screen. A component is a button, lab
 6. Press Ctrl+S. Reopen using **Open project**, selecting the MyLauncher folder containing `vostok.project.json`. Check its text, color and position.
 
 The button is saved in the layout. Launching the game from it is currently unavailable. Next, [connect pages](practice.md).
+
+
+## Verify the first transition
+
+Add a second page. Select the button on the first page, set its action to Next page, then check the transition using Inspector. Save and reopen the project. The button and transition should persist. Next: [launcher from a template](template-first.md).
