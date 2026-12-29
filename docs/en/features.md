@@ -31,7 +31,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 
 | Stage | Accepted / total | Share |
 |---|---:|---:|
-| Foundation and control | 1 / 2 | 50% |
+| Foundation and control | 2 / 2 | 100% |
 | Workspace | 0 / 4 | 0% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
@@ -41,7 +41,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Advanced features | 0 / 3 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 1 / 49 | 2.0% |
+| Total | 2 / 49 | 4.1% |
 
 Latest recorded full local verification: 462 of 462 tests passed, builds had no errors or warnings, and basic window startup was checked. This does not replace full acceptance or mean a downloadable build exists.
 
