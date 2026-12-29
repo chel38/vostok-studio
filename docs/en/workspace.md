@@ -1,0 +1,44 @@
+# Workspace
+
+Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/workspace.md) | [Contents](README.md)
+
+![Editor](../images/studio-en-light.png)
+
+| Area | Purpose | Example |
+|---|---|---|
+| Top menu | Projects, editing, tools | File → Save |
+| Left rail | Switch sections | Open layers |
+| Page list | Launcher screens | Add Settings |
+| Canvas | Future window | Drag a button |
+| Inspector | Selected element properties | Change width |
+| Bottom panel | Code and messages | Check C# errors |
+
+## Project and pages
+
+1. Create a project and save with Ctrl+S.
+2. Add a page from the page list or Project menu.
+3. Select and style a page. Duplicating creates another page; verify its links.
+4. Before deleting, check which buttons lead to it. Deleting is not the same as hiding.
+5. Open layers. The eye hides an object; the lock prevents moving it. Hidden layers are not deleted.
+
+## Settings
+
+![Studio settings](../images/settings-en.png)
+
+Light and dark themes change the editor, not the finished launcher. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
+
+![Keyboard shortcuts](../images/keyboard-shortcuts.png)
+
+Shortcuts can be changed. Enter a preferred combination, apply it and check for conflicts. Restore defaults to reset combinations.
+
+## History and comments
+
+![Project history](../images/history-preview.png)
+
+Check the date and layout before restoring. Save a copy keeps the current state separately. A comment is a note on the canvas, not necessarily text shown to players. Add a note, open its marker, mark it resolved or delete it.
+
+## Help
+
+![Built-in help](../images/guide-formatted-ru.png)
+
+Open the guide from Help. Enter a search term and select Find next or Find previous. Tabs contain basic formatting, source text and practical exercises. The full Wiki is on GitHub.

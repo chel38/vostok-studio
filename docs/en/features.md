@@ -1,0 +1,48 @@
+# Features, versions and progress
+
+Project author: chel38. [Русский](../ru/features.md) | [Contents](README.md)
+
+## Reading the status
+
+No public build is available. All 0.1.0-dev rows refer to development. “Present” means a screen or action exists; “checked” means a separate local check, not a released feature. Pending acceptance is stated explicitly.
+
+| Feature | Version | State | Instructions |
+|---|---|---|---|
+| Editor window, Russian/English, themes, panels | 0.1.0-dev | Present; full acceptance pending | [Workspace](workspace.md) |
+| Create, open, save, copy, history | 0.1.0-dev | Present; full restore workflow pending | [First project](getting-started.md) |
+| Pages, layers, groups, grid, navigation | 0.1.0-dev | Present; acceptance pending | [From scratch](from-scratch.md) |
+| Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
+| Gradients, opacity, borders, fonts, PNG | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
+| Window size and frame | 0.1.0-dev | Separate scenario checked; monitor tests pending | [Window](launcher-window.md) |
+| Checkboxes, sliders, local JSON/CSV and bindings | 0.1.0-dev | Training-data checks | [Data](data-sources.md) |
+| Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
+| C# diagnostics and EXE build | 0.1.0-dev | Development checks, not release | [Code](code-and-build.md) |
+| Blueprint and C# hybrid | 0.1.0-dev | Graph, nodes and trace present; acceptance pending | [Blueprint](blueprint.md) |
+| Platform profiles and SA-MP | 0.1.0-dev | Fixture test, not verified live game | [Platforms](platforms.md) |
+| Server queries, archives, download and integrity | 0.1.0-dev | Tools present; acceptance pending | [Files and servers](tools.md) |
+| Liquid Glass, advanced vector, video and animation | Future version | Planned, not promised in this build | [Appearance](appearance.md) |
+| Built-in help and Wiki | 0.1.0-dev | Basic help and checked materials; full offline navigation pending | [Contents](README.md) |
+| Online installer, signatures, updates and removal | Future release | Separate verification pending | [Installation](installation.md) |
+| Real game client launch | Future release | Final acceptance pending | [Platforms](platforms.md) |
+
+## Required acceptance checks, 29 December 2026
+
+The figures are the share of fully accepted requirements in the new plan, not the percentage of code written. Zero means the full acceptance criteria are not yet proven. The visual editor, for example, already exists but its complete acceptance remains pending.
+
+| Stage | Accepted / total | Share |
+|---|---:|---:|
+| Foundation and control | 1 / 2 | 50% |
+| Workspace | 0 / 4 | 0% |
+| Visual editor | 0 / 14 | 0% |
+| Code, Blueprint, SDK | 0 / 5 | 0% |
+| Platforms and data | 0 / 5 | 0% |
+| Launcher build | 0 / 3 | 0% |
+| Studio distribution | 0 / 3 | 0% |
+| Advanced features | 0 / 3 | 0% |
+| Documentation | 0 / 4 | 0% |
+| Release | 0 / 6 | 0% |
+| Total | 1 / 49 | 2.0% |
+
+Latest recorded full local verification: 462 of 462 tests passed, builds had no errors or warnings, and basic window startup was checked. This does not replace full acceptance or mean a downloadable build exists.
+
+[Releases](https://github.com/chel38/vostok-studio/releases) | [Limitations](known-issues.md)

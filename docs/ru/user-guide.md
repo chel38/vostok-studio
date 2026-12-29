@@ -1,5 +1,7 @@
 # Руководство Vostok Studio
 
+Автор проекта: chel38. [Все разделы Wiki](https://github.com/chel38/vostok-studio/blob/main/docs/ru/README.md).
+
 Руководство для разрабатываемой версии 0.1.0-dev. Публичный установщик недоступен.
 
 [English](../en/user-guide.md)

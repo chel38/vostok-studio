@@ -1,5 +1,7 @@
 # Vostok Studio user guide
 
+Project author: chel38. [All Wiki chapters](https://github.com/chel38/vostok-studio/blob/main/docs/en/README.md).
+
 Guide for the development version 0.1.0-dev. The public installer is unavailable.
 
 [Русский](../ru/user-guide.md)
