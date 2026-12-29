@@ -1,22 +1,26 @@
 # Vostok Studio
 
-[Документация на русском](README.ru.md)
+[Русский](README.md)
 
-A Windows editor for game launchers. Design the interface, set up page navigation, check SA-MP servers and prepare game files.
+Vostok Studio is a game launcher editor for Windows. It is designed for game server owners and developers who need a launcher with their own interface and behavior.
 
-**Demo 2 is available for Windows x64.** See [installation](docs/en/installation.md) and [features and versions](docs/en/features.md).
+## Features
 
-![Launcher layout in the editor](docs/images/studio-en-light.png)
+- Create pages and arrange interfaces in the visual editor.
+- Customize components, images, colors, text and page transitions.
+- Prepare launcher projects, preview layouts and export executable files.
+- Configure platform profiles, server addresses and server data.
+- Verify file integrity, download and extract files.
+- Extend launcher behavior with C# and the SDK.
 
-Development-build screenshot with the local path hidden.
+Features are being expanded during development. Support for specific games and advanced workflows depends on the readiness of their platform modules.
 
-## Getting started
+## Project status
 
-1. [First project](docs/en/getting-started.md) — create a page, add a button and save.
-2. [Practice course](docs/en/practice.md) — make three pages with navigation.
-3. [User guide](docs/en/user-guide.md) — components, styling, pages, templates and settings.
-4. [Files and servers](docs/en/tools.md) — SA-MP checks, downloads and archives.
-5. [C# and building a launcher](docs/en/code-and-build.md) — produce an EXE and user script.
-6. [Limitations and issues](docs/en/known-issues.md) — what is available in this version.
+The studio is under development. The public installer is temporarily unavailable. New builds will be published in Releases after verification.
 
-[Documentation index](docs/en/README.md) · [Releases](https://github.com/chel38/vostok-studio/releases) · [Support](SUPPORT.md)
+## Feedback
+
+Report bugs and suggestions in [Issues](https://github.com/chel38/vostok-studio/issues). Bug reports should include the Windows and Studio versions, reproduction steps and expected behavior.
+
+Vostok Studio source code is not published. This repository provides product information and distribution of completed builds.

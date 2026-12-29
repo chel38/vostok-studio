@@ -1,10 +1,10 @@
 # Vostok Studio user guide
 
-See the [feature matrix](features.md) for Demo 2 and 0.1.0-dev availability. Development screenshots illustrate the interface.
+Guide for the development version 0.1.0-dev. The public installer is unavailable.
 
-[Русский](../ru/user-guide.md) | [First steps](getting-started.md)
+[Русский](../ru/user-guide.md)
 
-Version `0.1.0-dev`. Create a project using First steps. For templates and navigation, follow the [practice course](practice.md).
+Start with an empty project or a built-in template.
 
 
 ## 1. Workspace
@@ -32,7 +32,7 @@ Choose a starter layout when creating a project.
 | Profile and settings | Nickname and language fields |
 | Showcase launcher | Three pages: Home, Features and About |
 
-Template text and buttons are editable. Set navigation actions yourself. To reuse a layout, choose **Project → Save project as template…**. Use template export and import for sharing, and Update custom template pages to replace pages. See the [practice course](practice.md) for a step-by-step example.
+Template text and buttons are editable. Set navigation actions yourself. To reuse a layout, choose **Project → Save project as template…**. Use template export and import for sharing, and Update custom template pages to replace pages. See the practice course for a step-by-step example.
 
 ### Exchange templates and insert variables
 
@@ -64,7 +64,7 @@ Click a numbered pin to edit, toggle **Resolved** or delete. Click the count bes
 
 Select a button and set **On click** to the next, previous, first, last or home page. Next and previous wrap around at the ends. Home uses the project default. **Back in preview** returns to the last page left using a button. The preview remembers up to 100 transitions until the project is closed or reloaded. Switching tabs does not add a transition. Click **Test navigation** or Alt-click the canvas button to open the destination in Studio. A normal click selects the button. With a single button selected on the canvas, press Alt+Enter to preview its action. Choose **No action** to remove navigation. Setting changes support undo and redo. Page navigation can also be tested after building the launcher.
 
-![Test navigation in Inspector](../images/navigation-ru.png)
+
 
 Inspector detail, Russian interface, `0.1.0-dev`.
 
@@ -159,9 +159,9 @@ Studio retries a briefly blocked settings replacement. If the file stays locked,
 
 ## Progress bar
 
-Choose **Components → Progress bar**. Set a value from 0 to 100 and fill color in Inspector. Undo and redo are supported. Launcher scripts can set progress through `ILauncherProgress`. [Build and C#](code-and-build.md).
+Choose **Components → Progress bar**. Set a value from 0 to 100 and fill color in Inspector. Undo and redo are supported. Launcher scripts can set progress through `ILauncherProgress`. Build and C#.
 
-![Progress bar on the canvas](../images/progress-component-ru.png)
+
 
 Actual Russian-language workspace at 72%; the panel containing the local path is cropped out.
 
@@ -170,4 +170,4 @@ Actual Russian-language workspace at 72%; the panel containing the local path is
 **Help → User guide in app…** opens the offline manual with headings, lists and screenshots. Enter text in Find in guide and press Enter. F3 and Shift+F3 move between matches. Search switches to the source text. In Practice tasks, mark completed tasks; the counter lasts until the window closes. Open online opens the browser manual. The build version is in the status bar and About.
 
 
-[Files and servers](tools.md) | [Known issues](known-issues.md) | [C# and building](code-and-build.md)
+Files and servers | Known issues | C# and building
