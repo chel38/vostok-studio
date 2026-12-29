@@ -8,7 +8,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 
 | Feature | Version | State | Instructions |
 |---|---|---|---|
-| Editor window, Russian/English, themes, panels | 0.1.0-dev | Present; full acceptance pending | [Workspace](workspace.md) |
+| Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Present; full restore workflow pending | [First project](getting-started.md) |
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Present; acceptance pending | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
@@ -25,14 +25,14 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Online installer, signatures, updates and removal | Future release | Separate verification pending | [Installation](installation.md) |
 | Real game client launch | Future release | Final acceptance pending | [Platforms](platforms.md) |
 
-## Required acceptance checks, 29 December 2026
+## Required acceptance checks, 30 December 2026
 
 The figures are the share of fully accepted requirements in the new plan, not the percentage of code written. Zero means the full acceptance criteria are not yet proven. The visual editor, for example, already exists but its complete acceptance remains pending.
 
 | Stage | Accepted / total | Share |
 |---|---:|---:|
 | Foundation and control | 2 / 2 | 100% |
-| Workspace | 0 / 4 | 0% |
+| Workspace | 1 / 4 | 25% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
 | Platforms and data | 0 / 5 | 0% |
@@ -41,8 +41,8 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Advanced features | 0 / 3 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 2 / 49 | 4.1% |
+| Total | 3 / 49 | 6.1% |
 
-Latest recorded full local verification: 462 of 462 tests passed, builds had no errors or warnings, and basic window startup was checked. This does not replace full acceptance or mean a downloadable build exists.
+Latest full clean-build verification: 454 of 454 tests passed, without build errors or warnings. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
 
 [Releases](https://github.com/chel38/vostok-studio/releases) | [Limitations](known-issues.md)
