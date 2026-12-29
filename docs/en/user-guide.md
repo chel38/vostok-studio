@@ -97,7 +97,7 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. **Pro
 
 ## Undo, redo and save
 
-- **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`; the history keeps up to 200 entries. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
+- **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`. Project-wide history keeps up to 200 entries, including adding, duplicating, deleting and reordering pages and edits within pages. Undo and redo restore page order, identifiers and the active page. A new edit after undo clears the redo branch. Reopening the project starts a fresh history. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
 - **Save** `Ctrl+S`. Page files are written atomically, the manifest last. The status bar shows Saved and the time.
 - **Save a copy as…** File → Save a copy as… Choose a new empty folder (the current folder, a child of it, a non-empty folder or a file is rejected). The current state is written to the copy with the same project/page ids; Studio switches to that folder and adds it to recent projects. The original folder is not changed. No history entry is created in the new folder, the project name/id are unchanged, and there is no undo. Subsequent edits are saved in the copy. Copy external resources separately if needed in the new project.
 - If a page is edited during a save, the newer edit remains marked as unsaved. Save again or wait for auto-save. Closing waits for pending writes.

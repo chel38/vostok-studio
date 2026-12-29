@@ -11,7 +11,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
 | New Studio application design (glass, motion, gradients, forms, states and progress) | Future version | Separate planned stage; not claimed in the current build | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
-| Pages, layers, groups, grid, navigation | 0.1.0-dev | Present; acceptance pending | [From scratch](from-scratch.md) |
+| Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
 | Gradients, opacity, borders, fonts, PNG | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
 | Window size and frame | 0.1.0-dev | Separate scenario checked; monitor tests pending | [Window](launcher-window.md) |
@@ -33,7 +33,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Stage | Accepted / total | Share |
 |---|---:|---:|
 | Foundation and control | 2 / 2 | 100% |
-| Workspace | 2 / 4 | 50% |
+| Workspace | 3 / 4 | 75% |
 | Studio design | 0 / 8 | 0% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
@@ -43,7 +43,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Advanced features | 0 / 3 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 4 / 57 | 7.0% |
+| Total | 5 / 57 | 8.8% |
 
 Latest full clean-build verification: 454 of 454 tests passed, without build errors or warnings. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
 
