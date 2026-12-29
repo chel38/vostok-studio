@@ -1,8 +1,23 @@
-# User guide
+# Vostok Studio user guide
 
-[Русский](../ru/user-guide.md) · [First steps](getting-started.md)
+See the [feature matrix](features.md) for Demo 2 and 0.1.0-dev availability. Development screenshots illustrate the interface.
+
+[Русский](../ru/user-guide.md) | [First steps](getting-started.md)
 
 Version `0.1.0-dev`. Create a project using First steps. For templates and navigation, follow the [practice course](practice.md).
+
+
+## 1. Workspace
+
+![Studio start screen, Russian interface](../images/studio-start-ru.png)
+
+![Studio editor layout, Russian interface](../images/studio-ru-dark.png)
+
+Development build 0.1.0-dev. Pages and layers are on the left, canvas in the center, Inspector on the right.
+
+![SA-MP server profile](../images/server-profile-en.png)
+
+Actual English-language development build. Further screenshots and full tutorials are available on GitHub; built-in help renders a limited set of images and basic formatting.
 
 ## Project templates
 
@@ -19,10 +34,13 @@ Choose a starter layout when creating a project.
 
 Template text and buttons are editable. Set navigation actions yourself. To reuse a layout, choose **Project → Save project as template…**. Use template export and import for sharing, and Update custom template pages to replace pages. See the [practice course](practice.md) for a step-by-step example.
 
+### Exchange templates and insert variables
+
+Choose **Project → Template text editor…**, select a template, page and item, edit its text and confirm. To change geometry, create a project from a template, edit the layout and update its template pages. Export supports JSON and ZIP; ZIP holds a single template file up to 64 MiB. Import adds a new local template. Use `{{ProjectName}}`, `{{TemplateName}}`, `{{PageName}}` in template text, then confirm substitution when creating a project.
 ## Add components
 
 1. Open **Components** from the left rail.
-2. Search by name or use the list: `Text`, `Heading`, `Button`, `Rectangle`, `Ellipse`, `Panel`, `Input field`.
+2. Search by name or use the list: `Text`, `Heading`, `Button`, `Rectangle`, `Ellipse`, `Panel`, `Input field`, `Progress bar`.
 3. Add a component by dragging its row onto the canvas (the future item is centred on the drop point and snaps to the grid if enabled), by double-clicking the row (adds at page centre), or with the **Components** menu.
 
 New items are selected immediately. Rename them and edit their text in the Inspector.
@@ -44,7 +62,7 @@ Click a numbered pin to edit, toggle **Resolved** or delete. Click the count bes
 
 ## Inspector
 
-Select a button and set **On click** to the next, previous, first, last or home page. Next and previous wrap around at the ends. Home uses the project default. **Back in preview** returns to the last page you left using a button. The preview remembers up to 100 transitions until you close or reload the project. Switching tabs does not add a transition. Click **Test navigation** or Alt-click the canvas button to open the destination in Studio. A normal click selects the button. With a single button selected on the canvas, press Alt+Enter to preview its action. Choose **No action** to remove navigation. Setting changes support undo and redo. Testing is available only in the designer.
+Select a button and set **On click** to the next, previous, first, last or home page. Next and previous wrap around at the ends. Home uses the project default. **Back in preview** returns to the last page left using a button. The preview remembers up to 100 transitions until the project is closed or reloaded. Switching tabs does not add a transition. Click **Test navigation** or Alt-click the canvas button to open the destination in Studio. A normal click selects the button. With a single button selected on the canvas, press Alt+Enter to preview its action. Choose **No action** to remove navigation. Setting changes support undo and redo. Page navigation can also be tested after building the launcher.
 
 ![Test navigation in Inspector](../images/navigation-ru.png)
 
@@ -53,7 +71,7 @@ Inspector detail, Russian interface, `0.1.0-dev`.
 
 Under Appearance, click **Copy style** on one component, select another component in this project and click **Paste style**. This transfers fill, opacity, border and corner radius. Typography transfers between text-bearing components. Content, position and actions stay unchanged. Ctrl+Z reverses the paste in one step.
 
-Select a component and click **Choose PNG** under Appearance. Files up to 2 MiB and 512 × 512 pixels are supported. Studio saves the pixels in the page. Under **Image sizing**, choose **Cover (crop edges)** (default), **Fit entire image** to preserve proportions without cropping, or **Stretch** to fill both dimensions independently. You can move the source file after saving. Choose another PNG to replace it or click **Remove PNG** to restore the previous fill. Both support undo and redo. Paste and duplicate are disabled when copies would exceed the page budget of 4,194,304 pixels. Embedded images increase the size of projects, copies and history.
+Select a component and click **Choose PNG** under Appearance. Files up to 2 MiB and 512 × 512 pixels are supported. Studio saves the pixels in the page. Under **Image sizing**, choose **Cover (crop edges)** (default), **Fit entire image** to preserve proportions without cropping, or **Stretch** to fill both dimensions independently. The source file can be moved after saving. Choose another PNG to replace it or click **Remove PNG** to restore the previous fill. Both support undo and redo. Paste and duplicate are disabled when copies would exceed the page budget of 4,194,304 pixels. Embedded images increase the size of projects, copies and history.
 
 To reuse an image on other pages, select a component with a PNG and open **Project images**. Enter a name, click **Add fill**, then **Done**. Select another component, open the library, select a row and click **Apply**. Ctrl+Z undoes application on the page. Use ↑ and ↓ to reorder the selected entry, then click **Done**. Renaming or deleting an entry preserves placed copies. **Cancel** discards dialog edits. Save the project with Ctrl+S.
 
@@ -79,10 +97,10 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. **Pro
 
 - **Undo** `Ctrl+Z`; **Redo** `Ctrl+Y`; the history keeps up to 200 entries. A completed pointer move or resize is one history entry; `Esc` during a move/resize cancels it.
 - **Save** `Ctrl+S`. Page files are written atomically, the manifest last. The status bar shows Saved and the time.
-- **Save a copy as…** File → Save a copy as… Choose a new empty folder (the current folder, a child of it, a non-empty folder or a file is rejected). The current state is written to the copy with the same project/page ids; Studio switches to that folder and adds it to recent projects. The original folder is not changed. No history entry is created in the new folder, the project name/id are unchanged, and there is no undo. Subsequent edits are saved in the copy. Copy external resources separately if you need them in the new project.
-- If you edit a page during a save, the newer edit remains marked as unsaved. Save again or wait for auto-save. Closing waits for pending writes.
+- **Save a copy as…** File → Save a copy as… Choose a new empty folder (the current folder, a child of it, a non-empty folder or a file is rejected). The current state is written to the copy with the same project/page ids; Studio switches to that folder and adds it to recent projects. The original folder is not changed. No history entry is created in the new folder, the project name/id are unchanged, and there is no undo. Subsequent edits are saved in the copy. Copy external resources separately if needed in the new project.
+- If a page is edited during a save, the newer edit remains marked as unsaved. Save again or wait for auto-save. Closing waits for pending writes.
 - **Open project** `Ctrl+O`, then choose a folder containing `vostok.project.json`. Recent projects appear on the start screen; missing folders are disabled. Each recent entry has a small ✕ button to remove it from the list, and the Recent header has **Clear** (no confirmation). Both change only the recent list/settings and never delete project files; saving the settings is automatic.
-- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. Auto-save can be enabled under Settings (off by default): after a 1.5 s pause changes are written to the project. In addition, Studio writes one local recovery snapshot 0.5 s after an edit; the next time the project is opened after a crash it asks whether to restore unsaved changes. Saving, declining recovery or a normal clean close removes the snapshot. Before each project save, Studio appends the previously saved state to a local project history (10 snapshots per project by default). **Project → Project history…** lets you pick a snapshot and restore it; unsaved current changes first get the usual Save / Don't save / Cancel prompt. Restored data is marked unsaved. Review changes before restoring. Page markers indicate additions (+), removals (−) and edits (~). **Save a copy…** writes the selected manifest and pages to an empty folder while keeping the open project untouched. External files are excluded. Settings offers limits of 1, 5, 10, 20, 50 or 100 snapshots. The next save prunes older snapshots beyond the limit. Cancel or close the recovery dialog to leave the snapshot intact and stop opening the project. Saving a restored draft puts the previous disk version in history subject to the selected limit.
+- Closing a project or the app with unsaved changes asks Save / Don't save / Cancel. Auto-save can be enabled under Settings (off by default): after a 1.5 s pause changes are written to the project. In addition, Studio writes one local recovery snapshot 0.5 s after an edit; the next time the project is opened after a crash it asks whether to restore unsaved changes. Saving, declining recovery or a normal clean close removes the snapshot. Before each project save, Studio appends the previously saved state to a local project history (10 snapshots per project by default). **Project → Project history…** allows selecting and restoring a snapshot; unsaved current changes first get the usual Save / Don't save / Cancel prompt. Restored data is marked unsaved. Review changes before restoring. Page markers indicate additions (+), removals (−) and edits (~). **Save a copy…** writes the selected manifest and pages to an empty folder while keeping the open project untouched. External files are excluded. Settings offers limits of 1, 5, 10, 20, 50 or 100 snapshots. The next save prunes older snapshots beyond the limit. Cancel or close the recovery dialog to leave the snapshot intact and stop opening the project. Saving a restored draft puts the previous disk version in history subject to the selected limit.
 
 ## Settings, themes, language
 
@@ -139,8 +157,17 @@ Clearing the recent projects list persists across rapid settings edits. Project 
 
 Studio retries a briefly blocked settings replacement. If the file stays locked, the previous settings remain on disk and the status bar reports the error.
 
-## Help
+## Progress bar
 
-**Help → User guide in app…** opens the offline text guide. Enter a term and choose Find next or Find previous. Open the online version for images. The build version is in the status bar and About.
+Choose **Components → Progress bar**. Set a value from 0 to 100 and fill color in Inspector. Undo and redo are supported. Launcher scripts can set progress through `ILauncherProgress`. [Build and C#](code-and-build.md).
 
-[Files and servers](tools.md) · [Known issues](../known-issues.en.md)
+![Progress bar on the canvas](../images/progress-component-ru.png)
+
+Actual Russian-language workspace at 72%; the panel containing the local path is cropped out.
+
+## In-app help
+
+**Help → User guide in app…** opens the offline manual with headings, lists and screenshots. Enter text in Find in guide and press Enter. F3 and Shift+F3 move between matches. Search switches to the source text. In Practice tasks, mark completed tasks; the counter lasts until the window closes. Open online opens the browser manual. The build version is in the status bar and About.
+
+
+[Files and servers](tools.md) | [Known issues](known-issues.md) | [C# and building](code-and-build.md)
