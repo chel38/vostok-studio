@@ -140,6 +140,7 @@ Details: [Main window](workspace.md).
 | Violet | Changes editor styling, not launcher styling. |
 | Appearance | Opens the corresponding settings dialog. |
 | Keyboard shortcuts | Opens the corresponding settings dialog. |
+| Reduce motion | Disables short Studio transitions; the setting is saved. |
 | Auto-save changes after 1.5 s | Saves edits after about 1.5 seconds of inactivity. |
 | Show grid | Shows canvas guide lines. |
 | Snap to grid | Helps position an object precisely while dragging. |

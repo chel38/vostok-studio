@@ -118,7 +118,7 @@ Open a saved project and choose **Tools → Blueprint…**. Find and add a node,
 
 **Visual effects** in Settings enable a translucent gradient on the sidebar and a soft shadow. Turn them off for an opaque panel; the choice persists after restart. Windows high contrast or unavailable hardware rendering automatically uses the opaque fallback. This is layered WPF styling; it does not blur content behind the window.
 
-**Reduce motion** disables the short appearance transition of the bottom panel; the choice persists. The transition is also disabled when visual effects or Windows animations are off. It does not delay input.
+**Reduce motion** disables short transitions for scenes, panels, tabs, the drop-down list and status line; the choice persists. Transitions are also disabled when visual effects or Windows animations are off. Input is not delayed.
 
 Keyboard focus is outlined on the current document tab and selection list. In the appearance form, an invalid color shows an error message and disables Apply and Export until corrected.
 
