@@ -35,6 +35,12 @@ Light and dark themes change the editor, not the finished launcher. Accent butto
 
 ![Light theme without effects](../images/material-light-off-en.png)
 
+The document tab and selection list show a keyboard-focus outline. If a color in the appearance dialog is invalid, Studio displays an error and disables Apply and Export until it is corrected.
+
+![Appearance error in dark theme](../images/controls-invalid-dark-en.png)
+
+![Pressed button in light theme](../images/controls-pressed-light-en.png)
+
 ![Keyboard shortcuts](../images/keyboard-shortcuts.png)
 
 Shortcuts can be changed. Enter a preferred combination, apply it and check for conflicts. Restore defaults to reset combinations.
