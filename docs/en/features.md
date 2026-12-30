@@ -9,7 +9,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Feature | Version | State | Instructions |
 |---|---|---|---|
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
-| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette and shared controls accepted; scenes and 4 DIP buttons checked locally, CI pending | [Workspace](workspace.md) |
+| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette, shared controls, main screens and slightly rounded buttons accepted; remaining features in development | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
@@ -19,7 +19,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
 | Library of eight or more fully editable launcher designs with original backgrounds, pages, animations and working logic | Future version | Separate planned stage; beginner to advanced | [Templates](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Development checks, not release | [Code](code-and-build.md) |
-| Blueprint and C# hybrid | 0.1.0-dev | Editor, connections, saving, preview and export checked locally; CI and full acceptance pending | [Blueprint](blueprint.md) |
+| Blueprint and C# hybrid | 0.1.0-dev | Editor, connections, saving, preview and export checked; full logic acceptance pending | [Blueprint](blueprint.md) |
 | Platform profiles and SA-MP | 0.1.0-dev | Fixture test, not verified live game | [Platforms](platforms.md) |
 | Server queries, archives, download and integrity | 0.1.0-dev | Tools present; acceptance pending | [Files and servers](tools.md) |
 | Liquid Glass, advanced vector, video and animation | Future version | Planned, not promised in this build | [Appearance](appearance.md) |
@@ -35,7 +35,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 |---|---:|---:|
 | Foundation and control | 2 / 2 | 100% |
 | Workspace | 4 / 4 | 100% |
-| Studio design | 3 / 8 | 37.5% |
+| Studio design | 4 / 8 | 50% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
 | Platforms and data | 0 / 5 | 0% |
@@ -45,7 +45,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Ready-to-use launcher designs | 0 / 8 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 9 / 65 | 13.8% |
+| Total | 10 / 65 | 15.4% |
 
 Latest full clean-build verification: 454 of 454 tests passed, without build errors or warnings. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Sizes, frames, fullscreen, F11/Esc, movement and window restoration passed in Preview and exported EXE. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
 
