@@ -2,6 +2,10 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/workspace.md) | [Contents](README.md)
 
+Studio has its own title bar: its buttons minimize, maximize and restore, enter full screen and close the window. Drag the free title-bar area to move the window, use edges and corners to resize, and double-click the title bar to maximize. `F11` toggles Studio full screen and `Esc` exits it. Maximized mode leaves room for the taskbar; Studio asks before closing with unsaved changes. The generated launcher's window is configured separately.
+
+![Studio custom frame](../images/studio-frame-en.png)
+
 On startup Studio checks for two local libraries and built-in RU/EN help; the screen shows the component and the fraction of checks completed. An error identifies a missing component. The checks do not use the network or verify authenticity or updates.
 
 ![Studio local component checks](../images/startup-check-en.png)
