@@ -61,6 +61,8 @@ public sealed class ClickFeedback : ILauncherScript, ILauncherButtonHandler
 
 Returning `true` marks the event handled. To allow the configured action after the script, return `false`. Scripts are called in type-name order. Building does not execute scripts. When the EXE runs, the code has the current Windows account permissions. Run trusted source only.
 
+The code workspace follows Studio’s light or dark theme; changing themes does not modify the file text.
+
 ## Use the code editor
 
 | Task | Action |

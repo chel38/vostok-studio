@@ -2,6 +2,8 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
+**Verification status:** the Blueprint editor window is absent from the currently verified development base. The screen actions and screenshots below are not verified for that base; acceptance remains open.
+
 Blueprint is a diagram of actions. Instead of writing a long script, connect blocks (nodes) that perform individual actions.
 
 ![Blueprint editor](../images/blueprint-editor-ru.png)

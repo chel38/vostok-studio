@@ -53,7 +53,9 @@ Check the date and layout before restoring. Save a copy keeps the current state 
 
 ## Help
 
-![Built-in help](../images/guide-formatted-ru.png)
+![Studio help in dark theme](../images/guide-scene-dark-en.png)
+
+![Studio help in light theme](../images/guide-scene-light-en.png)
 
 Open the guide from Help. Enter a search term and select Find next or Find previous. Tabs contain basic formatting, source text and practical exercises. The full Wiki is on GitHub.
 

@@ -108,6 +108,8 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. **Pro
 
 Choose **Tools → Launcher window** to set the window size and frame. **Start fullscreen** opens the saved Preview and exported EXE on the entire current monitor. In either application, `F11` switches between windowed and fullscreen modes and `Esc` returns to windowed mode. Exiting fullscreen restores the previous position, size, frame and maximized state. Content follows the selected Fit or Shrink only scaling policy. Save the project before previewing or exporting.
 
+The Studio code editor follows the workspace light or dark theme; changing themes does not alter source files.
+
 ## Settings, themes, language
 
 **Visual effects** in Settings enable a translucent gradient on the sidebar and a soft shadow. Turn them off for an opaque panel; the choice persists after restart. Windows high contrast or unavailable hardware rendering automatically uses the opaque fallback. This is layered WPF styling; it does not blur content behind the window.
