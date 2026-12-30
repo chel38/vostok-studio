@@ -11,7 +11,9 @@ Start with an empty project or a built-in template.
 
 ## 1. Workspace
 
-Studio's main window has its own title bar: its buttons minimize, maximize and restore, enter full screen, and close the window. Drag the free title-bar area to move the window, or drag an edge or corner to resize it; double-click the title bar to maximize or restore. `F11` toggles Studio full screen and `Esc` exits it. A maximized window leaves room for the taskbar; full screen occupies the monitor. Studio asks what to do before closing with unsaved changes. These controls affect Studio itself, not the generated launcher's window.
+Right-click the canvas, a component, layer, project, page, tab or text field for its context menu. Existing commands apply to the selected object, and unavailable actions are disabled. On a keyboard-focusable object use Shift+F10 or the menu key, arrow keys and Esc. Right-clicking an item within a multi-selection preserves that selection.
+
+Studio's main window has its own title bar: its buttons minimize, maximize and restore, and close the window. Full screen is available from the View menu. Drag the free title-bar area to move the window, or drag an edge or corner to resize it; double-click the title bar to maximize or restore. `F11` toggles Studio full screen and `Esc` exits it. A maximized window leaves room for the taskbar; full screen occupies the monitor. Studio asks what to do before closing with unsaved changes. These controls affect Studio itself, not the generated launcher's window.
 
 At startup Studio shows the component being checked and the fraction of completed local checks: the presence of the Core and ProjectSystem libraries and built-in RU/EN help. A missing component produces an error. This is not an authenticity or update check and requires no network; updates belong to a separate development stage. Supported Windows taskbars also show this progress.
 
@@ -21,7 +23,7 @@ File downloads show actual bytes received; the indicator remains indeterminate i
 
 ![Studio editor layout, Russian interface](../images/studio-ru-dark.png)
 
-Development build 0.1.0-dev. Pages and layers are on the left, canvas in the center, Inspector on the right.
+Development build 0.1.0-dev. Pages and layers are on the left, canvas in the center, Inspector on the right. The + button beside the tabs creates and opens a page; creation supports undo and redo.
 
 ![SA-MP server profile](../images/server-profile-en.png)
 
@@ -133,6 +135,10 @@ Accent button text is chosen for contrast, and keyboard focus in shared controls
 Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. **Accent color** offers five fixed presets (Gold, Blue, Green, Orange, Violet), applied immediately to selections/buttons/active elements and saved locally. Hover over a swatch for its name. The selected color code appears below the swatches. For a custom color open **Settings → Appearance**. Use RGB sliders or enter #RRGGBB. Pick a font and an optional canvas surround color. Clear the background field to use the default. **Apply** saves the theme for this layout. **Import** previews a theme and **Export** writes the displayed values to `*.vostok-theme.json`. Cancel keeps the current appearance. The project page color stays unchanged. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. The **Last server** field stores one `host:port` (default `127.0.0.1:7777`, up to 300 chars) used to prefill the SA-MP server query; it is not used to launch the game and stores no nickname or password. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
 
 
+The code editor follows Studio language and theme. The right-click menu has its own readable background. Changing the language preserves unsaved text; C# syntax stays unchanged.
+
+![Code editor context menu in English](../images/editor-context-menu-light-en.png)
+
 ## Layer groups
 
 Ctrl-click or Shift-click multiple unlocked items on the canvas and choose **Edit → Group**. Add another item and group again to nest. Layers shows membership by number, such as [1.2] inside [1]. Numbers follow layer order.
@@ -193,7 +199,7 @@ Actual Russian-language workspace at 72%; the panel containing the local path is
 
 ## In-app help
 
-**Help → User guide in app…** opens the offline manual with headings, lists and screenshots. Enter text in Find in guide and press Enter. F3 and Shift+F3 move between matches. Search switches to the source text. In Practice tasks, mark completed tasks; the counter lasts until the window closes. Open online opens the browser manual. The build version is in the status bar and About.
+**Help → Documentation** opens the Wiki inside Studio. Search all articles above the contents. To search the current article, enter a query in Find in guide and press Enter; F3 and Shift+F3 move between matches. Search switches to Copyable text. Mark completed exercises in Practice tasks; the counter lasts until the window closes. Open online opens the browser manual. The Studio version is in the status bar and About.
 
 
 Files and servers | Known issues | C# and building

@@ -2,7 +2,7 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
-**Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; CI and full acceptance of every node remain pending.
+**Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; Not every node has been fully checked yet.
 
 Blueprint is a diagram of actions. Instead of writing a long script, connect blocks (nodes) that perform individual actions.
 
