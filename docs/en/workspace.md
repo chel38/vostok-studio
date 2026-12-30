@@ -27,7 +27,7 @@ Ctrl+Z undoes adding, duplicating, deleting and reordering pages, and Ctrl+Y rep
 
 ![Studio settings](../images/settings-en.png)
 
-Light and dark themes change the editor, not the finished launcher. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
+Light and dark themes change the editor, not the finished launcher. Accent button text is selected for contrast, and keyboard focus in shared controls has an outline. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
 
 ![Keyboard shortcuts](../images/keyboard-shortcuts.png)
 
@@ -44,3 +44,5 @@ Check the date and layout before restoring. Save a copy keeps the current state 
 ![Built-in help](../images/guide-formatted-ru.png)
 
 Open the guide from Help. Enter a search term and select Find next or Find previous. Tabs contain basic formatting, source text and practical exercises. The full Wiki is on GitHub.
+
+Development theme verification screenshots: ![Dark theme](../images/studio-theme-dark-en.png) ![Light theme](../images/studio-theme-light-en.png)
