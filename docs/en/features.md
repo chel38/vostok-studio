@@ -9,7 +9,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Feature | Version | State | Instructions |
 |---|---|---|---|
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
-| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette, shared controls, main screens and short transitions with reduced motion passed automated checks; hands-on checks and remaining features are pending | [Workspace](workspace.md) |
+| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette, shared controls, main screens, reduced motion and startup/operation progress passed automated checks; hands-on checks and remaining features are pending | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
@@ -40,7 +40,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 |---|---:|---:|
 | Foundation and control | 2 / 2 | 100% |
 | Workspace | 4 / 4 | 100% |
-| Studio design | 5 / 8 | 62.5% |
+| Studio design | 6 / 8 | 75% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
 | Platforms and data | 0 / 5 | 0% |
@@ -50,8 +50,8 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Ready-to-use launcher designs | 0 / 8 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 11 / 65 | 16.9% |
+| Total | 12 / 65 | 18.5% |
 
-Latest full clean-build verification: 455 of 455 tests passed, without build errors or warnings. Short transitions and reduced motion passed checks in RU/EN and both themes; the preference was restored on restart. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Sizes, frames, fullscreen, F11/Esc, movement and window restoration passed in Preview and exported EXE. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
+Latest full clean-build verification: 455 of 455 tests passed, without build errors or warnings. Startup, download and build progress, failure and cancellation passed checks in RU/EN and both themes; physical taskbar testing remains pending. Short transitions and reduced motion passed checks in RU/EN and both themes; the preference was restored on restart. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Sizes, frames, fullscreen, F11/Esc, movement and window restoration passed in Preview and exported EXE. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
 
 [Releases](https://github.com/chel38/vostok-studio/releases) | [Limitations](known-issues.md)

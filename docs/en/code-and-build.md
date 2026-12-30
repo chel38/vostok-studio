@@ -21,7 +21,7 @@ Save the layout and choose **File → Preview saved layout…**. A separate wind
 
 1. Install the .NET 10 SDK x64, version `10.0.405` or a later patch in the same `10.0.4xx` feature band. Running the application requires the .NET 10 Desktop Runtime.
 2. Create and save a layout. Configure page navigation.
-3. Choose **File → Build launcher…**. Select a new folder outside the project. Save C# changes when prompted.
+3. Choose **File → Build launcher…**. Select a new folder outside the project. Save C# changes when prompted. The window shows the current stage and number of completed stages; cancellation is available. Supported Windows taskbars reflect the fraction of stages completed, and errors appear with details.
 4. Click **Build** and wait for completion. `source` contains editable WPF code and `app` contains the application. Keep the entire `app` folder together.
 5. Run `app/Vostok.Launcher.exe` and test navigation. Choose a new output directory for subsequent builds.
 
