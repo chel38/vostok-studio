@@ -110,6 +110,8 @@ Choose **Tools → Launcher window** to set the window size and frame. **Start f
 
 ## Settings, themes, language
 
+**Visual effects** in Settings enable a translucent gradient on the sidebar and a soft shadow. Turn them off for an opaque panel; the choice persists after restart. Windows high contrast or unavailable hardware rendering automatically uses the opaque fallback. This is layered WPF styling; it does not blur content behind the window.
+
 Accent button text is chosen for contrast, and keyboard focus in shared controls has a visible outline.
 
 Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. **Accent color** offers five fixed presets (Gold, Blue, Green, Orange, Violet), applied immediately to selections/buttons/active elements and saved locally. Hover over a swatch for its name. The selected color code appears below the swatches. For a custom color open **Settings → Appearance**. Use RGB sliders or enter #RRGGBB. Pick a font and an optional canvas surround color. Clear the background field to use the default. **Apply** saves the theme for this layout. **Import** previews a theme and **Export** writes the displayed values to `*.vostok-theme.json`. Cancel keeps the current appearance. The project page color stays unchanged. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. The **Last server** field stores one `host:port` (default `127.0.0.1:7777`, up to 300 chars) used to prefill the SA-MP server query; it is not used to launch the game and stores no nickname or password. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.

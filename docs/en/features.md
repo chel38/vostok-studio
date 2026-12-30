@@ -9,7 +9,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Feature | Version | State | Instructions |
 |---|---|---|---|
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
-| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette, themes, contrast and focus passed automated acceptance; the rest of the stage is pending | [Workspace](workspace.md) |
+| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette and contrast accepted; translucent backing and effects switch checked locally, CI and remaining work pending | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |

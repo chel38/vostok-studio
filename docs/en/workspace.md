@@ -29,6 +29,12 @@ Ctrl+Z undoes adding, duplicating, deleting and reordering pages, and Ctrl+Y rep
 
 Light and dark themes change the editor, not the finished launcher. Accent button text is selected for contrast, and keyboard focus in shared controls has an outline. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
 
+**Visual effects** enable a translucent gradient backing and soft shadow on the sidebar. The choice persists after restart; Windows high contrast and unavailable hardware WPF rendering automatically use an opaque fallback. The backing does not blur content behind the window.
+
+![Dark theme with effects](../images/material-dark-en.png)
+
+![Light theme without effects](../images/material-light-off-en.png)
+
 ![Keyboard shortcuts](../images/keyboard-shortcuts.png)
 
 Shortcuts can be changed. Enter a preferred combination, apply it and check for conflicts. Restore defaults to reset combinations.
