@@ -2,6 +2,10 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/workspace.md) | [Contents](README.md)
 
+On startup Studio checks for two local libraries and built-in RU/EN help; the screen shows the component and the fraction of checks completed. An error identifies a missing component. The checks do not use the network or verify authenticity or updates.
+
+![Studio local component checks](../images/startup-check-en.png)
+
 ![Editor](../images/studio-en-light.png)
 
 | Area | Purpose | Example |

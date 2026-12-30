@@ -26,6 +26,8 @@ Server window in build `0.1.0-dev`, English interface.
 4. **Save list…** writes ordered URLs and checksums to TXT. URLs can contain access parameters. Keep such lists private. Comments and download progress are omitted.
 5. Click **Start downloads**. Other files continue if one fails. **Cancel** stops active and pending transfers. Completed files remain in the folder. To recover, reopen the queue for the same folder, review the list and click Start downloads.
 
+On supported Windows versions the taskbar shows actual progress for the current file or the number of finished items in a parallel queue. If file size is unknown, the indicator is indeterminate. The previous taskbar state is restored when the window closes.
+
 ## Other tools
 
 1. **Check SA-MP folder…** Choose a folder containing GTA San Andreas and SA-MP. The report shows whether required `gta_sa.exe`, `samp.exe`, `samp.dll` and recommended `data\gta.dat`, `models\gta3.img` exist, metadata versions and the compatibility policy result (`0.3.7`/`0.3DL`). `Unverified` does not mean supported; game files are not copied or modified.
