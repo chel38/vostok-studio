@@ -12,6 +12,7 @@ Details: [Main window](workspace.md).
 |---|---|
 | Minimize | Minimizes Studio. |
 | Maximize | Maximizes or restores Studio. |
+| Full screen | Fills the current monitor; F11 toggles it and Esc restores the previous state. |
 | Close | Closes the window; check unsaved edits first. |
 | File | Opens this command menu. |
 | File / New project… | Creates a project; choose its base and folder. |

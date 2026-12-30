@@ -11,6 +11,8 @@ Start with an empty project or a built-in template.
 
 ## 1. Workspace
 
+Studio's main window has its own title bar: its buttons minimize, maximize and restore, enter full screen, and close the window. Drag the free title-bar area to move the window, or drag an edge or corner to resize it; double-click the title bar to maximize or restore. `F11` toggles Studio full screen and `Esc` exits it. A maximized window leaves room for the taskbar; full screen occupies the monitor. Studio asks what to do before closing with unsaved changes. These controls affect Studio itself, not the generated launcher's window.
+
 At startup Studio shows the component being checked and the fraction of completed local checks: the presence of the Core and ProjectSystem libraries and built-in RU/EN help. A missing component produces an error. This is not an authenticity or update check and requires no network; updates belong to a separate development stage. Supported Windows taskbars also show this progress.
 
 File downloads show actual bytes received; the indicator remains indeterminate if the total size is unknown. Use Cancel to request cancellation. Launcher builds show completed stages, the current status and errors, rather than an estimated percentage of elapsed work; supported Windows taskbars also show operation progress.
