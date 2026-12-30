@@ -14,9 +14,10 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
 | Gradients, opacity, borders, fonts, PNG | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
-| Window size, frame and fullscreen | 0.1.0-dev | Preview/EXE checked locally in RU/EN, including window restoration; final acceptance and physical checks pending | [Window](launcher-window.md) |
+| Window size, frame and fullscreen | 0.1.0-dev | Automated acceptance passed in RU/EN Preview and EXE; hands-on checks pending | [Window](launcher-window.md) |
 | Checkboxes, sliders, local JSON/CSV and bindings | 0.1.0-dev | Training-data checks | [Data](data-sources.md) |
 | Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
+| Library of eight or more fully editable launcher designs with original backgrounds, pages, animations and working logic | Future version | Separate planned stage; beginner to advanced | [Templates](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Development checks, not release | [Code](code-and-build.md) |
 | Blueprint and C# hybrid | 0.1.0-dev | Graph, nodes and trace present; acceptance pending | [Blueprint](blueprint.md) |
 | Platform profiles and SA-MP | 0.1.0-dev | Fixture test, not verified live game | [Platforms](platforms.md) |
@@ -33,7 +34,7 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Stage | Accepted / total | Share |
 |---|---:|---:|
 | Foundation and control | 2 / 2 | 100% |
-| Workspace | 3 / 4 | 75% |
+| Workspace | 4 / 4 | 100% |
 | Studio design | 0 / 8 | 0% |
 | Visual editor | 0 / 14 | 0% |
 | Code, Blueprint, SDK | 0 / 5 | 0% |
@@ -41,10 +42,11 @@ The figures are the share of fully accepted requirements in the new plan, not th
 | Launcher build | 0 / 3 | 0% |
 | Studio distribution | 0 / 3 | 0% |
 | Advanced features | 0 / 3 | 0% |
+| Ready-to-use launcher designs | 0 / 8 | 0% |
 | Documentation | 0 / 4 | 0% |
 | Release | 0 / 6 | 0% |
-| Total | 5 / 57 | 8.8% |
+| Total | 6 / 65 | 9.2% |
 
-Latest full clean-build verification: 454 of 454 tests passed, without build errors or warnings. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
+Latest full clean-build verification: 454 of 454 tests passed, without build errors or warnings. Two launches with saved settings, menus and shortcuts in Russian and English passed automated checks. Project creation, reopening, copying, renaming, recent projects, history and recovery from a test snapshot passed in Russian and English. Sizes, frames, fullscreen, F11/Esc, movement and window restoration passed in Preview and exported EXE. Hands-on testing remains required before a stable release. This does not replace full acceptance or mean a downloadable build exists.
 
 [Releases](https://github.com/chel38/vostok-studio/releases) | [Limitations](known-issues.md)
