@@ -31,6 +31,8 @@ Light and dark themes change the editor, not the finished launcher. Accent butto
 
 **Visual effects** enable a translucent gradient backing and soft shadow on the sidebar. The choice persists after restart; Windows high contrast and unavailable hardware WPF rendering automatically use an opaque fallback. The backing does not blur content behind the window.
 
+**Reduce motion** disables short transitions for scenes, panels, tabs, the drop-down list and status line and persists after restart. Disabling visual effects or Windows animations also disables transitions; input is not delayed.
+
 ![Dark theme with effects](../images/material-dark-en.png)
 
 ![Light theme without effects](../images/material-light-off-en.png)
