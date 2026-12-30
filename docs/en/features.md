@@ -27,6 +27,11 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Online installer, signatures, updates and removal | Future release | Separate verification pending | [Installation](installation.md) |
 | Real game client launch | Future release | Final acceptance pending | [Platforms](platforms.md) |
 
+
+## Visual editor expansion (planned)
+
+These features are not part of the confirmed current build. Planned expansion includes a professional canvas and responsive layout, scrolling containers, custom composite components and frameless windows with custom controls, hover highlighting and outlines, configurable materials and typography, custom themes, asset library, individual component and page animations, dynamic news and lists, visual interactions and exported EXE validation. A separate Studio startup screen will show real component-check progress and check for updates only when enabled; a valid installation works offline.
+
 ## Required acceptance checks, 30 December 2026
 
 The figures are the share of fully accepted requirements in the new plan, not the percentage of code written. Zero means the full acceptance criteria are not yet proven. The visual editor, for example, already exists but its complete acceptance remains pending.
