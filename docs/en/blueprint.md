@@ -2,11 +2,11 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
-**Verification status:** the Blueprint editor window is absent from the currently verified development base. The screen actions and screenshots below are not verified for that base; acceptance remains open.
+**Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; CI and full acceptance of every node remain pending.
 
 Blueprint is a diagram of actions. Instead of writing a long script, connect blocks (nodes) that perform individual actions.
 
-![Blueprint editor](../images/blueprint-editor-ru.png)
+![Blueprint editor](../images/blueprint-dark-en.png)
 
 ## Editor controls
 
@@ -32,7 +32,7 @@ flowchart TD
     B -->|No| D["Show a message"]
 ```
 
-![Execution trace](../images/blueprint-trace-ru.png)
+![Execution trace](../images/blueprint-trace-dark-en.png)
 
 Inspect which node ran and where it failed. Close the trace, change the condition and repeat. Node color and position help navigate; inspect values as well as appearance.
 

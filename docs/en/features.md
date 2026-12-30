@@ -9,7 +9,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Feature | Version | State | Instructions |
 |---|---|---|---|
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
-| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette and shared controls accepted; some scenes checked locally, Blueprint screen absent from the verified base | [Workspace](workspace.md) |
+| New Studio application design (glass, motion, gradients, forms, states and progress) | 0.1.0-dev, in development | Palette and shared controls accepted; scenes and 4 DIP buttons checked locally, CI pending | [Workspace](workspace.md) |
 | Create, open, save, copy, history | 0.1.0-dev | Automated acceptance passed: creation, saving, history and recovery | [First project](getting-started.md) |
 | Pages, layers, groups, grid, navigation | 0.1.0-dev | Pages: automated acceptance passed, including Undo/Redo; layers, groups and navigation are checked separately | [From scratch](from-scratch.md) |
 | Text, heading, button, rectangle, ellipse, panel, progress, input, checkbox, slider | 0.1.0-dev | Present in editor | [Components](user-guide.md) |
@@ -19,7 +19,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
 | Library of eight or more fully editable launcher designs with original backgrounds, pages, animations and working logic | Future version | Separate planned stage; beginner to advanced | [Templates](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Development checks, not release | [Code](code-and-build.md) |
-| Blueprint and C# hybrid | 0.1.0-dev | Graph engine exists; the editor window is absent from the verified base and acceptance is pending | [Blueprint](blueprint.md) |
+| Blueprint and C# hybrid | 0.1.0-dev | Editor, connections, saving, preview and export checked locally; CI and full acceptance pending | [Blueprint](blueprint.md) |
 | Platform profiles and SA-MP | 0.1.0-dev | Fixture test, not verified live game | [Platforms](platforms.md) |
 | Server queries, archives, download and integrity | 0.1.0-dev | Tools present; acceptance pending | [Files and servers](tools.md) |
 | Liquid Glass, advanced vector, video and animation | Future version | Planned, not promised in this build | [Appearance](appearance.md) |

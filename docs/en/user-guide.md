@@ -110,6 +110,10 @@ Choose **Tools → Launcher window** to set the window size and frame. **Start f
 
 The Studio code editor follows the workspace light or dark theme; changing themes does not alter source files.
 
+## Blueprint
+
+Open a saved project and choose **Tools → Blueprint…**. Find and add a node, then connect compatible ports; right-click a port to disconnect it. **Save** applies the graph to the open project; save the project afterwards. **File → Blueprint preview…** previews the saved graph: F5 resumes execution and closing the preview opens the trace. Preview does not compile user C# or grant external effects. Full acceptance of every node and physical device is pending.
+
 ## Settings, themes, language
 
 **Visual effects** in Settings enable a translucent gradient on the sidebar and a soft shadow. Turn them off for an opaque panel; the choice persists after restart. Windows high contrast or unavailable hardware rendering automatically uses the opaque fallback. This is layered WPF styling; it does not blur content behind the window.
