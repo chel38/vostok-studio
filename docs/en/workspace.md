@@ -41,6 +41,10 @@ The document tab and selection list show a keyboard-focus outline. If a color in
 
 ![Pressed button in light theme](../images/controls-pressed-light-en.png)
 
+Studio buttons use subtle 4 DIP rounding; the created launcher’s components keep the styling specified in the project.
+
+![Pressed Studio button](../images/buttons-4dip-light-en.png)
+
 ![Keyboard shortcuts](../images/keyboard-shortcuts.png)
 
 Shortcuts can be changed. Enter a preferred combination, apply it and check for conflicts. Restore defaults to reset combinations.
@@ -53,7 +57,9 @@ Check the date and layout before restoring. Save a copy keeps the current state 
 
 ## Help
 
-![Built-in help](../images/guide-formatted-ru.png)
+![Studio help in dark theme](../images/guide-scene-dark-en.png)
+
+![Studio help in light theme](../images/guide-scene-light-en.png)
 
 Open the guide from Help. Enter a search term and select Find next or Find previous. Tabs contain basic formatting, source text and practical exercises. The full Wiki is on GitHub.
 
