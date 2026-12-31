@@ -12,7 +12,7 @@ Details: [Main window](workspace.md).
 |---|---|
 | Minimize | Minimizes Studio. |
 | Maximize | Maximizes or restores Studio. |
-| Full screen | Fills the current monitor; F11 toggles it and Esc restores the previous state. |
+| View / Full screen | Fills the current monitor; F11 toggles it and Esc restores the previous state. |
 | Close | Closes the window; check unsaved edits first. |
 | File | Opens this command menu. |
 | File / New project… | Creates a project; choose its base and folder. |
@@ -124,7 +124,7 @@ Details: [Main window](workspace.md).
 | Pages | Switches the active editor section. |
 | Layers | Switches the active editor section. |
 | Settings | Switches the active editor section. |
-| Add page | Adds a launcher screen. |
+| Add page / + beside tabs | Adds and opens a launcher screen. |
 | Delete page | Removes selection; check references and saving. |
 | Move page up | Changes page order, not appearance. |
 | Move page down | Changes page order, not appearance. |
@@ -142,6 +142,7 @@ Details: [Main window](workspace.md).
 | Appearance | Opens the corresponding settings dialog. |
 | Keyboard shortcuts | Opens the corresponding settings dialog. |
 | Reduce motion | Disables short Studio transitions; the setting is saved. |
+| Hover hints | Shows explanations; full names of shortened labels always remain available. |
 | Auto-save changes after 1.5 s | Saves edits after about 1.5 seconds of inactivity. |
 | Show grid | Shows canvas guide lines. |
 | Snap to grid | Helps position an object precisely while dragging. |
@@ -160,6 +161,7 @@ Details: [Start page](getting-started.md).
 |---|---|
 | New project | Creates a project; choose its base and folder. |
 | Open project | Opens a saved project. |
+| User guide | Opens the offline Wiki within Studio. |
 | Clear | Removes recent-list entries, not project files. |
 | Remove from recent | Removes recent-list entries, not project files. |
 | Recent project name | Opens the saved project. |
@@ -321,8 +323,10 @@ Details: [Inspector](appearance.md).
 | Copy style | Copies selected element styling. |
 | Paste style | Applies previously copied styling. |
 | Project images | Opens saved project images. |
-| Choose PNG | Chooses a PNG up to 512×512 and 2 MB for the fill. |
-| Remove PNG | Removes the selected element PNG fill. |
+| Choose image | Imports a fill image. 16 MiB, source up to 4096 pixels per side, stored up to 1024. |
+| Icon library | Select an icon, color, size, stroke and position. |
+| Project images | Import, search, groups, replacement and uses. |
+| Remove image | Removes the selected element PNG fill. |
 | Cover (crop edges) | Fills the area, cropping edges if needed. |
 | Fit entire image | Fits the whole image while preserving proportions. |
 | Solid | Sets a solid fill or gradient direction. |
@@ -561,7 +565,7 @@ Details: [Help](user-guide.md).
 | Find next | Moves to next or previous search match. |
 | Find previous | Moves to next or previous search match. |
 | Guide | Selects help view or exercises. |
-| Source text | Selects help view or exercises. |
+| Copyable text | Shows the article as plain text for search and copying. |
 | Practice tasks | Selects help view or exercises. |
 | Open online | Opens online documentation. |
 | Close | Closes the window; check unsaved edits first. |

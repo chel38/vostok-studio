@@ -65,3 +65,27 @@ public sealed class InputFeedback : ILauncherScript, ILauncherInputHandler
 For a slider, `change.SliderValue` contains the new number. Use `ILauncherInputState.GetToggleAsync`, `SetToggleAsync`, `GetSliderAsync` and `SetSliderAsync` to read or change current state. Programmatic updates refresh the control without a user callback. Rapid pending changes for one control may be coalesced. `ILauncherDataBindings.RefreshBindingsAsync` refreshes a page from a script and `GetBindingStatus` returns its component status.
 
 Dynamic lists, custom expressions and caching remain under development.
+## Input fields
+
+The Input field section controls mode (single line, multiple lines or password), border style, allowed characters, placeholder, left and right glyphs, placeholder/focus/error colors, padding, maximum length, mask and required status. The background may be solid, transparent, gradient or glass. Clear removes the current value. Password controls can reveal or hide characters; leaving the page clears the secret. It is not stored in the project or generic text state. Sending credentials to a sign-in service requires a separate secure integration.
+
+The mask 000-00 accepts digits at 0 and a literal dash. A stands for a letter and * for any printable character. Partial input is allowed while editing and completion is checked at the end. Nickname, digits and email provide preset character sets. Invalid input shows the chosen error color and message; rejected text is not sent to ordinary text state.
+
+![Different fields in the built EXE](../images/input-fields-runtime.png)
+
+## Shared page for menus and shells
+
+Create a separate page with the background, menu and shared elements. It must not be the home page. In the Inspector, open Master page and select it as the source. On regular pages enable the shared page and optionally inherit its background. Choose an existing top-level absolute-layout panel as a content slot, and place local objects inside it on the canvas. Shared elements appear read-only on the canvas; edit their source page to update all linked pages. Individual pages can override shared visibility, text, position and colors or reset to the original. The master itself is not a navigable launcher screen; common menu actions work on regular pages.
+
+![Master page editor (Russian UI)](../images/master-page-editor.png)
+
+![Home page](../images/master-page-home.png)
+
+![Second page with local text](../images/master-page-details.png)
+
+
+## News cards
+
+A list can automatically display site titles, descriptions, dates, approved images and links. [Connect the source](data-sources.md).
+
+![Cards in EXE](../images/news-launcher-updated-en.png)

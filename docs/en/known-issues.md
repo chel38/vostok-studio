@@ -26,6 +26,13 @@ Feature-specific status and version are listed in the [feature matrix](features.
 
 The editor has ten main component types including a progress bar. Rotation and groups have limitations: resize handles do not rotate, and all group members must be unlocked before resizing. In-app help contains basic Markdown formatting, images and search.
 
-A public installer is not available yet. See [installation and first launch](installation.md). Real game clients, updates and clean Windows still require acceptance testing.
+A public installer is not available yet. See [installation and first launch](installation.md). Real game clients, updates from an external server and clean Windows still require acceptance testing. Authored launcher setup is verified locally; Studio’s own installer has not been released.
 
 [Report a problem](https://github.com/chel38/vostok-studio/issues)
+
+### Video or sound does not open
+
+Test the file in Video and audio library. A filename extension does not guarantee that Windows has the required decoder. Try MP4 H.264 or WAV PCM. If a project file is damaged, import the original again and replace the asset. Do not disable Windows protection or install unknown codec packs.
+
+
+X-Ray samples 25 points, not a complete pixel map. Contrast is approximate. GPU counters are unavailable. The training RP project does not start a real game; fixture states and adapter do not grant external effects.

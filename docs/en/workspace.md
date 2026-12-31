@@ -2,7 +2,7 @@
 
 Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/workspace.md) | [Contents](README.md)
 
-Studio has its own title bar: its buttons minimize, maximize and restore, enter full screen and close the window. Drag the free title-bar area to move the window, use edges and corners to resize, and double-click the title bar to maximize. `F11` toggles Studio full screen and `Esc` exits it. Maximized mode leaves room for the taskbar; Studio asks before closing with unsaved changes. The generated launcher's window is configured separately.
+Studio has its own title bar: its buttons minimize, maximize and restore, and close the window. Full screen is available from the View menu. Drag the free title-bar area to move the window, use edges and corners to resize, and double-click the title bar to maximize. `F11` toggles Studio full screen and `Esc` exits it. Maximized mode leaves room for the taskbar; Studio asks before closing with unsaved changes. The generated launcher's window is configured separately.
 
 ![Studio custom frame](../images/studio-frame-en.png)
 
@@ -21,6 +21,12 @@ On startup Studio checks for two local libraries and built-in RU/EN help; the sc
 | Inspector | Selected element properties | Change width |
 | Bottom panel | Code and messages | Check C# errors |
 
+The + button beside the tabs creates and opens a page; creation supports undo and redo.
+
+Right-click the canvas, a component, layer, project, page, tab or text field for its context menu. Existing commands apply to the selected object, and unavailable actions are disabled. On a keyboard-focusable object use Shift+F10 or the menu key, arrow keys and Esc. Right-clicking an item within a multi-selection preserves that selection.
+
+![Canvas context menu in a development build](../images/studio-context-en.png)
+
 ## Project and pages
 
 1. Create a project and save with Ctrl+S.
@@ -37,7 +43,7 @@ Ctrl+Z undoes adding, duplicating, deleting and reordering pages, and Ctrl+Y rep
 
 Light and dark themes change the editor, not the finished launcher. Accent button text is selected for contrast, and keyboard focus in shared controls has an outline. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
 
-**Visual effects** enable a translucent gradient backing and soft shadow on the sidebar. The choice persists after restart; Windows high contrast and unavailable hardware WPF rendering automatically use an opaque fallback. The backing does not blur content behind the window.
+**Visual effects** enable translucent panel materials, a soft shadow and real blur of Studio’s decorative background layer. Text, the canvas, code and controls are not blurred; menus and dropdowns remain opaque. The Windows desktop behind the window is not blurred. The setting persists; high contrast and unsupported graphics automatically use the opaque fallback.
 
 **Reduce motion** disables short transitions for scenes, panels, tabs, the drop-down list and status line and persists after restart. Disabling visual effects or Windows animations also disables transitions; input is not delayed.
 
@@ -65,12 +71,112 @@ Shortcuts can be changed. Enter a preferred combination, apply it and check for 
 
 Check the date and layout before restoring. Save a copy keeps the current state separately. A comment is a note on the canvas, not necessarily text shown to players. Add a note, open its marker, mark it resolved or delete it.
 
+## Saved workspace layouts
+
+In Settings → Workspace layouts, save the current panel arrangement under a name, apply an earlier one or delete one you no longer need. Up to 20 layouts are supported. For debugging, widen the Inspector; for designing, leave more room for the canvas.
+
+Studio panel scale offers 80%–125% and changes panel content without changing the size or zoom of the launcher being created. Reset layout restores default sizes and 100%; saved layouts are not deleted.
+
+![Example of an applied workspace layout](../images/named-layout-applied.png)
+
+
+### Moving panels
+
+Open View → Move panel and choose Navigation, Properties or Project checks. Select Left, Right, Top, Bottom or Original position. Panels in the same position share tabs. Drag the divider to resize the group. Reset layout returns to the original arrangement.
+
+To move a panel with the mouse, first dock it using the menu. Drag its tab header towards another edge of the workspace: the highlight shows the new position. Drop it on another tab to change the order. The tab context menu collapses the group, reorders tabs or opens the panel as a floating window. Expand group restores its contents without changing its saved size. Floating panels remember their size and position. If a monitor is disconnected, the window moves to a reachable area.
+
+In View → Panel scale, choose a separate scale for Navigation, Properties or Project checks. Use workspace scale restores the shared setting. The size and zoom of the launcher being created stay unchanged.
+
+
+### Windows and confirmations
+
+Studio windows share the same frame. The close button closes the current window; resizable windows also support maximize and restore. When closing a modified project, the confirmation offers Save, Discard changes and Cancel. Closing the confirmation does not discard unsaved work. The Windows file and folder pickers retain their system appearance.
+
+When the window becomes smaller, panels keep their own scrolling. Input fields retain readable dimensions; long labels are shortened neatly when space is limited. The canvas zoom does not change.
+
+![Narrow window, dark theme](../images/spacing-narrow-en-dark.png)
+
+![Narrow window, light theme](../images/spacing-narrow-en-light.png)
+
+### Hover hints
+
+Point to a button, field or menu item to read its explanation. When an action is unavailable, the hint explains what to do first. If a label does not fit in the panel, point to it to read the full name.
+
+In Settings, clear **Hover hints** to hide ordinary explanations. Full names of shortened labels remain available. In the code editor this option turns off hover popups; code completion and error checks remain available. The setting is remembered after Studio closes.
+
+![Hover hints switch in Settings](../images/studio-hints-en.png)
+
+The User guide button on the start screen opens the built-in reference. The start screen describes available actions; Studio’s own installer and automatic updates are not part of the verified release yet.
+
+## Component catalog
+
+Open Components on the left. Available elements are grouped into text, controls, input fields, shapes and lines, images, containers, and data and progress. Expand a group or search using Russian or English names and purposes, such as download. The star adds an element to Favorites. Choose All, Favorites or Recent above the list. Collapsed groups and favorites are saved on this computer rather than in the project. Double-click an element or drag it to the canvas. For an image, choose a file in its image properties.
+
+![Component catalog and favorites](../images/component-palette-en.png)
+
+## My components
+
+1. Select one component or a complete group on the canvas.
+2. In My components, choose Save selection as block and enter its name.
+3. Select a saved block and click Add to canvas. Edit copies with the usual tools.
+4. Select a complete linked instance and choose Update original to propagate values that other copies have not overridden.
+5. Create variant saves another appearance of the same parts. Select it and choose Apply variant on a linked instance.
+6. Reset local changes restores the selected variant's defaults. Detach from original makes the instance independent.
+
+A .vcomponent file stores the block appearance and variants. Use system fonts or embedded images and remove project-specific data source links before exporting a portable block. Blocks retain supported shapes, images, properties, text and ordinary actions, but not user scripts or Blueprint connections. Configure these separately in the project. Library links are editor-only; a built launcher receives the resolved appearance.
+
+![Reusable blocks and variants](../images/reusable-components-en.png)
+
 ## Help
 
 ![Studio help in dark theme](../images/guide-scene-dark-en.png)
 
 ![Studio help in light theme](../images/guide-scene-light-en.png)
 
-Open the guide from Help. Enter a search term and select Find next or Find previous. Tabs contain basic formatting, source text and practical exercises. The full Wiki is on GitHub.
+Help → Documentation opens the offline Wiki inside Studio. The sidebar lists all 20 articles in the selected language, including installation, first projects, layout, components, Blueprint, C#, SDK and other tools. Search above the list looks through all articles. Follow internal links and use Back and Forward to return to earlier articles. Tables, code examples and actual screenshots are displayed in each article. A separate button opens the web version if needed.
 
-Development theme verification screenshots: ![Dark theme](../images/studio-theme-dark-en.png) ![Light theme](../images/studio-theme-light-en.png)
+Theme examples: ![Dark theme](../images/studio-theme-dark-en.png) ![Light theme](../images/studio-theme-light-en.png)
+
+## Grid and multi-page workspace
+
+The grid button opens the grid editor. X and Y steps can differ; choose minor and major lines, dots, colors, thickness, opacity, origin and snap distance. The dialog offers a live sample and named presets. Changing the grid does not move existing objects; snapping applies to future moves and resizing.
+
+![Grid editor](../images/grid-editor-en.png)
+
+Select **All pages** above the canvas. Wheel zoom follows the pointer; middle mouse or Space with the mouse pans. Drag a page header to reposition the frame. Origins are saved to the project, not the launcher. Fit all and Fit selected page change the view; click the minimap to navigate. Rulers show world coordinates and Measure shows horizontal, vertical and direct distances. Nearby pages use the actual editor; at very distant zoom levels, overview frames replace heavy editors. Select objects, a destination page and Copy or Move. Incompatible links block a transfer; undo the operation as one edit.
+
+![Multi-page workspace (Russian UI)](../images/all-pages-workspace.png)
+
+## Basic and advanced settings
+
+The Advanced settings checkbox at the top of the Inspector hides or restores extra tools. Basic mode provides steps to create a page and button, save, preview and build. Existing objects, styles and logic are never removed.
+
+![First launcher guide](../images/beginner-guide-en.png)
+
+## Live preview
+
+Select Live preview on the page strip. One window opens and layout changes arrive after a short delay, without saving or rebuilding an EXE. Refresh preview sends the layout manually; Stop preview closes that window. Network actions, processes and project code are not executed in this mode. Compatible ordinary input values are kept by stable ID; passwords are not transferred. Changes to window settings require stopping and reopening the preview. Standard preview and export remain separate.
+
+![Live preview after a layout change](../images/live-preview-updated.png)
+
+
+## Project check and preview X-Ray
+
+Choose File → Project and accessibility check. The checker inspects authored pages, missing links and assets, small targets, off-page elements and text readability. Warnings do not stop a build. Select a row and choose Go to item to open the corresponding page and select it. Contrast is sampled at 81 points; glass, gradients and complex masks are approximate.
+
+![Project check](../images/layout-audit-ru.png)
+
+Save the project and choose Preview diagnostics (X-Ray). The actual launcher and a separate diagnostic window open. Search or filter components. See measured DIP bounds, Z-order, opacity, focus, actions, Blueprint links, resource presence, binding status and clipping warnings. Hidden items have no rendered bounds. X-Ray samples the center and 25 grid points using actual hit tests: green hits the selected item, red does not. This is a sample, not proof for every pixel. The outline does not intercept the mouse or change the project.
+
+![Preview X-Ray and measured resources](../images/preview-xray-en.png)
+
+| Metric | Meaning |
+|---|---|
+| CPU | Share of processor capacity used by the preview process |
+| RAM and private memory | Actual process working set and private bytes |
+| GC | Managed live memory, lifetime allocated bytes and collection counts |
+| Frame interval | Measured WPF frame interval, not a hardware GPU counter |
+| Safe failure test | Isolated connector failure, timeout, missing file, invalid response, cancellation and success |
+
+The last 120 samples are retained. Save samples writes a CSV at the chosen path; Reset samples clears the trend. GPU counters are unavailable in this panel. Memory growth alone does not establish a leak. Safe scenarios do not crash Windows, start a game or change project files. The developer tool is absent from ordinary exported launchers.

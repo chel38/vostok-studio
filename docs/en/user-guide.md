@@ -11,7 +11,9 @@ Start with an empty project or a built-in template.
 
 ## 1. Workspace
 
-Studio's main window has its own title bar: its buttons minimize, maximize and restore, enter full screen, and close the window. Drag the free title-bar area to move the window, or drag an edge or corner to resize it; double-click the title bar to maximize or restore. `F11` toggles Studio full screen and `Esc` exits it. A maximized window leaves room for the taskbar; full screen occupies the monitor. Studio asks what to do before closing with unsaved changes. These controls affect Studio itself, not the generated launcher's window.
+Right-click the canvas, a component, layer, project, page, tab or text field for its context menu. Existing commands apply to the selected object, and unavailable actions are disabled. On a keyboard-focusable object use Shift+F10 or the menu key, arrow keys and Esc. Right-clicking an item within a multi-selection preserves that selection. The applicable edge/center alignment, equal distribution and group commands appear for multiple items; a single item offers visibility, lock and style copy/paste. Style transfer preserves text, name, identity and action. Layer order and duplication use the same menu.
+
+Studio's main window has its own title bar: its buttons minimize, maximize and restore, and close the window. Full screen is available from the View menu. Drag the free title-bar area to move the window, or drag an edge or corner to resize it; double-click the title bar to maximize or restore. `F11` toggles Studio full screen and `Esc` exits it. A maximized window leaves room for the taskbar; full screen occupies the monitor. Studio asks what to do before closing with unsaved changes. These controls affect Studio itself, not the generated launcher's window.
 
 At startup Studio shows the component being checked and the fraction of completed local checks: the presence of the Core and ProjectSystem libraries and built-in RU/EN help. A missing component produces an error. This is not an authenticity or update check and requires no network; updates belong to a separate development stage. Supported Windows taskbars also show this progress.
 
@@ -21,7 +23,7 @@ File downloads show actual bytes received; the indicator remains indeterminate i
 
 ![Studio editor layout, Russian interface](../images/studio-ru-dark.png)
 
-Development build 0.1.0-dev. Pages and layers are on the left, canvas in the center, Inspector on the right.
+Development build 0.1.0-dev. Pages and layers are on the left, canvas in the center, Inspector on the right. The + button beside the tabs creates and opens a page; creation supports undo and redo.
 
 ![SA-MP server profile](../images/server-profile-en.png)
 
@@ -60,7 +62,11 @@ New items are selected immediately. Rename them and edit their text in the Inspe
 - Drag one of the eight yellow handles to resize. Minimum size is 8×8. Deltas for rotated items are converted into the item's local axes.
 - Edit **Rotation, °** in the Inspector to rotate around the element centre.
 - While moving, items snap to the grid, page and neighbour edges/centres and show dashed yellow guides. Configure **Show grid**, **Snap to grid**, **Snap to objects** and grid step (2–256) under **Settings → Canvas**.
-- In **Layers**, the lock button prevents moves/property edits; the eye button hides an element on the canvas while keeping it in the layer list. Unlock before editing. Use **Edit → Layer order** (Bring forward / Send backward / Bring to front / Send to back) to change paint order: later list items paint above earlier ones, locked items are not moved, a multi-selection moves together, and each change is one undo step. With an element selected and focus outside text boxes/lists/combos, arrow keys nudge the unlocked selection by 1 px (Shift+arrow: 10 px), clamped to the page; each press is a separate undo step.
+- In **Layers**, the lock button prevents moves and property edits; the eye button hides an element while keeping it in the layer list. A locked item can still be selected and unlocked: it shows the normal cursor, has no resize handles, and dragging it does not move the selection. In a mixed selection, arrow keys move only unlocked items. Use **Edit → Layer order** (Bring forward / Send backward / Bring to front / Send to back) to change paint order: later list items paint above earlier ones, locked items are not moved, a multi-selection moves together, and each change is one undo step. With focus outside text boxes/lists/combos, arrow keys nudge unlocked items by 1 px (Shift+arrow: 10 px), clamped to the page; each press is a separate undo step.
+- **Hover highlight**: canvas settings let you enable or disable it and set its `#RRGGBB` color and thickness from 0.5 to 6. Selection remains outlined when hover highlighting is off. These settings apply only to Studio and are not included in the launcher.
+- **Text on the canvas**: double-click a text component or select it and press F2. Enter saves, Esc cancels and Ctrl+Enter inserts a line; an unfinished edit is cancelled when focus leaves. If the component has a binding, the fallback text changes and the binding remains intact.
+- **Page size**: clear the selection and drag the right, bottom or bottom-right page handle. Width and height are shown while dragging; enabled grid and object snapping apply. Esc cancels the drag, and a completed resize is one undo step.
+- **Layer search**: enter part of a name in the field above **Layers**. Search filters only the list; it does not hide canvas components or clear selection. Clear the field to see all layers again.
 
 ### Canvas comments
 
@@ -79,7 +85,7 @@ Inspector detail, Russian interface, `0.1.0-dev`.
 
 Under Appearance, click **Copy style** on one component, select another component in this project and click **Paste style**. This transfers fill, opacity, border and corner radius. Typography transfers between text-bearing components. Content, position and actions stay unchanged. Ctrl+Z reverses the paste in one step.
 
-Select a component and click **Choose PNG** under Appearance. Files up to 2 MiB and 512 × 512 pixels are supported. Studio saves the pixels in the page. Under **Image sizing**, choose **Cover (crop edges)** (default), **Fit entire image** to preserve proportions without cropping, or **Stretch** to fill both dimensions independently. The source file can be moved after saving. Choose another PNG to replace it or click **Remove PNG** to restore the previous fill. Both support undo and redo. Paste and duplicate are disabled when copies would exceed the page budget of 4,194,304 pixels. Embedded images increase the size of projects, copies and history.
+Select a component and click **Choose image** under Appearance. Source files up to 16 MiB and 4096 pixels per side are supported; the stored copy is optimized to 1024 pixels. See [appearance](appearance.md) for supported formats and limitations. Studio saves the pixels in the page. Under **Image sizing**, choose **Cover (crop edges)** (default), **Fit entire image** to preserve proportions without cropping, or **Stretch** to fill both dimensions independently. The source file can be moved after saving. Choose another image to replace it or click **Remove image** to restore the previous fill. Both support undo and redo. Paste and duplicate are disabled when copies would exceed the page budget of 4,194,304 pixels. Embedded images increase the size of projects, copies and history.
 
 To reuse an image on other pages, select a component with a PNG and open **Project images**. Enter a name, click **Add fill**, then **Done**. Select another component, open the library, select a row and click **Apply**. Ctrl+Z undoes application on the page. Use ↑ and ↓ to reorder the selected entry, then click **Done**. Renaming or deleting an entry preserves placed copies. **Cancel** discards dialog edits. Save the project with Ctrl+S.
 
@@ -133,11 +139,42 @@ Accent button text is chosen for contrast, and keyboard focus in shared controls
 Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. **Accent color** offers five fixed presets (Gold, Blue, Green, Orange, Violet), applied immediately to selections/buttons/active elements and saved locally. Hover over a swatch for its name. The selected color code appears below the swatches. For a custom color open **Settings → Appearance**. Use RGB sliders or enter #RRGGBB. Pick a font and an optional canvas surround color. Clear the background field to use the default. **Apply** saves the theme for this layout. **Import** previews a theme and **Export** writes the displayed values to `*.vostok-theme.json`. Cancel keeps the current appearance. The project page color stays unchanged. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. The **Last server** field stores one `host:port` (default `127.0.0.1:7777`, up to 300 chars) used to prefill the SA-MP server query; it is not used to launch the game and stores no nickname or password. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
 
 
+The code editor follows Studio language and theme. The right-click menu has its own readable background. Changing the language preserves unsaved text; C# syntax stays unchanged.
+
+![Code editor context menu in English](../images/editor-context-menu-light-en.png)
+
+## Rulers and guides
+
+The top and left rulers show canvas units. Ticks follow view zoom and scroll; zero stays at the page boundary. Hold the middle mouse button and drag to pan the view without moving its elements.
+
+| Action | How |
+|---|---|
+| Horizontal guide | Drag with the left mouse button from the top ruler onto the page. |
+| Vertical guide | Drag from the left ruler onto the page. |
+| Move a guide | Drag its dashed line. The X or Y coordinate is shown while dragging. |
+| Remove one | Right-click the line → Remove guide, or drag outside the page. |
+| Remove all | Right-click a ruler → Clear all guides. |
+| Snap | Enable object snapping; nearby edges or centers of moved objects snap to a guide. |
+
+Esc cancels an unfinished drag. Ctrl+Z and Ctrl+Y undo and redo additions, moves and removals. Guides are stored in the project but are not rendered in Preview or the built launcher. Shrinking a page hides out-of-bounds guides; expanding reveals them again.
+
+![Canvas rulers and guides](../images/canvas-guides-en-dark.png)
+
+### Smart spacing
+
+The Spacing control above the canvas shows gaps from selected bounds to the nearest visible neighbor along each axis. If no suitable neighbor exists, it shows the gap to the page edge. Values account for rotated bounds, update during movement and zoom and represent design units rather than physical screen pixels. In the screenshot the buttons are 70 px apart. The option is independent of the grid and persists between launches; measurements do not appear in the built launcher.
+
+![Smart gap between two components](../images/canvas-spacing-en-dark.png)
+
+Use current Studio when opening projects with new guides and settings.
+
 ## Layer groups
 
-Ctrl-click or Shift-click multiple unlocked items on the canvas and choose **Edit → Group**. Add another item and group again to nest. Layers shows membership by number, such as [1.2] inside [1]. Numbers follow layer order.
+Ctrl-click or Shift-click multiple unlocked items on the canvas and choose **Edit → Group**. Add another item and group again to nest. Layers shows a tree: Group 1 contains nested Group 1.2 and individual layers. Use the arrow to expand or collapse a group. Search expands the path to a matching layer and restores the previous expansion when cleared. Numbers follow layer order.
 
-Selecting a member selects the outer group. Move, align and lock operate on the group. The inspector edits the primary item. **Edit → Ungroup** removes one level. Pasted groups are independent. Update older Studio installations before opening grouped projects.
+![Nested layer groups](../images/layer-tree-en-dark.png)
+
+Selecting a member selects the outer group. Move, align and lock operate on the entire outer group. The eye on a group row hides or shows only its descendants; the lock affects the entire outer group so its members cannot move independently. Right-click a group for the same actions. Ctrl+Z undoes a change, and Ctrl+Y redoes it. The inspector edits the primary item. **Edit → Ungroup** removes one level. Pasted groups are independent. Update older Studio installations before opening grouped projects.
 
 ### Resizing a group
 
@@ -193,7 +230,33 @@ Actual Russian-language workspace at 72%; the panel containing the local path is
 
 ## In-app help
 
-**Help → User guide in app…** opens the offline manual with headings, lists and screenshots. Enter text in Find in guide and press Enter. F3 and Shift+F3 move between matches. Search switches to the source text. In Practice tasks, mark completed tasks; the counter lasts until the window closes. Open online opens the browser manual. The build version is in the status bar and About.
+**Help → Documentation** opens the Wiki inside Studio. Search all articles above the contents. To search the current article, enter a query in Find in guide and press Enter; F3 and Shift+F3 move between matches. Search switches to Copyable text. Mark completed exercises in Practice tasks; the counter lasts until the window closes. Open online opens the browser manual. The Studio version is in the status bar and About.
 
 
 Files and servers | Known issues | C# and building
+
+## Ready-made blocks and manual data
+
+Open Components → Ready-made blocks. Choose a card, news, servers, tabs, side menu, dialog layout, table or chart layout; click Add block. This is a group of ordinary elements. Move it as a group, open it to edit individual parts or save it in My components. One undo removes the insertion. The blocks contain no real servers, live metrics or predefined actions.
+
+![News group with independently editable parts](../images/ready-blocks-en.png)
+
+## Lists, tabs, menus, tables and charts
+
+Separate List, Tabs, Menu, Table and Chart components are in the catalog. Set manual data in the Contents inspector. Put one option on each line. Choose the initial option, disable an option and optionally set the page to open on click. Without a target page, only the selection changes. Configure selected background and text colors, row height and spacing. For tables, put column headings on the first line and values on subsequent lines, separated by a vertical bar:
+
+    Server | Players
+    East | 120
+    North | 85
+
+For charts, enter a label and number on each line:
+
+    Mon | 120
+    Tue | 85
+    Wed | 214
+
+Use vertical/horizontal bars or a line; set the series color and toggle labels and values. Negative values are drawn relative to zero. This mode uses author-entered data; live data, events and showing/hiding dialogs are separate functions. Assign actions and check in Preview before building.
+
+![List, tabs, menu, table and chart in the test EXE](../images/manual-controls-en.png)
+
+To remove an assigned transition, select the option and click Remove page action. If the target page is deleted, that option is unavailable until corrected.

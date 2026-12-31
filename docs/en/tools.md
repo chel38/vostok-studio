@@ -50,3 +50,71 @@ On supported Windows versions the taskbar shows actual progress for the current 
 
 12. **Launch SA-MP client…** Select the installed game, enter the endpoint and nickname, review compatibility and confirm launch. Real client validation remains pending.
 13. In Inspector, configure buttons with Download files, Repair files and Launch game. Confirm the action test to open the corresponding tool. External effects in the exported EXE require a configured host.
+
+
+## Component Surgery
+
+Select a button, group or reusable instance. Open Component Surgery from the right-click menu or Tools. The left side lists parts; the right shows position and appearance fields. Edit text, fill, colors, radius and dimensions, then Update appearance. Advanced JSON allows detailed appearance fields. IDs, actions, bindings, instance identity and logic events stay protected. Removing an action or changing component type is rejected. Add background inserts a decorative rectangle behind free-layout parts; it is unavailable in automatic layouts. Reassemble and apply. The actual canvas shows the result. Undo/redo restore the whole edit. Other instances are unchanged; shared library updates are explicit. This dialog previews layout, not download execution. Use normal Preview and a standalone EXE to test logic.
+
+![Component parts](../images/surgery-parts-en.png)
+
+![Reassembled result](../images/surgery-canvas-en.png)
+
+## Dependency Radar
+
+Open Tools → Dependency Radar or the selected component context menu. The current item is in the center, incoming usages on the left and outgoing dependencies on the right. Lists below show links and removal impact. Search by name, ID or type. Missing entries use an exclamation mark, unknown dynamic references a question mark, and cycles an arrow. A cycle is not automatically an error (for example, page navigation). Choose a row and Go to. For a component, select another editable component of the same type on the same page and redirect explicit model references. The original component remains, C# source is not rewritten, and Undo is available. Deleting a referenced item shows a warning. Each opening rebuilds the current model and static C# references, including open editor buffers. Computed values may be unknown; no network or code execution occurs. The window indicates analysis limits.
+
+![Dependency map](../images/radar-en.png)
+
+
+## Game files in a standalone launcher (SDK 1.6)
+
+A manifest lists files with their size, URL and SHA-256 hash. Its signature confirms the list was produced by the signing-key owner and has not been altered. A matching hash is not a malware check. Authors must have rights to distribute files; players choose trusted sources.
+
+### Prepare a package
+
+1. Open Game files and signed manifest, set the package ID, revision and future HTTPS manifest URL, e.g. https://example.invalid/manifest.signed.json.
+2. Set a private-key password of at least 12 characters and choose Generate keys. Select a location for the encrypted private key outside the project and Studio. The public key is added to the settings. Never distribute or upload the private key.
+3. Set the HTTPS file directory at the same origin, e.g. https://example.invalid/files/. Select Sign folder files or Sign archive. Choose the files/archive, your private key and the manifest output outside the distribution folder. Enter the key password to sign.
+4. Review the file list and mark required files and user-editable files to preserve. Select Continue. Studio signs the list and verifies it against the public key.
+5. Publish the signed list and authorized files at the configured HTTPS addresses yourself. Studio does not upload them automatically. Increase the revision and sign a new list for updates.
+6. Select Test manifest signature to fetch and verify only the list, without downloading game files.
+
+![Package settings](../images/package-settings-en.png)
+
+![Manifest review](../images/package-review-en.png)
+
+### Add actions
+
+| Component action | Behavior |
+|---|---|
+| Download files | Check signed manifest and files, then offer to restore missing or changed files. |
+| Verify files without replacement | Verify signature, size and SHA-256 without replacing game files. |
+| Repair files | Download verified required files, backing up replaced existing files. |
+| Cancel operation | Cancel the current operation; partial transfers can resume. |
+
+The player selects a destination and confirms service access; writing files requires separate confirmation. The launcher verifies the signed manifest before handling files, retains partial transfers under the chosen root, extracts a verified archive to staging, checks every declared member and transfers only verified files. Missing optional files are not automatically installed. Existing preserved user files are not overwritten. Failed operations never declare files ready.
+
+### Configure transfer progress
+
+Add a Package transfer progress source with location current. Bind /percent to a progress indicator. Bind text, speed, size and result fields to ordinary text controls.
+
+| Field | Displays |
+|---|---|
+| /phaseText | Current operation |
+| /percent, /percentText | Current phase percentage, number or text |
+| /bytesText | Received and total when known |
+| /speedText, /etaText | Throughput and estimated remaining time |
+| /file | Relative name of the current file |
+| /verified, /busy | Files ready / operation running |
+| /errorText | Understandable error reason |
+
+![Operation in standalone EXE](../images/package-launcher-active-en.png)
+
+![Verified files](../images/package-launcher-ready-en.png)
+
+Use /verified together with server selection and nickname so the game starts only after verification. Blueprint supports Verify files without replacement, Download files, Verify and repair, and Cancel file operation. Connect success and failure branches to update button text, change page or show errors. SDK 1.6 offers the same result through `RequestEffectResultAsync(LauncherEffect.CheckIntegrity, cancellationToken)` and status through `ILauncherPackageStatus`.
+
+![Successful Blueprint branch in separate EXE](../images/package-launcher-blueprint-en.png)
+
+Verified with test HTTPS services and files, plus standalone EXEs. Safe Preview does not download or replace files. Real game clients, external distribution and clean Windows installation remain separate before release.

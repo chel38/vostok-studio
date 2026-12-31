@@ -19,3 +19,7 @@ Goal: customize a starter layout and check navigation without programming.
 | 5 | Save and reopen the project | Text, colors and transitions persist |
 
 The [practice course](practice.md) covers templates and reusable objects. Continue with the [from-scratch lesson](from-scratch.md).
+
+## What a custom visual template retains
+
+Master pages, content slots, themes and global styles, window shape, Morph routes and local overrides are saved with the template. Instantiation remaps references to fresh IDs; the source project is unchanged. Multi-page workspace positions remain editor-only and are not compiled into the launcher. Arbitrary user C# and full hybrid modules require separate project export.

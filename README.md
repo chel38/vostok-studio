@@ -1,26 +1,39 @@
-# Vostok Studio
+# Vostok Launcher Studio
 
-Vostok Studio — редактор игровых лаунчеров для Windows. Проект предназначен для владельцев игровых серверов и разработчиков, которым нужен собственный лаунчер с индивидуальным оформлением и логикой работы.
+[РУССКИЙ](#о-студии) | [ENGLISH](#about)
 
-## Возможности
+## О студии
 
-- Создание страниц и настройка интерфейса в визуальном редакторе.
-- Настройка компонентов, изображений, цветов, текста и переходов.
-- Предварительный просмотр и экспорт лаунчера в EXE.
-- Работа с профилями платформ, адресами и данными игровых серверов.
-- Загрузка, распаковка и проверка целостности файлов.
-- Расширение логики на C# и через SDK.
+Vostok Launcher Studio — программа для создания собственных игровых лаунчеров под Windows. Интерфейс, страницы, кнопки, серверы, загрузки и действия настраиваются в одном проекте.
 
-Студия находится в разработке. Отдельные возможности могут быть ограничены текущей версией. Поддержка конкретных игр зависит от готовности платформенных модулей.
+- Визуальный редактор страниц, компонентов и оформления.
+- Blueprint для визуальной логики, редактор C# и совместная работа обоих режимов.
+- Подключение игровых серверов и собственных источников данных.
+- Загрузка игровых файлов, проверка SHA-256, восстановление и обновление.
+- Сборка самостоятельного EXE, установщика и деинсталлятора. По выбору можно получить исходный проект созданного лаунчера.
+- Варианты одного проекта с отдельным оформлением и версиями, сжатый ZIP без потери качества.
+- Настраиваемое обновление самого лаунчера с проверкой подписанного выпуска.
 
-## Загрузка
+Студия в разработке. Публичный установщик самой Studio и стабильный выпуск ещё не опубликованы. Работа с конкретным игровым клиентом зависит от выбранного способа подключения и настроек проекта.
 
-Публичный установщик пока недоступен. Проверенные сборки будут опубликованы в разделе [Releases](https://github.com/chel38/vostok-studio/releases). [Wiki на русском](docs/ru/README.md) | [Встроенная справка](docs/ru/user-guide.md).
+[Документация на русском](docs/ru/README.md) | [Обучение с нуля](docs/ru/getting-started.md)
 
-Ошибки и предложения принимаются в [Issues](https://github.com/chel38/vostok-studio/issues). Исходный код студии закрыт.
+Автор: chel38.
 
-## English
+## About
 
-Vostok Studio is a Windows game launcher editor for game server owners and developers. It supports visual interface design, page navigation, launcher preview and EXE export, platform profiles, server data, file integrity checks and C# SDK extensions.
+Vostok Launcher Studio is a Windows application for creating game launchers. Design pages, configure controls, servers, downloads and actions in one project.
 
-The studio is under development. Feature and platform availability depends on the version. A public installer is not currently available; verified builds will be published in [Releases](https://github.com/chel38/vostok-studio/releases). Read the [English Wiki](docs/en/README.md) or [user guide](docs/en/user-guide.md) or report problems in [Issues](https://github.com/chel38/vostok-studio/issues). Studio source code is private.
+- Visual page editor with configurable components and appearance.
+- Blueprint visual logic, C# editor and hybrid authoring.
+- Game server integration and custom data sources.
+- Game file downloads, SHA-256 verification, repair and updates.
+- Build a standalone EXE, setup and uninstaller, with optional authored launcher source.
+- Multiple variants with independent branding and versions, plus lossless portable ZIP.
+- Configurable launcher self-update with verified signed releases.
+
+Studio is under development. Studio’s public installer and stable release are not published yet. Actual game client support depends on configured connection and project settings.
+
+[English documentation](docs/en/README.md) | [Getting started](docs/en/getting-started.md)
+
+Author: chel38.
