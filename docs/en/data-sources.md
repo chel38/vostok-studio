@@ -308,3 +308,42 @@ Verified: owned loopback RSS feed, article insertion/edit/removal, WSS/WS config
 Package transfer progress source at location current exposes percentage, throughput, time, relative file name and success indicators. [Configure game files](tools.md).
 
 ![File status](../images/package-launcher-ready-en.png)
+
+## Checkout through your own backend
+
+Available only after configuring an authenticated HTTPS account service. Studio does not become a payment provider, store card details or charge money. Live payments require a separate provider integration.
+
+1. Configure a sign-in operation in your account service.
+2. Open Launcher checkout and enable it. Enter the provider name and exact permitted HTTPS checkout origins. The YooKassa example supplies addresses only; your contract and secrets stay on your backend.
+3. Enter paths on your API, e.g. `/payments/create` and `/payments/status`. Select Generate two operations from contract.
+4. Add an offer: ID `coins`, name "100 coins", amount 100.00, currency RUB. Fraction digits are automatic (RUB — 2, JPY — 0, KWD — 3). Unsupported codes are rejected. A listed code does not imply a provider supports that currency. Your backend determines the price by ID.
+5. On the payment button, add the Open checkout Blueprint node and pass text `coins`. Success means checkout is available, not that money was received.
+6. On another button add Check payment with the same ID. Only `Succeeded` means the backend confirmed the payment. Credit funds only on the backend. Handle cancellation, refund, pending and error separately.
+
+| API request | Input | Response |
+|---|---|---|
+| POST /payments/create | offer_id, request_id | ok, offer_id, order_id, account_ref, amount_minor, currency, status, checkout_url |
+| POST /payments/status (or GET) | order_id | ok, offer_id, order_id, account_ref, amount_minor, currency, status |
+
+Both requests require a valid account session. `amount_minor` is the integer minor-unit amount (kopecks for RUB). `request_id` is the idempotency key; the same key returns the same order. `status` is pending, succeeded, canceled, failed or refunded. Open checkout only at an explicitly permitted HTTPS origin. A checkout link is not proof of payment.
+
+The backend must verify account ownership, fixed price, currency, provider status and protected exactly-once crediting. Never put API keys, card details or secrets in a project/EXE. On a network failure, retry the same check, do not credit funds. When the player signs out or signs in again, the in-memory attempt becomes unavailable. Use a separate author API for order history and recovery after restart.
+
+C# uses the same contract:
+```csharp
+if (context is ILauncherPayments payments)
+{
+    var opened = await payments.BeginCheckoutAsync("coins", cancellationToken);
+    // CheckoutReady: checkout opened; no payment confirmed.
+    var status = await payments.CheckPaymentAsync("coins", cancellationToken);
+    // Succeeded: backend confirmed payment. Only the backend credits funds.
+}
+```
+
+[YooKassa documentation](https://yookassa.ru/developers/payment-acceptance/getting-started/quick-start) and [payment notifications](https://yookassa.ru/developers/using-api/webhooks). Use a test merchant and verify payments with the provider API on the backend; do not trust a notification without reconciliation. Ordinary Preview cannot initiate an actual checkout.
+
+![Checkout setup](../images/hosted-checkout-en.png)
+
+![Unauthenticated test result: checkout unavailable](../images/hosted-checkout-exe.png)
+
+Confirm currency availability with the provider. [ISO 4217 reference (SIX)](https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html?printout=1).

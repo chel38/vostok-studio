@@ -183,3 +183,16 @@ Execute service operation has success and failure branches, an authenticated fla
 Verify files without replacement checks the signed list and SHA-256 without modifying game files. Download and repair use the same list; a separate node cancels the current operation. [Prepare a package](tools.md).
 
 ![Result branch](../images/package-launcher-blueprint-en.png)
+
+
+## Moving a function to another project
+
+A function with typed inputs and outputs can be placed in a module file. On import, enter a prefix such as `sample`, then select `sample_calculate` in a call node. References to old project fields and automatic events are not copied. [Moving modules](template-first.md#modules-for-several-launchers).
+
+## Changing materials after an action
+
+Save a named preset, e.g. `Sky`, in the library. Add the Set component material node and select the page and supported component. Pass its preset name or ID into the text input. Use Set background material for a page. Success continues the flow; Failure can display a readable message if the material or component is missing. An empty name restores the original material.
+
+## Checkout through your backend
+
+Open checkout and Check payment receive an offer ID. Both nodes expose success/failure flow and a status. CheckoutReady does not mean payment; only the backend credits funds after provider verification. [Configuration and example](data-sources.md#checkout-through-your-own-backend).
