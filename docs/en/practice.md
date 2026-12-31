@@ -57,3 +57,14 @@ Actual Russian-language dialog from a development build, `0.1.0-dev`. Smoke temp
 
 
 Next: [files and servers](tools.md).
+
+
+## Larger training RP project
+
+The local development fixture starts with an empty project: five pages, 284 editable items, three test servers, manual and local JSON news, nickname, game folder, video, glass, custom window controls and download states. Save/reopen, undo/redo, Preview and standalone EXE were checked at 1200×720, 960×600 and 700×480 in both languages.
+
+![English news page](../images/rp-integrated-news-en.png)
+![Compact window](../images/rp-integrated-small-ru.png)
+![Play state without external grant](../images/rp-integrated-play-ru.png)
+
+Download, Verify and Play states are tested separately from live external effects. The downloader writes training bytes and validates SHA-256 through an isolated test source. A test platform adapter accepts only the fixture connection. External effects remain disabled without grants. Real server downloads and game launch need configuration and later acceptance.

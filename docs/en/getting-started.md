@@ -8,7 +8,7 @@ Version: 0.1.0-dev, development build. No public release yet. [Feature status](f
 
 ## 1. Start Studio
 
-A public installer is not available yet. See [installation and first launch](installation.md). Real game clients, updates and clean Windows still require acceptance testing.
+A public installer is not available yet. See [installation and first launch](installation.md). Real game clients, updates from an external server and clean Windows still require acceptance testing. Authored launcher setup is verified locally; Studio’s own installer has not been released.
 
 ![Early Studio start screen, Russian interface](../images/studio-start-ru.png)
 

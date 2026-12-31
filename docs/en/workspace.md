@@ -107,7 +107,26 @@ In Settings, clear **Hover hints** to hide ordinary explanations. Full names of 
 
 ![Hover hints switch in Settings](../images/studio-hints-en.png)
 
-The User guide button on the start screen opens the built-in reference. The start screen describes available actions; the installer and automatic updates are not part of the verified release yet.
+The User guide button on the start screen opens the built-in reference. The start screen describes available actions; Studio’s own installer and automatic updates are not part of the verified release yet.
+
+## Component catalog
+
+Open Components on the left. Available elements are grouped into text, controls, input fields, shapes and lines, images, containers, and data and progress. Expand a group or search using Russian or English names and purposes, such as download. The star adds an element to Favorites. Choose All, Favorites or Recent above the list. Collapsed groups and favorites are saved on this computer rather than in the project. Double-click an element or drag it to the canvas. For an image, choose a file in its image properties.
+
+![Component catalog and favorites](../images/component-palette-en.png)
+
+## My components
+
+1. Select one component or a complete group on the canvas.
+2. In My components, choose Save selection as block and enter its name.
+3. Select a saved block and click Add to canvas. Edit copies with the usual tools.
+4. Select a complete linked instance and choose Update original to propagate values that other copies have not overridden.
+5. Create variant saves another appearance of the same parts. Select it and choose Apply variant on a linked instance.
+6. Reset local changes restores the selected variant's defaults. Detach from original makes the instance independent.
+
+A .vcomponent file stores the block appearance and variants. Use system fonts or embedded images and remove project-specific data source links before exporting a portable block. Blocks retain supported shapes, images, properties, text and ordinary actions, but not user scripts or Blueprint connections. Configure these separately in the project. Library links are editor-only; a built launcher receives the resolved appearance.
+
+![Reusable blocks and variants](../images/reusable-components-en.png)
 
 ## Help
 
@@ -118,3 +137,46 @@ The User guide button on the start screen opens the built-in reference. The star
 Help → Documentation opens the offline Wiki inside Studio. The sidebar lists all 20 articles in the selected language, including installation, first projects, layout, components, Blueprint, C#, SDK and other tools. Search above the list looks through all articles. Follow internal links and use Back and Forward to return to earlier articles. Tables, code examples and actual screenshots are displayed in each article. A separate button opens the web version if needed.
 
 Theme examples: ![Dark theme](../images/studio-theme-dark-en.png) ![Light theme](../images/studio-theme-light-en.png)
+
+## Grid and multi-page workspace
+
+The grid button opens the grid editor. X and Y steps can differ; choose minor and major lines, dots, colors, thickness, opacity, origin and snap distance. The dialog offers a live sample and named presets. Changing the grid does not move existing objects; snapping applies to future moves and resizing.
+
+![Grid editor](../images/grid-editor-en.png)
+
+Select **All pages** above the canvas. Wheel zoom follows the pointer; middle mouse or Space with the mouse pans. Drag a page header to reposition the frame. Origins are saved to the project, not the launcher. Fit all and Fit selected page change the view; click the minimap to navigate. Rulers show world coordinates and Measure shows horizontal, vertical and direct distances. Nearby pages use the actual editor; at very distant zoom levels, overview frames replace heavy editors. Select objects, a destination page and Copy or Move. Incompatible links block a transfer; undo the operation as one edit.
+
+![Multi-page workspace (Russian UI)](../images/all-pages-workspace.png)
+
+## Basic and advanced settings
+
+The Advanced settings checkbox at the top of the Inspector hides or restores extra tools. Basic mode provides steps to create a page and button, save, preview and build. Existing objects, styles and logic are never removed.
+
+![First launcher guide](../images/beginner-guide-en.png)
+
+## Live preview
+
+Select Live preview on the page strip. One window opens and layout changes arrive after a short delay, without saving or rebuilding an EXE. Refresh preview sends the layout manually; Stop preview closes that window. Network actions, processes and project code are not executed in this mode. Compatible ordinary input values are kept by stable ID; passwords are not transferred. Changes to window settings require stopping and reopening the preview. Standard preview and export remain separate.
+
+![Live preview after a layout change](../images/live-preview-updated.png)
+
+
+## Project check and preview X-Ray
+
+Choose File → Project and accessibility check. The checker inspects authored pages, missing links and assets, small targets, off-page elements and text readability. Warnings do not stop a build. Select a row and choose Go to item to open the corresponding page and select it. Contrast is sampled at 81 points; glass, gradients and complex masks are approximate.
+
+![Project check](../images/layout-audit-ru.png)
+
+Save the project and choose Preview diagnostics (X-Ray). The actual launcher and a separate diagnostic window open. Search or filter components. See measured DIP bounds, Z-order, opacity, focus, actions, Blueprint links, resource presence, binding status and clipping warnings. Hidden items have no rendered bounds. X-Ray samples the center and 25 grid points using actual hit tests: green hits the selected item, red does not. This is a sample, not proof for every pixel. The outline does not intercept the mouse or change the project.
+
+![Preview X-Ray and measured resources](../images/preview-xray-en.png)
+
+| Metric | Meaning |
+|---|---|
+| CPU | Share of processor capacity used by the preview process |
+| RAM and private memory | Actual process working set and private bytes |
+| GC | Managed live memory, lifetime allocated bytes and collection counts |
+| Frame interval | Measured WPF frame interval, not a hardware GPU counter |
+| Safe failure test | Isolated connector failure, timeout, missing file, invalid response, cancellation and success |
+
+The last 120 samples are retained. Save samples writes a CSV at the chosen path; Reset samples clears the trend. GPU counters are unavailable in this panel. Memory growth alone does not establish a leak. Safe scenarios do not crash Windows, start a game or change project files. The developer tool is absent from ordinary exported launchers.

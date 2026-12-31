@@ -323,8 +323,10 @@ Details: [Inspector](appearance.md).
 | Copy style | Copies selected element styling. |
 | Paste style | Applies previously copied styling. |
 | Project images | Opens saved project images. |
-| Choose PNG | Chooses a PNG up to 512×512 and 2 MB for the fill. |
-| Remove PNG | Removes the selected element PNG fill. |
+| Choose image | Imports a fill image. 16 MiB, source up to 4096 pixels per side, stored up to 1024. |
+| Icon library | Select an icon, color, size, stroke and position. |
+| Project images | Import, search, groups, replacement and uses. |
+| Remove image | Removes the selected element PNG fill. |
 | Cover (crop edges) | Fills the area, cropping edges if needed. |
 | Fit entire image | Fits the whole image while preserving proportions. |
 | Solid | Sets a solid fill or gradient direction. |
