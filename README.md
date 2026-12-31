@@ -13,6 +13,8 @@ Vostok Launcher Studio — программа для создания собст
 - Сборка самостоятельного EXE, установщика и деинсталлятора. По выбору можно получить исходный проект созданного лаунчера.
 - Варианты одного проекта с отдельным оформлением и версиями, сжатый ZIP без потери качества.
 - Настраиваемое обновление самого лаунчера с проверкой подписанного выпуска.
+- Собственные шаблоны, повторно используемые модули и машина времени для проекта.
+- Git для пользовательских лаунчеров, настраиваемые материалы и оплата через свой сервис.
 
 Студия в разработке. Публичный установщик самой Studio и стабильный выпуск ещё не опубликованы. Работа с конкретным игровым клиентом зависит от выбранного способа подключения и настроек проекта.
 
@@ -31,6 +33,8 @@ Vostok Launcher Studio is a Windows application for creating game launchers. Des
 - Build a standalone EXE, setup and uninstaller, with optional authored launcher source.
 - Multiple variants with independent branding and versions, plus lossless portable ZIP.
 - Configurable launcher self-update with verified signed releases.
+- Custom templates, reusable modules and project Time Machine.
+- Git for launcher projects, configurable materials and author-backend checkout.
 
 Studio is under development. Studio’s public installer and stable release are not published yet. Actual game client support depends on configured connection and project settings.
 

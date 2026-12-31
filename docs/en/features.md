@@ -8,6 +8,9 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 
 | Feature | Version | State | Instructions |
 |---|---|---|---|
+| Author-backend checkout | 0.1.0-dev | Form, Blueprint, SDK and mock backend verified locally; no live payment or Studio commission enabled | [Data sources](data-sources.md) |
+| Project Git: history, branches, tags and releases | 0.1.0-dev | Local Git and mocked API checks passed; real remote account requires access | [Project Git](workspace.md#git-for-launcher-projects) |
+| Project Time Machine, branches and component restoration | 0.1.0-dev | Targeted local checks passed; final acceptance pending | [Workspace](workspace.md#project-time-machine) |
 | Blueprint debugger, overlays, notifications, states and functions | 0.1.0-dev | Targeted local Preview/EXE checks passed; physical acceptance pending | [Blueprint](blueprint.md) |
 | Editor window, Russian/English, themes, panels | 0.1.0-dev | Automated acceptance passed; hands-on checks pending | [Workspace](workspace.md) |
 | Launcher themes, variables and palette | 0.1.0-dev | Local automated checks; hands-on acceptance pending | [Appearance](appearance.md) |
@@ -19,7 +22,8 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Gradients, opacity, borders, fonts, images | 0.1.0-dev | Present in editor | [Appearance](appearance.md) |
 | Window size, frame and fullscreen | 0.1.0-dev | Automated acceptance passed in RU/EN Preview and EXE; hands-on checks pending | [Window](launcher-window.md) |
 | Checkboxes, sliders, local JSON/CSV and bindings | 0.1.0-dev | Training-data checks | [Data](data-sources.md) |
-| Design templates and import/export | 0.1.0-dev | Present; acceptance pending | [Templates](template-first.md) |
+| Custom templates, text parameters, ZIP/JSON exchange | 0.1.0-dev | Local import and two independent Preview/EXE checks passed; physical acceptance pending | [Templates](template-first.md) |
+| Portable modules, components and Blueprint functions | 0.1.0-dev / SDK 1.7 | Local compatibility, permission, two EXEs and undo checks; manual acceptance pending | [Modules](template-first.md) |
 | Library of eight or more fully editable launcher designs with original backgrounds, pages, animations and working logic | Future version | Separate planned stage; beginner to advanced | [Templates](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Project diagnostics, API 1.0, ID suggestions, rename, test compilation and EXE; not release | [Code](code-and-build.md) |
 | Blueprint and C# hybrid | 0.1.0-dev | Editor, connections, saving, preview and export checked; full logic acceptance pending | [Blueprint](blueprint.md) |
@@ -49,13 +53,13 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Launcher variants and ZIP | 0.1.0-dev | Five distinct verified EXEs, shared logic and exact checksums | [Build](code-and-build.md) |
 | Authored launcher setup and removal | 0.1.0-dev | Local install, launch, upgrade and removal verified; clean Windows pending | [Build](code-and-build.md) |
 | Authored launcher self-update | 0.1.0-dev | Signed fixture manifest and actual install verified; external server pending | [Build](code-and-build.md) |
-| Studio's own installer, Windows signatures and updates | Future release | Separate verification pending | [Installation](installation.md) |
+| Studio installer, integrity checks and updates | 0.1.0-dev | Local installation, cancellation, restoration and signature checks verified; public release and clean Windows pending | [Installation](installation.md) |
 | Real game client launch | Future release | Final acceptance pending | [Platforms](platforms.md) |
 
 
-## Studio distribution (planned)
+## Studio distribution
 
-These features are not part of the confirmed current build. The training launcher and local diagnostics are verified; real external effects still require acceptance. A separate Studio startup screen will show real component-check progress and check for updates only when enabled; a valid installation works offline.
+The startup screen checks components and shows progress. Updates are checked only when enabled, and installation requires confirmation. A valid Studio installation works offline. A public release still requires final clean Windows testing and installer signing.
 
 ## Development build
 

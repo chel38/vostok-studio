@@ -8,6 +8,7 @@ Studio helps create a Windows game launcher. A launcher lets players choose a se
 
 | Level | Chapter | Outcome |
 |---|---|---|
+| 3 | [Project Git](workspace.md#git-for-launcher-projects) | Local versions, branches, push and releases |
 | 1 | [Installation](installation.md) | Prepare Windows |
 | 1 | [First project](getting-started.md) | Save a page |
 | 1 | [From a template](template-first.md) | First layout |

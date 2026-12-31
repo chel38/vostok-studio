@@ -249,3 +249,24 @@ Open Morph transitions in the page Inspector. Select two pages or two states on 
 ![Morph settings (Russian UI)](../images/morph-editor.png)
 
 ![Actual intermediate launcher frame](../images/morph-intermediate.png)
+
+## Procedural materials
+
+Studio draws a pattern from settings, without downloading an image. Select a canvas component, such as a rectangle or button, and open Procedural materials from the menu. If no component is selected, the material applies to the page background.
+
+| Pattern | Example use |
+| --- | --- |
+| Carbon | Technical panels and game launcher background |
+| Waves | Gentle background movement |
+| Stars | Night background |
+| Metal | Subtle cards and buttons |
+| Mosaic | Geometric background |
+| Energy | Highlighted rings and accents |
+
+Choose a pattern, set three colours, scale, detail and opacity. The seed number controls variation: identical settings produce the same pattern. Motion is optional. Save to library gives the material a name. A linked library material is shared, with independent scale, opacity, angle and motion overrides. Other properties can be changed in the shared preset or an independent copy. Apply saves the settings; Close leaves the project unchanged.
+
+![Material editor](../images/procedural-materials-en.png)
+
+![Materials in the exported launcher](../images/procedural-launcher.png)
+
+When motion is disabled, patterns remain still. The launcher limits animation to 12 procedural materials per page; extra materials remain still. Import normal images for photographs.
