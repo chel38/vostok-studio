@@ -24,7 +24,7 @@ No public build is available. All 0.1.0-dev rows refer to development. “Presen
 | Checkboxes, sliders, local JSON/CSV and bindings | 0.1.0-dev | Training-data checks | [Data](data-sources.md) |
 | Custom templates, text parameters, ZIP/JSON exchange | 0.1.0-dev | Local import and two independent Preview/EXE checks passed; physical acceptance pending | [Templates](template-first.md) |
 | Portable modules, components and Blueprint functions | 0.1.0-dev / SDK 1.7 | Local compatibility, permission, two EXEs and undo checks; manual acceptance pending | [Modules](template-first.md) |
-| Library of eight or more fully editable launcher designs with original backgrounds, pages, animations and working logic | Future version | Separate planned stage; beginner to advanced | [Templates](template-first.md) |
+| Eight editable layouts, connected downloads, news and servers | 0.1.0-dev after Preview 7 | In development: isolated native scenarios verified; animations, wizard and final acceptance remain | [Template](template-first.md) |
 | C# diagnostics and EXE build | 0.1.0-dev | Project diagnostics, API 1.0, ID suggestions, rename, test compilation and EXE; not release | [Code](code-and-build.md) |
 | Blueprint and C# hybrid | 0.1.0-dev | Editor, connections, saving, preview and export checked; full logic acceptance pending | [Blueprint](blueprint.md) |
 | Typed Blueprint actions and local settings | 0.1.0-dev / API 1.1 | Local node, denied action, standalone EXE and persistence checks; physical acceptance pending | [Blueprint](blueprint.md) |
