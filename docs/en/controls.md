@@ -1,6 +1,6 @@
 # Buttons, menus and switches
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/controls.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/controls.md) | [Contents](README.md)
 
 Labels match the development interface. Repeated commands are listed in their windows; list rows repeat for each item. A visible command does not mean full acceptance. Examples and checks appear in linked chapters.
 
@@ -95,8 +95,6 @@ Details: [Main window](workspace.md).
 | Components / Checkbox | Adds this element to the current page; select it and edit properties in Inspector. |
 | Components / Slider | Adds this element to the current page; select it and edit properties in Inspector. |
 | Tools | Opens this command menu. |
-| Tools / Code editor… | Opens custom code; choose trusted files. |
-| Tools / Code editor: open file… | Opens a specific C# project file. |
 | Tools / Check SA-MP folder… | Checks the selected SA-MP client folder. |
 | Tools / Launch SA-MP client… | Requests the configured game client; real-game acceptance is pending. |
 | Tools / Blueprint… | Opens the corresponding settings dialog. |
@@ -150,7 +148,6 @@ Details: [Main window](workspace.md).
 | Reset panel layout | Restores the default panel layout. |
 | Reset settings… | Resets Studio settings; check the confirmation prompt. |
 | Design | Switches the active editor section. |
-| Code editor | Switches the active editor section. |
 | Close tab | Closes a tab without deleting its saved file. |
 
 ## Start page
@@ -190,19 +187,6 @@ Details: [Blueprint editor](blueprint.md).
 | Add node | Adds selected block to graph. |
 | True | Sets the logical value true. |
 | Apply parameters | Applies entered parameters to the selected node. |
-
-## Code editor
-
-Details: [Code editor](code-and-build.md).
-
-| Control | Purpose |
-|---|---|
-| Open C#… | Opens custom code; choose trusted files. |
-| Close tab | Closes a tab without deleting its saved file. |
-| Analyze | Checks code and reports errors with file locations. |
-| Save all | Saves all modified code tabs. |
-| Save | Saves the current document or entered settings. |
-| References in project sources | Finds uses of the selected name in project files. |
 
 ## Comment
 
@@ -599,12 +583,6 @@ Details: [Help](user-guide.md).
 | Merge flow | Controls the order of graph execution. |
 | Repeat | Controls the order of graph execution. |
 | Call function | Controls the order of graph execution. |
-| Custom: text | Connects to custom C#; requires a compatible contract. |
-| Custom: number | Connects to custom C#; requires a compatible contract. |
-| Custom: bool | Connects to custom C#; requires a compatible contract. |
-| C# text → text | Connects to custom C#; requires a compatible contract. |
-| C# number → number | Connects to custom C#; requires a compatible contract. |
-| C# bool → bool | Connects to custom C#; requires a compatible contract. |
 | Query server | External action; configure source or platform and validate result. |
 | Launch client | External action; configure source or platform and validate result. |
 | Read source field | Reads or writes the indicated value; check type. |

@@ -2,7 +2,7 @@
 
 Автор проекта: chel38.
 
-Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
+Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
 
 [English](../en/platforms.md) | [Все разделы](README.md)
 
@@ -34,7 +34,7 @@
 
 | Поле | Пример и назначение |
 |---|---|
-| Код профиля | `samp`, уникальное имя для Blueprint и C# |
+| Код профиля | `samp`, уникальное имя для Blueprint |
 | Название, версия | `SA-MP`, `0.3.7`. Версия является объявленной, а не результатом проверки клиента. |
 | Файл запуска | `samp.exe`, относительно папки клиента, которую выбирает игрок |
 | Файлы клиента | `gta_sa.exe`, `samp.dll`, по одному имени на строку |
@@ -58,38 +58,13 @@
 
 Для учебной проверки создайте профиль `fixture`, укажите EXE `where.exe`, список файлов пустой, аргумент `/?` на одной строке, запрос выключен, ник обязателен. Это системная программа Windows, игра не требуется. Создать кнопку и файл `src/PlatformFeedback.cs`:
 
-```csharp
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class PlatformFeedback : ILauncherScript, ILauncherButtonHandler
-{
-    public Task StartAsync(ILauncherContext context, CancellationToken token)
-        => Task.CompletedTask;
-
-    public Task StopAsync(CancellationToken token) => Task.CompletedTask;
-
-    public async Task<bool> OnButtonAsync(ILauncherContext context,
-        string pageId, string componentId, CancellationToken token)
-    {
-        if (context is not ILauncherPlatforms platforms) return false;
-        var endpoint = new PlatformEndpoint("127.0.0.1", 7777);
-        var result = await platforms.LaunchPlatformAsync("fixture",
-            new PlatformLaunchRequest(endpoint, "Player_1"), token);
-        await context.SetComponentTextAsync(pageId, componentId, result.ToString(), token);
-        return true;
-    }
-}
-```
-
 [Соберите EXE](code-and-build.md), запустите и выбрать каталог системной программы (обычно `C:\Windows\System32`). Кликните кнопку и проверить показанные EXE и аргументы. Только после подтверждения запустится `where.exe`. Кнопка покажет `Success` при успешном старте или `Denied` при отказе. Сценарий обрабатывает каждую кнопку, поэтому использовать отдельный тестовый макет.
 
 ## Запрос статуса
 
 В сценарии с ID профиля `samp` и протоколом `samp` вызовите `QueryPlatformAsync("samp", new PlatformEndpoint(host, port), token)`. Запрос требует отдельного разрешения при запуске. Результат `Success` содержит имя сервера, число игроков и вместимость в `Status`. При истечении времени возвращается `Timeout`, при отказе — `Denied`, при некорректном вводе — `InvalidRequest`, при другом сбое — `Failed`.
 
-`LaunchPlatformAsync` проверяет необходимые файлы и подтверждает каждый запуск. `Success` означает старт процесса. `ManualConnectionRequired` означает, что клиент открыт и игрок должен войти в меню игры самостоятельно. `Unsupported` означает отсутствие запрошенной функции. Другие протоколы и проверка реальных игровых клиентов требуют дальнейшей приёмки. Blueprint и C# используют один контракт. [Источники данных](data-sources.md) можно использовать для конфигурируемых HTTPS/JSON и CSV.
+`LaunchPlatformAsync` проверяет необходимые файлы и подтверждает каждый запуск. `Success` означает старт процесса. `ManualConnectionRequired` означает, что клиент открыт и игрок должен войти в меню игры самостоятельно. `Unsupported` означает отсутствие запрошенной функции. Другие протоколы и проверка реальных игровых клиентов требуют дальнейшей приёмки.  [Источники данных](data-sources.md) можно использовать для конфигурируемых HTTPS/JSON и CSV.
 
 ## Список серверов и ник без кода
 
@@ -115,17 +90,8 @@ public sealed class PlatformFeedback : ILauncherScript, ILauncherButtonHandler
 
 Указать запрос Cfx HTTP либо HTTPS в профиле. Указанный порт запроса имеет приоритет над игровым. Используется публичный `dynamic.json`, без пароля, токена или перенаправления; HTTPS проверяет обычный сертификат. Если сервер не публикует сведения, лаунчер показывает ошибку вместо выдуманного онлайна. [Документация Cfx](https://docs.fivem.net/docs/server-manual/proxy-setup/). Проверено на локальном тестовом сервере, не на действующем игровом проекте.
 
-## Один список для Blueprint и C# (API 1.3)
+## Один список для Blueprint
 
-В Blueprint доступны выбор сервера, запись ника, чтение состояния, запрос статуса, запуск и проверка процесса. В коде используется тот же выбор. Например, внутри обработчика после проверки `context is ILauncherServerDirectory servers`:
+В Blueprint проверяйте результат запуска и состояние процесса; отказ, таймаут и отсутствующие файлы не означают успешное подключение.
 
-```csharp
-if (servers.SelectServer("main"))
-{
-    servers.SetServerNickname("Player_1");
-    var result = await servers.QuerySelectedServerAsync(token);
-    // result.Outcome проверяется до чтения result.Status.
-}
-```
-
-`ILauncherPlatformProcessStatus.GetPlatformProcessState` возвращает состояние своего процесса. `MissingFiles`, `VerificationFailed`, `AlreadyRunning`, `Denied`, `Timeout` и другие результаты не являются успешным соединением. В физической приёмке ещё предстоит проверить реальные клиенты и игровые серверы.
+В Blueprint проверяйте результат запуска и состояние процесса; отказ, таймаут и отсутствующие файлы не означают успешное подключение.

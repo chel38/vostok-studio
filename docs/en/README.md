@@ -1,6 +1,6 @@
 # Vostok Studio Wiki
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/README.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/README.md) | [Contents](README.md)
 
 Studio helps create a Windows game launcher. A launcher lets players choose a server, set a nickname, check files and start a game. Start without code; use code for custom logic.
 
@@ -23,7 +23,7 @@ Studio helps create a Windows game launcher. A launcher lets players choose a se
 | 3 | [Platforms](platforms.md) | Configure a client |
 | 3 | [Project Git](workspace.md#git-for-launcher-projects) | Local versions, branches, push and releases |
 | 4 | [Blueprint](blueprint.md) | Logic without code |
-| 4 | [C# and SDK](code-and-build.md) | Custom logic and EXE |
+| 4 | [Launcher build](code-and-build.md) | Custom logic and EXE |
 | 4 | [Exercises](practice.md) | Tasks and expected results |
 | All | [Features and progress](features.md) | State and version |
 | All | [Problems and limitations](known-issues.md) | Troubleshooting |

@@ -1,6 +1,6 @@
 # Workspace
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/workspace.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/workspace.md) | [Contents](README.md)
 
 Studio has its own title bar: its buttons minimize, maximize and restore, and close the window. Full screen is available from the View menu. Drag the free title-bar area to move the window, use edges and corners to resize, and double-click the title bar to maximize. `F11` toggles Studio full screen and `Esc` exits it. Maximized mode leaves room for the taskbar; Studio asks before closing with unsaved changes. The generated launcher's window is configured separately.
 
@@ -10,7 +10,7 @@ On startup Studio checks for two local libraries and built-in RU/EN help; the sc
 
 ![Studio local component checks](../images/startup-check-en.png)
 
-![Editor](../images/studio-en-light.png)
+![Editor](../images/visual-only-workspace-en.png)
 
 | Area | Purpose | Example |
 |---|---|---|
@@ -19,7 +19,7 @@ On startup Studio checks for two local libraries and built-in RU/EN help; the sc
 | Page list | Launcher screens | Add Settings |
 | Canvas | Future window | Drag a button |
 | Inspector | Selected element properties | Change width |
-| Bottom panel | Code and messages | Check C# errors |
+| Bottom panel | Messages and problems | Check project issues |
 
 The + button beside the tabs creates and opens a page; creation supports undo and redo.
 
@@ -29,7 +29,7 @@ Right-click the canvas, a component, layer, project, page, tab or text field for
 
 ## Quick actions and panels
 
-The Studio menu is in the title bar; drag its free space to move the window. The toolbar provides Open, Save, Undo and Redo on the left, Design, Code editor and Blueprint in the center, and Preview and Build EXE on the right. Preview and Build retain the normal saved-project requirements; unavailable actions are disabled.
+The Studio menu is in the title bar; drag its free space to move the window. The toolbar provides Open, Save, Undo and Redo on the left, Design and Blueprint in the center, and Preview and Build EXE on the right. Preview and Build retain the normal saved-project requirements; unavailable actions are disabled.
 
 The project panel now shows pages and the current page's layers together. Use + to add a page, search by layer name, or open the full-height layer view from its header icon. The project and selected element names remain visible, with full names and paths in tooltips. When multiple elements are selected, the inspector shows their count. Panel position and scale can still be changed and saved.
 
@@ -114,7 +114,7 @@ When the window becomes smaller, panels keep their own scrolling. Input fields r
 
 Point to a button, field or menu item to read its explanation. When an action is unavailable, the hint explains what to do first. If a label does not fit in the panel, point to it to read the full name.
 
-In Settings, clear **Hover hints** to hide ordinary explanations. Full names of shortened labels remain available. In the code editor this option turns off hover popups; code completion and error checks remain available. The setting is remembered after Studio closes.
+In Settings, clear **Hover hints** to hide ordinary explanations. Full names of shortened labels remain available. The setting is remembered after Studio closes.
 
 ![Hover hints switch in Settings](../images/studio-hints-en.png)
 
@@ -145,7 +145,7 @@ A .vcomponent file stores the block appearance and variants. Use system fonts or
 
 ![Studio help in light theme](../images/guide-scene-light-en.png)
 
-Help → Documentation opens the offline Wiki inside Studio. The sidebar lists all 20 articles in the selected language, including installation, first projects, layout, components, Blueprint, C#, SDK and other tools. Search above the list looks through all articles. Follow internal links and use Back and Forward to return to earlier articles. Tables, code examples and actual screenshots are displayed in each article. A separate button opens the web version if needed.
+Help → Documentation opens the offline Wiki inside Studio. The sidebar lists all 20 articles in the selected language, including installation, first projects, layout, components, Blueprint and other tools. Search above the list looks through all articles. Follow internal links and use Back and Forward to return to earlier articles. Tables, usage examples and actual screenshots are displayed in each article. A separate button opens the web version if needed.
 
 Theme examples: ![Dark theme](../images/studio-theme-dark-en.png) ![Light theme](../images/studio-theme-light-en.png)
 

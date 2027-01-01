@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/getting-started.md) | [All guides](README.md)
 
@@ -63,7 +63,7 @@ The goal is to open your own launcher in 10 minutes after Studio and the .NET SD
 | 4–5 | On Servers add a Back button with Home page action, Ctrl+S | Navigation works both ways |
 | 5–10 | File → Build launcher… → new folder outside the project → Build. Open `app/Vostok.Launcher.exe` | A separate window opens, both buttons navigate |
 
-Check the requirements in [C# and build](code-and-build.md#build-a-first-exe) before exporting. If setup reports a missing SDK, install the specified version from the official .NET website; do not count dependency installation as a completed exercise. On build failure, read details, fix the indicated problem and build into a new empty folder. Do not copy just the executable without the remaining files in app.
+Check the requirements in [Launcher build](code-and-build.md#build-a-first-exe) before exporting. If setup reports a missing SDK, install the specified version from the official .NET website; do not count dependency installation as a completed exercise. On build failure, read details, fix the indicated problem and build into a new empty folder. Do not copy just the executable without the remaining files in app.
 
 Keep the MyLauncher folder. The [next exercise](from-scratch.md) can extend this exact project with settings, data and custom logic. Keep the first working build.
 

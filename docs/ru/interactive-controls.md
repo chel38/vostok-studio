@@ -2,7 +2,7 @@
 
 Автор проекта: chel38.
 
-Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
+Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
 
 [English](../en/interactive-controls.md) | [Все разделы](README.md)
 
@@ -18,7 +18,7 @@
 
 Фрагмент проверочной сборки `0.1.0-dev`. Диапазон 0–20, значение 12, шаг 2.
 
-## Привязка без C#
+## Привязка данных
 
 Добавить локальный источник `status` с путём `status.json` по инструкции [Источники данных](data-sources.md). В тестовом каталоге сохранить:
 
@@ -36,35 +36,6 @@
 
 В этом примере путь `players` относится к отдельному тестовому JSON, указанному в настройках источника. Для вложенных полей использовать `status.players`, для массива — `0.title`. Текст принимает скалярные значения, флажок — `true/false`, ползунок и индикатор — число в допустимом диапазоне. При ошибке числовые и логические элементы сохраняют прежнее значение; подсказка показывает состояние привязки. Предпросмотр без разрешений не читает источники.
 
-## События с C#
-
-Создать `src/InputFeedback.cs`. Этот сценарий меняет подпись флажка при переключении.
-
-```csharp
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class InputFeedback : ILauncherScript, ILauncherInputHandler
-{
-    public Task StartAsync(ILauncherContext context, CancellationToken token)
-        => Task.CompletedTask;
-
-    public Task StopAsync(CancellationToken token) => Task.CompletedTask;
-
-    public async Task OnInputChangedAsync(ILauncherContext context,
-        LauncherInputChange change, CancellationToken token)
-    {
-        if (change.Checked is bool enabled)
-            await context.SetComponentTextAsync(change.PageId, change.ComponentId,
-                enabled ? "Enabled" : "Disabled", token);
-    }
-}
-```
-
-Для ползунка `change.SliderValue` содержит новое число. Чтобы прочитать или изменить текущее состояние, использовать `ILauncherInputState.GetToggleAsync`, `SetToggleAsync`, `GetSliderAsync`, `SetSliderAsync`. Программное изменение обновляет контрол без пользовательского callback. Быстрые ожидающие изменения одного контрола могут объединяться. `ILauncherDataBindings.RefreshBindingsAsync` обновляет привязки страницы из сценария, `GetBindingStatus` возвращает состояние компонента.
-
-Для динамических списков и кэширования см. [источники данных](data-sources.md). Сложные вычисления задаются через Blueprint или собственный C#.
 ## Поля ввода
 
 В инспекторе поля есть раздел «Поле ввода»: тип (одна строка, несколько строк или пароль), вид рамки, допустимые символы, подсказка, значки слева и справа, цвета подсказки, фокуса и ошибки, размер отступов, максимум символов, маска и обязательность. Фон может быть сплошным, прозрачным, градиентным или стеклянным. Кнопка очистки удаляет введённое. Для пароля можно включить показ и скрытие символов; при уходе со страницы пароль очищается и не сохраняется в файле проекта или обычном текстовом состоянии. Передача пароля сервису входа потребует отдельного защищённого подключения.

@@ -4,7 +4,7 @@ Project author: chel38.
 
 [Русский](../ru/from-scratch.md) | [Contents](README.md) | [Versions](features.md)
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 | Page | Components | Action |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://githu
 
 Actual development layout screenshot in Russian, showing a navigation setting. It does not depict the exact result of this lesson.
 
-Continue with [servers](tools.md), [data sources](data-sources.md) and [user C#](code-and-build.md). Features marked 0.1.0-dev require the matching build.
+Continue with [servers](tools.md), [data sources](data-sources.md) and [launcher build](code-and-build.md). Features marked 0.1.0-dev require the matching build.
 
 ## Extend the same project
 
@@ -31,7 +31,7 @@ Continue with [servers](tools.md), [data sources](data-sources.md) and [user C#]
 |---|---|---|
 | Simple logic | Add a heading `Waiting` to Settings, open [Blueprint](blueprint.md), connect On start, a Boolean value, Branch and two Set text actions | Logic validation is clear; both branches respond to test values |
 | Data binding | Configure local JSON `status.json` using the [source example](data-sources.md), select `players` | A valid file shows the result; missing or invalid data shows an error |
-| Hybrid | Add a separate Refresh button in the same project; use [C# and SDK](code-and-build.md), keep the existing graph and pages | Trial build passes; the separate EXE runs the script and page navigation remains |
+| Visual logic | Add a Refresh button, data source, success and failure branches in Blueprint | Save and verify the second EXE |
 | Game platform | Configure the [training profile without a real game](platforms.md); check nickname and address requirements | Invalid input does not start a connection; real clients are tested separately |
 | Final | Build into a new folder, open the EXE, repeat every check | The first build is unchanged and the second has the added logic |
 
@@ -49,4 +49,4 @@ On start → Branch ── true ──→ Set text ← Blueprint ready
 
 ![Actual training project graph](../images/learning-route-graph-en.png)
 
-Two separate exported EXEs verified both branches: `Blueprint ready` and `Blueprint error`. User C# read the actual heading value; the original first build remained unchanged. Source and platform exercises run separately; no real game was launched.
+Verify both branches separately: Blueprint ready and Blueprint error. The first build and original pages must remain unchanged. This exercise does not launch a real game.

@@ -1,6 +1,6 @@
 # Blueprint: logic without writing code
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/blueprint.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
 **Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; Not every node has been fully checked yet.
 
@@ -43,7 +43,7 @@ Button click → Condition
 
 Inspect which node ran and where it failed. Close the trace, change the condition and repeat. Node color and position help navigate; inspect values as well as appearance.
 
-Hybrid mode combines graphs and C# in the user project. Contracts are described in [C# and SDK](code-and-build.md). Do not run unknown code. The complete node library, advanced loops and error handling, hybrid debugging and real-game tests still require acceptance. This example is not a guarantee of public release availability.
+New projects use visual graphs. Existing custom-code nodes are retained for compatibility; replace them with visual blocks during migration.
 
 ## Debugging
 
@@ -117,57 +117,13 @@ Up to 64 declared text, number or boolean keys. Never store passwords, tokens, p
 ![Standalone test EXE: second run displays the saved number](../images/blueprint-storage-launch.png)
 
 
-## Multi-parameter C# and Blueprint (SDK API 1.2)
-
-Add C# function with parameters, name it `combine` and choose version `1`. Open Function parameters. Inputs: `amount` (Number), `label` (Text). Outputs: `total` (Number), `caption` (Text). The version and ordered signature match C#. Connect both `success` and `failure`. Consume returned values only after success; `status` explains failure.
-
-![Function parameters](../images/hybrid-signature-en.png)
-
-```csharp
-using System.Collections.Generic;
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class Combine : ILauncherScript, ILauncherBlueprintTypedFunction
-{
-    public string Name => "combine";
-    public int Version => 1;
-    public IReadOnlyList<BlueprintCallPort> Inputs =>
-        new BlueprintCallPort[] { new("amount", BlueprintValueType.Number),
-                                  new("label", BlueprintValueType.Text) };
-    public IReadOnlyList<BlueprintCallPort> Outputs =>
-        new BlueprintCallPort[] { new("total", BlueprintValueType.Number),
-                                  new("caption", BlueprintValueType.Text) };
-    public Task StartAsync(ILauncherContext c, CancellationToken t) => Task.CompletedTask;
-    public Task StopAsync(CancellationToken t) => Task.CompletedTask;
-    public Task<IReadOnlyDictionary<string, BlueprintValue>> InvokeAsync(
-        ILauncherContext c, IReadOnlyDictionary<string, BlueprintValue> input, CancellationToken t)
-    {
-        t.ThrowIfCancellationRequested();
-        IReadOnlyDictionary<string, BlueprintValue> result =
-            new Dictionary<string, BlueprintValue> {
-                ["total"] = BlueprintValue.FromNumber(input["amount"].Number!.Value + 1),
-                ["caption"] = BlueprintValue.FromText(input["label"].Text + "!")
-            };
-        return Task.FromResult(result);
-    }
-}
-```
-
-From C#, call a named graph function using `ILauncherBlueprintTypedFunctions.CallBlueprintAsync`. Supply the input dictionary, check `result.Outcome == LauncherOperationOutcome.Success`, then read `result.Outputs`. Reentering an active graph is denied. Up to eight inputs and eight outputs. Safe Preview does not run user C#: the node returns Unsupported, not fake success. Build and launch the trusted standalone EXE.
-
-![Both directions in the actual EXE](../images/hybrid-typed-exe.png)
-
-![Denial in safe Preview](../images/hybrid-typed-preview.png)
-
 ## Project servers (API 1.3)
 
 Select server, set nickname, read state, query, launch and process checks share the [configured server directory](platforms.md). The success branch does not prove a player joined a server. Check the outcome and grants.
 
 ## Read sources (4.3)
 
-The field-read node uses a permitted source by ID, including HTTP/HTTPS, JSON/CSV and custom C# providers. Success requires a validated response and matching field. See [Data sources](data-sources.md) for connection testing.
+The field-read node uses a permitted source by ID, including HTTP/HTTPS, JSON/CSV. Success requires a validated response and matching field. See [Data sources](data-sources.md) for connection testing.
 
 ## Typed source reads
 

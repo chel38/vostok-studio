@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/platforms.md) | [All guides](README.md)
 
@@ -34,7 +34,7 @@ The catalog has 18 entries. Documented means the parameter format is known, not 
 
 | Field | Example and purpose |
 |---|---|
-| Profile ID | `samp`, unique name for Blueprint and C# |
+| Profile ID | `samp`, unique name for Blueprint |
 | Name, version | `SA-MP`, `0.3.7`. Version is declared metadata, not client validation. |
 | Client executable | `samp.exe`, relative to the folder selected by the player |
 | Client files | `gta_sa.exe`, `samp.dll`, one per line |
@@ -58,38 +58,13 @@ Fields: `{host}` is IP/hostname, `{port}` is game port, `{endpoint}` is address 
 
 For a practice test, create a profile named `fixture`, EXE `where.exe`, empty file list, argument `/?` on one line, status query disabled, nickname required. This is a Windows system utility requiring no game. Add a button and the file `src/PlatformFeedback.cs`:
 
-```csharp
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class PlatformFeedback : ILauncherScript, ILauncherButtonHandler
-{
-    public Task StartAsync(ILauncherContext context, CancellationToken token)
-        => Task.CompletedTask;
-
-    public Task StopAsync(CancellationToken token) => Task.CompletedTask;
-
-    public async Task<bool> OnButtonAsync(ILauncherContext context,
-        string pageId, string componentId, CancellationToken token)
-    {
-        if (context is not ILauncherPlatforms platforms) return false;
-        var endpoint = new PlatformEndpoint("127.0.0.1", 7777);
-        var result = await platforms.LaunchPlatformAsync("fixture",
-            new PlatformLaunchRequest(endpoint, "Player_1"), token);
-        await context.SetComponentTextAsync(pageId, componentId, result.ToString(), token);
-        return true;
-    }
-}
-```
-
 [Build the EXE](code-and-build.md), start it and choose the system utility directory (usually `C:\Windows\System32`). Click the button and review the displayed EXE and arguments. `where.exe` starts only after confirmation. The button displays `Success` when the process starts or `Denied` when permission is refused. The script handles every button, so use a separate test layout.
 
 ## Query status
 
 In a script with profile ID `samp` and protocol `samp`, call `QueryPlatformAsync("samp", new PlatformEndpoint(host, port), token)`. Querying requires a separate permission at launch. `Success` contains the server name, player count and capacity in `Status`. An exceeded deadline returns `Timeout`, refusal returns `Denied`, invalid input returns `InvalidRequest`, and another failure returns `Failed`.
 
-`LaunchPlatformAsync` validates required files and confirms each launch. `Success` means the process started. `ManualConnectionRequired` means the client opened and the player joins manually in the game menu. `Unsupported` means the operation is not offered. Additional protocols and actual game-client acceptance remain under development. Blueprint and C# use the same contract. [Data sources](data-sources.md) support configurable HTTPS/JSON and CSV.
+`LaunchPlatformAsync` validates required files and confirms each launch. `Success` means the process started. `ManualConnectionRequired` means the client opened and the player joins manually in the game menu. `Unsupported` means the operation is not offered. Additional protocols and actual game-client acceptance remain under development.  [Data sources](data-sources.md) support configurable HTTPS/JSON and CSV.
 
 ## Server directory and nickname without code
 
@@ -115,17 +90,8 @@ Open file verification in the platform editor. Additional verification is disabl
 
 Choose Cfx HTTP or HTTPS in the platform profile. A separate query port overrides the game port. The adapter requests public `dynamic.json` without credentials or redirects, with normal HTTPS certificate validation. Unavailable metadata becomes an error rather than invented player counts. [Cfx documentation](https://docs.fivem.net/docs/server-manual/proxy-setup/). Checked against a local test endpoint, not a live game project.
 
-## Shared Blueprint and C# directory (API 1.3)
+## Shared Blueprint server directory
 
-Blueprint exposes selection, nickname, current state, query, launch and process checks. Code uses the same selection. For example, inside a handler after checking `context is ILauncherServerDirectory servers`:
+In Blueprint, check the launch result and process state; denial, timeout and missing files are not successful connections.
 
-```csharp
-if (servers.SelectServer("main"))
-{
-    servers.SetServerNickname("Player_1");
-    var result = await servers.QuerySelectedServerAsync(token);
-    // Check result.Outcome before reading result.Status.
-}
-```
-
-`ILauncherPlatformProcessStatus.GetPlatformProcessState` reports the adapter's own process. `MissingFiles`, `VerificationFailed`, `AlreadyRunning`, `Denied`, `Timeout` and other outcomes are not successful connections. Physical acceptance with live clients and game servers remains outstanding.
+In Blueprint, check the launch result and process state; denial, timeout and missing files are not successful connections.
