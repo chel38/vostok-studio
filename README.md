@@ -16,7 +16,7 @@ Vostok Launcher Studio — программа для создания собст
 - Собственные шаблоны, повторно используемые модули и машина времени для проекта.
 - Git для пользовательских лаунчеров, настраиваемые материалы и оплата через свой сервис.
 
-Студия в разработке. Публичный установщик самой Studio и стабильный выпуск ещё не опубликованы. Работа с конкретным игровым клиентом зависит от выбранного способа подключения и настроек проекта.
+Доступен [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), версия 00.01.94c6df968bb9.0250. [Скачать установщик Windows x64 (90,7 МБ)](https://github.com/chel38/vostok-studio/releases/download/v0.1.0-preview.9/VostokStudio-00.01.94c6df968bb9.0250-win-x64-setup.exe). Это предварительная версия без цифровой подписи Windows. Стабильный выпуск ещё не готов. Работа с конкретным игровым клиентом зависит от выбранного способа подключения и настроек проекта.
 
 [Документация на русском](docs/ru/README.md) | [Обучение с нуля](docs/ru/getting-started.md)
 
@@ -36,7 +36,7 @@ Vostok Launcher Studio is a Windows application for creating game launchers. Des
 - Custom templates, reusable modules and project Time Machine.
 - Git for launcher projects, configurable materials and author-backend checkout.
 
-Studio is under development. Studio’s public installer and stable release are not published yet. Actual game client support depends on configured connection and project settings.
+[Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), version 00.01.94c6df968bb9.0250, is available. [Download the Windows x64 installer (90.7 MB)](https://github.com/chel38/vostok-studio/releases/download/v0.1.0-preview.9/VostokStudio-00.01.94c6df968bb9.0250-win-x64-setup.exe). This is a pre-release without Windows publisher signing. Stable release is not yet ready. Actual game client support depends on configured connection and project settings.
 
 [English documentation](docs/en/README.md) | [Getting started](docs/en/getting-started.md)
 
