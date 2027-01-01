@@ -6,13 +6,12 @@ Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://githu
 
 [Русский](../ru/code-and-build.md) | [Manual](README.md)
 
-```mermaid
-flowchart LR
-    A[Saved layout] --> B[Preview]
-    A --> C[Build]
-    D[C# from src] --> C
-    C --> E[Optional source project]
-    C --> F[Application app]
+```text
+Saved layout ──→ Preview
+     │
+     └─────────→ Build ← C# from src
+                   ├─→ app application
+                   └─→ optional launcher source
 ```
 ## Code editor workspace
 
@@ -188,7 +187,7 @@ The complete fixture also checks navigation, events, progress and rejection of a
 
 ![Completion of a configured source ID](../images/sdk-source-id.png)
 
-Data and platform operations still return `LauncherDataOutcome` and `PlatformOutcome`; separately inspect the status and returned data. The host checks permission for `RequestEffectResultAsync`. The example does not download or launch anything. Programmatic project structure authoring and advanced Blueprint/C# integration have separate acceptance criteria. Trusted arbitrary C# in exported EXEs has current Windows user permissions, not a sandbox.
+Data and platform operations still return `LauncherDataOutcome` and `PlatformOutcome`; separately inspect the status and returned data. The host checks permission for `RequestEffectResultAsync`. The example does not download or launch anything. Use the project structure editor for layout changes; see the Blueprint/C# examples below. Trusted arbitrary C# in exported EXEs has current Windows user permissions, not a sandbox.
 
 ## SDK API 1.1: save a preference
 

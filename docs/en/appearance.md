@@ -194,7 +194,7 @@ Select a component and open Component sounds. Choose an event and an existing au
 | Hover | The pointer enters an enabled item |
 | Click | The item is clicked |
 | Request success / error | When an actual data request finishes |
-| Notification | Scheduled for the notification logic in 2.12 |
+| Notification | The selected sound when a notification appears in the launcher |
 
 A single short event sound channel avoids overlap and rapid repetition. Each excerpt is limited to 30 seconds; zero volume is silent. Mute all launcher event sounds applies across the project. The launcher author is responsible for obtaining the necessary rights to distribute media.
 

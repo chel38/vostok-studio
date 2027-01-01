@@ -33,11 +33,10 @@ Select Validate logic to see the number of detected problems. A red badge on a b
 
 Create a training project with a button and save it. Open Blueprint from Tools. Choose the button event, then add a condition and actions from the available list. Connect the event output to the condition input, connect the true branch to a success action and the other to error handling. Save and run the Blueprint preview. Use fixture values instead of a live server address.
 
-```mermaid
-flowchart TD
-    A["Button click"] --> B{"Condition satisfied?"}
-    B -->|Yes| C["Action"]
-    B -->|No| D["Show a message"]
+```text
+Button click → Condition
+                 ├─ Yes → Action
+                 └─ No  → Show a message
 ```
 
 ![Execution trace](../images/blueprint-trace-dark-en.png)

@@ -28,7 +28,7 @@ Project author: chel38. [Русский](../ru/features.md) | [Contents](README.
 | C# diagnostics and EXE build | Preview 9 | Project diagnostics, API 1.0, ID suggestions, rename, test compilation and separate EXE; hands-on acceptance pending | [Code](code-and-build.md) |
 | Blueprint and C# hybrid | Preview 9 | Editor, connections, saving, preview and export checked; full logic acceptance pending | [Blueprint](blueprint.md) |
 | Typed Blueprint actions and local settings | Preview 9 / API 1.1 | Local node, denied action, standalone EXE and persistence checks; physical acceptance pending | [Blueprint](blueprint.md) |
-| 3.4 Hybrid functions, code layout, part editing and dependency map | Preview 9 / API 1.2 | Local editor, EXE, layout and reference checks; physical acceptance pending | [Blueprint](blueprint.md), [Tools](tools.md) |
+| Hybrid functions, code layout, part editing and dependency map | Preview 9 / API 1.2 | Local editor, EXE, layout and reference checks; physical acceptance pending | [Blueprint](blueprint.md), [Tools](tools.md) |
 | C# preview | Preview 9 | Separate trusted process, cancellation, temporary copy and denied SDK effects verified locally; not a sandbox | [Code](code-and-build.md) |
 | Game platform catalog and custom profile | Preview 9 | 18 entries, separate arguments and game folder, tested UDP fixture; real clients not accepted | [Platforms](platforms.md) |
 | Server directory, nickname, Cfx status, client inspection | Preview 9 / API 1.3 | Local tests and standalone EXE with fixture adapter; live games pending | [Platforms](platforms.md) |
@@ -38,7 +38,7 @@ Project author: chel38. [Русский](../ru/features.md) | [Contents](README.
 | Editable vectors, Pen, compound shapes and masks | Preview 9 | Preview/EXE checks passed locally; hands-on acceptance pending | [Appearance](appearance.md) |
 | Launcher glass, backdrop blur and shadows | Preview 9 | Checked in Preview/EXE, solid fallback available | [Appearance](appearance.md) |
 | Installed and project TTF/OTF fonts, typography | Preview 9 | Local development checks for export and fallback | [Appearance](appearance.md) |
-| Video and audio library, event sounds | Preview 9 | MP4/WAV tested in Preview and EXE. Other codecs depend on Windows; notifications in the logic stage | [Appearance](appearance.md) |
+| Video and audio library, event sounds | Preview 9 | MP4/WAV tested in Preview and EXE. Other codecs depend on Windows; notification sounds have separate settings | [Appearance](appearance.md) |
 | Timeline, transitions, pointer response and custom cursors | Preview 9 | Preview/EXE test scenarios; marker actions are connected separately | [Appearance](appearance.md) |
 | Custom window buttons and protruding elements | Preview 9 | Checked locally in Preview/EXE: custom frame, transparency, resizing, responsive and scroll modes; hands-on acceptance pending | [Window](launcher-window.md) |
 | Editable blocks, manual lists, tabs, menus, tables and charts | Preview 9 | Checked locally; general events remain separate work | [Components](user-guide.md) |

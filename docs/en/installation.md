@@ -24,7 +24,7 @@ Keep your own project directory when uninstalling. A clean Windows installation,
 
 ## How to identify a version
 
-Studio displays the version of the running build. Compare it with the downloaded package name and release description. Test builds are for evaluation, not everyday use; a verified SHA-256 checksum helps detect download corruption. A checksum alone is not a digital signature.
+Studio and the upper-right corner of its built-in guide display the running build version. The direct link above identifies the verified reference release when this article was prepared; browse the official Releases page for newer distributions. Compare it with the downloaded package name and release description. Test builds are for evaluation, not everyday use; a verified SHA-256 checksum helps detect download corruption. A checksum alone is not a digital signature.
 
 ## Online installer
 
