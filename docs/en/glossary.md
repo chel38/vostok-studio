@@ -1,6 +1,6 @@
 # Plain-language glossary
 
-Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/glossary.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/glossary.md) | [Contents](README.md)
 
 | Word | Meaning |
 |---|---|

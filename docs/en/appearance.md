@@ -1,6 +1,6 @@
 # Properties and appearance
 
-Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/appearance.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/appearance.md) | [Contents](README.md)
 
 Select an element on the canvas. Its properties appear on the right. Change one value at a time and observe the result. Numbers set position and size; colors can use #RRGGBB, for example #FFC83D.
 
@@ -194,7 +194,7 @@ Select a component and open Component sounds. Choose an event and an existing au
 | Hover | The pointer enters an enabled item |
 | Click | The item is clicked |
 | Request success / error | When an actual data request finishes |
-| Notification | Scheduled for the notification logic in 2.12 |
+| Notification | The selected sound when a notification appears in the launcher |
 
 A single short event sound channel avoids overlap and rapid repetition. Each excerpt is limited to 30 seconds; zero volume is silent. Mute all launcher event sounds applies across the project. The launcher author is responsible for obtaining the necessary rights to distribute media.
 

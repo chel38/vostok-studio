@@ -1,6 +1,6 @@
 # Blueprint: logic without writing code
 
-Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/blueprint.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
 **Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; Not every node has been fully checked yet.
 
@@ -33,11 +33,10 @@ Select Validate logic to see the number of detected problems. A red badge on a b
 
 Create a training project with a button and save it. Open Blueprint from Tools. Choose the button event, then add a condition and actions from the available list. Connect the event output to the condition input, connect the true branch to a success action and the other to error handling. Save and run the Blueprint preview. Use fixture values instead of a live server address.
 
-```mermaid
-flowchart TD
-    A["Button click"] --> B{"Condition satisfied?"}
-    B -->|Yes| C["Action"]
-    B -->|No| D["Show a message"]
+```text
+Button click → Condition
+                 ├─ Yes → Action
+                 └─ No  → Show a message
 ```
 
 ![Execution trace](../images/blueprint-trace-dark-en.png)

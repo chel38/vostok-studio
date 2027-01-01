@@ -1,12 +1,14 @@
 # Installation and first launch
 
-Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/installation.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/installation.md) | [Contents](README.md)
 
 ## Where to obtain Studio
 
-Setup is available from the [official Releases page](https://github.com/chel38/vostok-studio/releases). [Preview 8](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.8) is for evaluation and testing. Its description lists the exact version, size and SHA-256. Setup is not yet Windows-signed; do not download copies from third-party sites.
+Setup is available from the [official Releases page](https://github.com/chel38/vostok-studio/releases). [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9) is for evaluation and testing. Its description lists the exact version, size and SHA-256. Setup is not yet Windows-signed; do not download copies from third-party sites.
 
-Windows x64 is the intended platform. Exact requirements will be provided with each release. The installer should prepare required components. The development build uses .NET 10 Desktop Runtime and WebView2; building a launcher in the development workflow requires the .NET SDK. See [C# and build](code-and-build.md).
+Preview 9 targets Windows x64. Setup offers an installation folder, installs Studio and creates a shortcut and uninstaller. .NET 10 Desktop Runtime and WebView2 are prepared if needed. To build your own launcher, see [C# and build](code-and-build.md).
+
+[Download the Windows x64 installer (90.7 MB)](https://github.com/chel38/vostok-studio/releases/download/v0.1.0-preview.9/VostokStudio-00.01.94c6df968bb9.0250-win-x64-setup.exe). Version 00.01.94c6df968bb9.0250. SHA-256: `5775bd009356f961671485ad3b633db664e30137de6d387136acd602aac5dfbe`. The payload is signed; Windows publisher signing is not yet available. This is a pre-release.
 
 ## After installation
 
@@ -22,7 +24,7 @@ Keep your own project directory when uninstalling. A clean Windows installation,
 
 ## How to identify a version
 
-Studio displays the version of the running build. Compare it with the downloaded package name and release description. Test builds are for evaluation, not everyday use; a verified SHA-256 checksum helps detect download corruption. A checksum alone is not a digital signature.
+Studio and the upper-right corner of its built-in guide display the running build version. The direct link above identifies the verified reference release when this article was prepared; browse the official Releases page for newer distributions. Compare it with the downloaded package name and release description. Test builds are for evaluation, not everyday use; a verified SHA-256 checksum helps detect download corruption. A checksum alone is not a digital signature.
 
 ## Online installer
 

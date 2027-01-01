@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Version: 0.1.0-dev, development build. No public release yet. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/interactive-controls.md) | [All guides](README.md)
 
@@ -64,7 +64,7 @@ public sealed class InputFeedback : ILauncherScript, ILauncherInputHandler
 
 For a slider, `change.SliderValue` contains the new number. Use `ILauncherInputState.GetToggleAsync`, `SetToggleAsync`, `GetSliderAsync` and `SetSliderAsync` to read or change current state. Programmatic updates refresh the control without a user callback. Rapid pending changes for one control may be coalesced. `ILauncherDataBindings.RefreshBindingsAsync` refreshes a page from a script and `GetBindingStatus` returns its component status.
 
-Dynamic lists, custom expressions and caching remain under development.
+See [data sources](data-sources.md) for dynamic lists and caching. Define more complex calculations with Blueprint or your own C#.
 ## Input fields
 
 The Input field section controls mode (single line, multiple lines or password), border style, allowed characters, placeholder, left and right glyphs, placeholder/focus/error colors, padding, maximum length, mask and required status. The background may be solid, transparent, gradient or glass. Clear removes the current value. Password controls can reveal or hide characters; leaving the page clears the secret. It is not stored in the project or generic text state. Sending credentials to a sign-in service requires a separate secure integration.
