@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Version: 0.1.0-dev, development build. No public release yet. [Feature status](features.md).
+Version: 0.1.0-dev, development build. This development build is not a stable release. [Feature status](features.md).
 
 [Русский](../ru/code-and-build.md) | [Manual](README.md)
 
@@ -14,6 +14,10 @@ flowchart LR
     C --> E[Optional source project]
     C --> F[Application app]
 ```
+## Code editor workspace
+
+The active file tab is marked with a colored outline. Line numbers and a margin for hints are on the left; a compact file overview is on the right. Code colors follow the Studio light or dark theme. The area below displays actual project problems and save status. To see more lines, hide the main bottom panel through the View menu; the code editor's own diagnostics remain available.
+
 ## Preview without building
 
 Save the layout and choose **File → Preview saved layout…**. A separate window opens with the launcher appearance, progress bars and page navigation. Preview requires the .NET 10 Desktop Runtime. User C# is not loaded or compiled and external actions are disabled. After editing in Studio, save the layout, close the preview window and open it again.
@@ -107,7 +111,7 @@ Saved C# files under `src` are compiled, up to 128 files and 8 MiB. `bin` and `o
 
 ## Diagnostic example
 
-![Example error in training C#](../images/code-editor-ru.png)
+![Example error in training C#](../images/code-editor-en.png)
 
 The fixture shows an undeclared name, missingName. Check the spelling or declare the variable before using it. Select Analyze again. Do not remove required behavior simply to eliminate a warning.
 

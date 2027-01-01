@@ -6,7 +6,7 @@ Studio has its own title bar: its buttons minimize, maximize and restore, and cl
 
 ![Studio custom frame](../images/studio-frame-en.png)
 
-On startup Studio checks for two local libraries and built-in RU/EN help; the screen shows the component and the fraction of checks completed. An error identifies a missing component. The checks do not use the network or verify authenticity or updates.
+On startup Studio checks for two local libraries and built-in RU/EN help; the screen shows the component and the fraction of checks completed. An error identifies a missing component. An installed copy also verifies the file checksums. Network checks run after the window opens, if enabled. See [component checks](installation.md).
 
 ![Studio local component checks](../images/startup-check-en.png)
 
@@ -27,6 +27,14 @@ Right-click the canvas, a component, layer, project, page, tab or text field for
 
 ![Canvas context menu in a development build](../images/studio-context-en.png)
 
+## Quick actions and panels
+
+The Studio menu is in the title bar; drag its free space to move the window. The toolbar provides Open, Save, Undo and Redo on the left, Design, Code editor and Blueprint in the center, and Preview and Build EXE on the right. Preview and Build retain the normal saved-project requirements; unavailable actions are disabled.
+
+The project panel now shows pages and the current page's layers together. Use + to add a page, search by layer name, or open the full-height layer view from its header icon. The project and selected element names remain visible, with full names and paths in tooltips. When multiple elements are selected, the inspector shows their count. Panel position and scale can still be changed and saved.
+
+![Project and layers together](../images/studio-project-layers-en.png)
+
 ## Project and pages
 
 1. Create a project and save with Ctrl+S.
@@ -43,6 +51,10 @@ Ctrl+Z undoes adding, duplicating, deleting and reordering pages, and Ctrl+Y rep
 
 Light and dark themes change the editor, not the finished launcher. Accent button text is selected for contrast, and keyboard focus in shared controls has an outline. The accent highlights editor controls. Autosave waits about 1.5 seconds after edits to an already saved project. The grid helps place elements; snapping to the grid and objects helps align them. Reset the layout if panels are lost. Reset all affects a wider set of settings.
 
+The Pen button on the canvas is highlighted while drawing is enabled. Press it again to turn drawing off. Checkboxes and switches show the selected value clearly. An outline marks the currently focused input without moving its text. Unavailable actions are dimmed. Sliders can be moved with the mouse or arrow keys. To turn off smooth reactions, enable Reduce motion.
+
+![Selected pen, checkboxes, fields and dropdown](../images/studio-pen-en.png)
+
 **Visual effects** enable translucent panel materials, a soft shadow and real blur of Studio’s decorative background layer. Text, the canvas, code and controls are not blurred; menus and dropdowns remain opaque. The Windows desktop behind the window is not blurred. The setting persists; high contrast and unsupported graphics automatically use the opaque fallback.
 
 **Reduce motion** disables short transitions for scenes, panels, tabs, the drop-down list and status line and persists after restart. Disabling visual effects or Windows animations also disables transitions; input is not delayed.
@@ -57,9 +69,8 @@ The document tab and selection list show a keyboard-focus outline. If a color in
 
 ![Pressed button in light theme](../images/controls-pressed-light-en.png)
 
-Studio buttons use subtle 4 DIP rounding; the created launcher’s components keep the styling specified in the project.
+By default Studio buttons and fields use 8 device-independent units of rounding; cards and panels have larger corners. Primary buttons use a gentle gradient derived from the chosen accent and keep readable text. Apply and Cancel stay at the bottom of the appearance dialog while the settings scroll. The created launcher’s components keep the styling specified in the project.
 
-![Pressed Studio button](../images/buttons-4dip-light-en.png)
 
 ![Keyboard shortcuts](../images/keyboard-shortcuts.png)
 
@@ -269,3 +280,11 @@ Create a tag such as `v1.0.0` or `v1.0.0-beta.1` and push it after reviewing the
 GitHub creates a draft, uploads verified files, then publishes. GitLab uploads files to the package registry before creating the release record with links. An error may leave a draft or partial package; review the provider before retrying. Do not treat a release as complete until the provider confirms it. Unsigned installers are clearly identified; digital signatures and hashes do not replace application safety checks.
 
 Official references: [GitHub Releases](https://docs.github.com/en/rest/releases/releases), [GitHub release assets](https://docs.github.com/en/rest/releases/assets), [GitLab releases](https://docs.gitlab.com/api/releases/), [GitLab packages](https://docs.gitlab.com/user/packages/generic_packages/).
+
+## Studio appearance
+
+Open Settings and select Appearance. Choose the theme, accent, canvas backdrop and font. Enable or disable visual effects, adjust glass intensity from 0 to 100%, and rounding of the main native Studio controls from 50 to 150% of the default. At 0% glass the background is opaque. Reduce motion removes animated transitions independently of intensity. Use the sample controls to try focus, presses, typing and checking without changing the project.
+
+Apply saves preferences, Cancel keeps the previous ones, and Reset restores the default draft in the dialog before applying. Launcher project settings are unchanged.
+
+![Studio appearance settings](../images/studio-appearance-new-en.png)
