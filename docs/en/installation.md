@@ -4,7 +4,7 @@ Project author: chel38. Version 0.1.0-dev, development build. [Русский](.
 
 ## Where to obtain Studio
 
-No public installer is available at the time of this review. Do not fetch old copies from third-party websites. Verified builds will appear on the [Releases page](https://github.com/chel38/vostok-studio/releases).
+Setup is available from the [official Releases page](https://github.com/chel38/vostok-studio/releases). [Preview 8](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.8) is for evaluation and testing. Its description lists the exact version, size and SHA-256. Setup is not yet Windows-signed; do not download copies from third-party sites.
 
 Windows x64 is the intended platform. Exact requirements will be provided with each release. The installer should prepare required components. The development build uses .NET 10 Desktop Runtime and WebView2; building a launcher in the development workflow requires the .NET SDK. See [C# and build](code-and-build.md).
 
@@ -26,16 +26,36 @@ Studio displays the version of the running build. Compare it with the downloaded
 
 ## Online installer
 
-When an official release becomes available, download setup from Releases, select the folder and confirm installation of Microsoft components if required. The SDK is needed for launcher builds, not ordinary editing. The wizard shows the current file, percentage and downloaded size. Downloads can be cancelled or retried after an error. Running setup again in the same folder can repair Studio files. Store projects separately from Studio; uninstalling should not remove personal projects. The test installer has been checked locally, but no public release is available yet. Clean Windows installation is required before release.
+Download setup from the official Releases page, select the folder and confirm installation of Microsoft components if required. The SDK is needed for launcher builds, not ordinary editing. The wizard shows the current file, percentage and downloaded size. Downloads can be cancelled or retried after an error. Running setup again in the same folder can repair Studio files. Store projects separately from Studio; uninstalling should not remove personal projects. Installation, repair and removal have been checked locally. A clean Windows test remains required before a stable release.
 
 ## Updating Studio itself
 
 1. Open Help → Studio updates.
 2. Enable checks. If necessary, expand the verification key settings and enter the public key obtained from the Studio author. Without a trusted key, no check takes place.
-3. Select Check for updates, or enable checks at startup and every six hours.
+3. Select Check for updates, or enable background checks after startup and every six hours.
 4. When a verified newer version is available, choose Download and install. Save open projects and confirm installation. Studio files are not replaced without confirmation.
 5. If setup cannot finish, a verified previous copy is retained for recovery. Without internet, the current Studio remains usable.
 
 ![Studio update settings in a development build](../images/studio-update-settings-en.png)
 
 Official updates will be available after a signed installer is released. Network checks are disabled by default.
+
+## Checking components while working
+
+Open Help → Studio component check. Local checks also run automatically after startup and every 15 minutes. They do not modify project files.
+
+| Check | Meaning |
+| --- | --- |
+| Studio files | Installed file checksums match, or repair using official setup is required. |
+| .NET build tools | Builds require x64 SDK 10.0.405 or a later patch in the same 10.0.4xx band. |
+| Code editor (WebView2) | Microsoft Edge runtime detected; Evergreen handles its updates. |
+| Installer builds | Checks for Inno Setup 6.7.3. |
+| Studio updates | Network checks require opt-in and a trusted author key. |
+
+![Example warning while working; test data](../images/studio-health-banner-en.png)
+
+An issue appears in a banner at the top. Select Details to view the reason and available action, or Dismiss until changed to keep working. A new issue appears again. Check again repeats the check. With network checks and a trusted key enabled, Studio also checks Microsoft's official metadata for a compatible SDK patch. Editing remains available offline.
+
+![Example component check results; test data](../images/studio-health-details-en.png)
+
+Third-party components are not installed automatically. Source buttons open official vendor websites: [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/), [Inno Setup](https://jrsoftware.org/inno-setup/downloads/old). Studio itself uses a signed release manifest; an invalid signature blocks the offer to install.

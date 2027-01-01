@@ -8,6 +8,14 @@ Blueprint is a diagram of actions. Instead of writing a long script, connect blo
 
 ![Blueprint editor](../images/blueprint-dark-en.png)
 
+## Connection colors and graph validation
+
+A solid yellow line controls the order of actions. A dashed blue link carries text, orange carries a number, and green carries a yes/no value. Colored dots identify input and output types; a legend is available at the bottom of the canvas.
+
+Select Validate logic to see the number of detected problems. A red badge on a block means something needs fixing; hover over it to see the explanation. Double-click a problem to select and reveal its block. Validate again after repairing the connection. Validation does not launch a game or download files.
+
+![Graph validation](../images/blueprint-diagnostic-en.png)
+
 ## Editor controls
 
 | Button | Purpose |
