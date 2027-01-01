@@ -2,16 +2,16 @@
 
 Project author: chel38.
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/data-sources.md) | [All guides](README.md)
 
-A launcher can read public JSON and CSV over HTTP/HTTPS, local files and permitted custom C# sources. Configure a source in Studio and approve access when starting the exported EXE.
+A launcher can read public JSON and CSV over HTTP/HTTPS, local files. Configure a source in Studio and approve access when starting the exported EXE.
 
 ## Configure a source
 
 1. Open a project and choose **Tools → Data sources…**.
-2. Click **Add**. Enter the ID, kind and URL or path. The ID is the unique name used in C#.
+2. Click **Add**. Enter the ID, kind and URL or path. The ID is the unique name used in visual bindings and Blueprint.
 3. For JSON, enter required fields such as `players=Number`. If the response contains a separate boolean success flag, enter its name in **Success field**. It must be `true`.
 4. Click **Save**, then save the project.
 
@@ -23,7 +23,6 @@ Source dialog in development build `0.1.0-dev`.
 | --- | --- | --- |
 | `https-json` / `http-json` | Public project API endpoint | GET. Timeout 1–60 s. Plain HTTP is for public data only. |
 | `https-csv` / `http-csv` | Public table endpoint | GET; CSV with a header row. |
-| `custom` | C# provider ID | Custom protocol through explicitly approved author code. |
 | `local-json` | `status.json` | Relative path inside the directory selected by the user. |
 | `local-csv` | `news.csv` | UTF-8, first row contains unique field names. Delimiter `,`, `;` or `tab`. Fields are returned as strings. |
 
@@ -37,36 +36,7 @@ Create a test directory outside the project, containing `status.json`:
 {"players":12}
 ```
 
-Add a source named `status`, kind `local-json`, path `status.json`, field `players=Number`. Add a button to a page. Create `src/SourceFeedback.cs` and insert the code. It handles any button that invokes the script and changes its caption.
-
-```csharp
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class SourceFeedback : ILauncherScript, ILauncherButtonHandler
-{
-    public Task StartAsync(ILauncherContext context, CancellationToken token)
-        => Task.CompletedTask;
-
-    public Task StopAsync(CancellationToken token) => Task.CompletedTask;
-
-    public async Task<bool> OnButtonAsync(ILauncherContext context,
-        string pageId, string componentId, CancellationToken token)
-    {
-        if (context is not ILauncherDataSources sources) return false;
-        var result = await sources.ReadDataAsync("status", token);
-        string label = result.Outcome == LauncherDataOutcome.Success &&
-            result.Data is { } data && data.TryGetProperty("players", out var players) &&
-            players.TryGetInt32(out int count)
-            ? $"Players: {count}" : result.Outcome.ToString();
-        await context.SetComponentTextAsync(pageId, componentId, label, token);
-        return true;
-    }
-}
-```
-
-Save the C# file and project, then [build the EXE](code-and-build.md). Start the EXE, choose the test directory and approve the file read. Clicking the button should display `Players: 12`. If permission is refused, it displays `Denied`. Returning `true` suppresses the button's configured action.
+Add source status of kind local-json, path status.json, required field players=Number. Add a Refresh button and a text component. In Blueprint, connect Button to Read field, then success to Set text and failure to an error message. Test the connection in Studio, save, build the EXE and approve access to the selected test folder. Show 12 on success; clear the old value and display an error if access is denied.
 
 ## Results and errors
 
@@ -162,41 +132,12 @@ HTTP 200 means a response was delivered. If the response contains `success: fals
 {"success": false, "players": 12}
 ```
 
-This is not a successful result. `Failure` identifies the reason: schema, application rejection, response limit, HTTP status, network or deadline. In C# check `Outcome`, `Failure` and `HttpStatus` before reading `Data`. `Attempts` is the number of attempts, `ElapsedMilliseconds` is the time to read, not ping; `FromCache` and `ReadAtUtc` indicate a fresh cache entry and the original read time.
+This is not a successful result. Its status explains the cause: schema, service rejection, response limit, HTTP, network or deadline. In Blueprint, use the success branch before showing returned data; use the failure branch to display status and clear the previous result.
 
 - Retries: 0–2 extra attempts for transient network failures, 408, 429 or 5xx within a single deadline. Format errors and application rejections are not retried. A server asking for a long delay returns an error instead of endless requests.
 - Cache: 0–300 seconds, in memory for the current run. Only validated successful data is cached; expired data is not presented as fresh. Manual tests bypass cache.
 - Plain HTTP is not encrypted. Never put passwords, tokens, keys or private data in URLs or project files. Use your own secure server API for accounts and databases rather than shipping database credentials. Authorization and payment actions are separate integrations.
 - The response is limited to 1 MiB, JSON depth 32, CSV at most 10,000 rows. Requests use no redirects, automatic cookies or credentials.
-
-## Custom protocol for advanced users (API 1.4)
-
-Create a custom C# source. Enter provider ID `my-provider` as its location, with source ID `custom-status`. Add `src/MyProvider.cs`:
-
-```csharp
-using System.Text.Json;
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-[LauncherDataProvider("my-provider")]
-public sealed class MyProvider : ILauncherDataSourceProvider
-{
-    public ILauncherDataSource CreateDataSource(string sourceId) => new Source();
-    private sealed class Source : ILauncherDataSource
-    {
-        public Task<LauncherDataResult> ReadAsync(CancellationToken token)
-        {
-            token.ThrowIfCancellationRequested();
-            using var doc = JsonDocument.Parse("{\"players\":12}");
-            return Task.FromResult(new LauncherDataResult(
-                LauncherDataOutcome.Success, doc.RootElement.Clone()));
-        }
-    }
-}
-```
-
-This returns example data. Implement your own protocol inside `ReadAsync`, validate the response and observe cancellation. Use the same `ReadDataAsync("custom-status", token)` or visual binding. The host requires exactly one provider matching the ID and requests permission to execute its code before creating the source. Safe layout Preview does not execute author C#; test the built EXE. This is trusted user code, not a sandbox. A custom protocol is not verified until its author implements and tests it.
 
 ## Pick fields without typing a path
 
@@ -239,7 +180,7 @@ The launcher owner's server verifies the username and password and issues a limi
 3. Select an action, method, path, optional success field and the response fields permitted for display. Map request fields to controls. A password cannot be a constant.
 4. Select Test service. Use test data only. Mutating requests require separate confirmation. The test session is not saved. Match JSON field names to the server's documentation.
 5. Select Service operation for a button and choose the operation. For the profile, add an Account operation result source with the operation ID, then bind /display to a text control. The account-session source exposes sign-in state.
-6. In Blueprint select Execute service operation and connect the success and failure branches. The C# SDK uses the same contract.
+6. In Blueprint select Execute service operation and connect the success and failure branches.
 
 ![Service setup](../images/service-setup-en.png)
 
@@ -253,18 +194,6 @@ The launcher owner's server verifies the username and password and issues a limi
 
 Example login response: `{"success":true,"access_token":"<server value>","refresh_token":"<server value>","expires_in":600,"display":"Player"}`. Token field names are configurable. Only selected, non-secret response fields are available to controls. Sessions expire and local session state is removed on sign-out. When the player consents to remembering sign-in, Windows protects the session for the current user. Handle denial, expiration or errors explicitly.
 
-Advanced C# example:
-
-```csharp
-if (context is ILauncherServiceRequests service)
-{
-    var result = await service.ExecuteConfiguredServiceAsync("profile", cancellationToken);
-    if (result.Outcome == LauncherServiceOutcome.Success)
-    {
-        // Display permitted result fields.
-    }
-}
-```
 
 Safe Preview does not perform account requests. The standalone EXE was checked with an isolated test service; test the owner's real site separately. HTTP 401 requires sign-in, 403 means access denied, 429 means rate-limited. Never retry a state-changing request automatically: the service may have accepted it before the response was lost.
 
@@ -290,7 +219,7 @@ RSS and Atom are feed addresses a site publishes for news. The launcher reads a 
 
 ### WebSocket
 
-Select WSS to receive a message from an owned server. The address must supply JSON text. The launcher opens the permitted connection, reads one bounded message, closes it and validates the schema. This is not a permanent background subscription. Unencrypted WS is intended only for public test data and has a separate warning. C# and Blueprint use the same source.
+Select WSS to receive a message from an owned server. The address must supply JSON text. The launcher opens the permitted connection, reads one bounded message, closes it and validates the schema. This is not a permanent background subscription. Unencrypted WS is intended only for public test data and has a separate warning. Blueprint uses the same source.
 
 ### Request history
 
@@ -328,17 +257,6 @@ Available only after configuring an authenticated HTTPS account service. Studio 
 Both requests require a valid account session. `amount_minor` is the integer minor-unit amount (kopecks for RUB). `request_id` is the idempotency key; the same key returns the same order. `status` is pending, succeeded, canceled, failed or refunded. Open checkout only at an explicitly permitted HTTPS origin. A checkout link is not proof of payment.
 
 The backend must verify account ownership, fixed price, currency, provider status and protected exactly-once crediting. Never put API keys, card details or secrets in a project/EXE. On a network failure, retry the same check, do not credit funds. When the player signs out or signs in again, the in-memory attempt becomes unavailable. Use a separate author API for order history and recovery after restart.
-
-C# uses the same contract:
-```csharp
-if (context is ILauncherPayments payments)
-{
-    var opened = await payments.BeginCheckoutAsync("coins", cancellationToken);
-    // CheckoutReady: checkout opened; no payment confirmed.
-    var status = await payments.CheckPaymentAsync("coins", cancellationToken);
-    // Succeeded: backend confirmed payment. Only the backend credits funds.
-}
-```
 
 [YooKassa documentation](https://yookassa.ru/developers/payment-acceptance/getting-started/quick-start) and [payment notifications](https://yookassa.ru/developers/using-api/webhooks). Use a test merchant and verify payments with the provider API on the backend; do not trust a notification without reconciliation. Ordinary Preview cannot initiate an actual checkout.
 

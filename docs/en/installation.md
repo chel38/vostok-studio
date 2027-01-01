@@ -1,14 +1,14 @@
 # Installation and first launch
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/installation.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/installation.md) | [Contents](README.md)
 
 ## Where to obtain Studio
 
-Setup is available from the [official Releases page](https://github.com/chel38/vostok-studio/releases). [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9) is for evaluation and testing. Its description lists the exact version, size and SHA-256. Setup is not yet Windows-signed; do not download copies from third-party sites.
+Setup is available from the [official Releases page](https://github.com/chel38/vostok-studio/releases). [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10) is for evaluation and testing. Its description lists the exact version, size and SHA-256. Setup is not yet Windows-signed; do not download copies from third-party sites.
 
-Preview 9 targets Windows x64. Setup offers an installation folder, installs Studio and creates a shortcut and uninstaller. .NET 10 Desktop Runtime and WebView2 are prepared if needed. To build your own launcher, see [C# and build](code-and-build.md).
+Preview 10 targets Windows x64. Setup offers an installation folder, installs Studio and creates a shortcut and uninstaller. .NET 10 Desktop Runtime are prepared if needed. To build your own launcher, see [Launcher build](code-and-build.md).
 
-[Download the Windows x64 installer (90.7 MB)](https://github.com/chel38/vostok-studio/releases/download/v0.1.0-preview.9/VostokStudio-00.01.94c6df968bb9.0250-win-x64-setup.exe). Version 00.01.94c6df968bb9.0250. SHA-256: `5775bd009356f961671485ad3b633db664e30137de6d387136acd602aac5dfbe`. The payload is signed; Windows publisher signing is not yet available. This is a pre-release.
+[Download the Windows x64 installer (91.0 MB)](https://github.com/chel38/vostok-studio/releases/download/v0.1.0-preview.10/VostokStudio-00.01.974c3fabe5a3.0252-win-x64-setup.exe). Version 00.01.974c3fabe5a3.0252. SHA-256: `11d67bb75ede6129746274c0d80be9a66d13c3a73d9c52b0e2b5dedfd3c8cab5`. The payload is signed; Windows publisher signing is not yet available. This is a pre-release.
 
 ## After installation
 
@@ -50,7 +50,6 @@ Open Help → Studio component check. Local checks also run automatically after 
 | --- | --- |
 | Studio files | Installed file checksums match, or repair using official setup is required. |
 | .NET build tools | Builds require x64 SDK 10.0.405 or a later patch in the same 10.0.4xx band. |
-| Code editor (WebView2) | Microsoft Edge runtime detected; Evergreen handles its updates. |
 | Installer builds | Checks for Inno Setup 6.7.3. |
 | Studio updates | Network checks require opt-in and a trusted author key. |
 
@@ -60,4 +59,6 @@ An issue appears in a banner at the top. Select Details to view the reason and a
 
 ![Example component check results; test data](../images/studio-health-details-en.png)
 
-Third-party components are not installed automatically. Source buttons open official vendor websites: [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/), [Inno Setup](https://jrsoftware.org/inno-setup/downloads/old). Studio itself uses a signed release manifest; an invalid signature blocks the offer to install.
+Third-party components are not installed automatically. Source buttons open official vendor websites: [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [Inno Setup](https://jrsoftware.org/inno-setup/downloads/old). Studio itself uses a signed release manifest; an invalid signature blocks the offer to install.
+
+The updated visual-only Studio does not require WebView2. The previously verified Preview 10 still includes the old features; this guide describes current source, not a claim that the new build is already published.

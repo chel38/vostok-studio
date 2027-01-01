@@ -4,7 +4,7 @@ Project author: chel38.
 
 [Русский](../ru/template-first.md) | [Contents](README.md) | [Versions](features.md)
 
-Version: 0.1.0-dev, development build. This article covers verified [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9). [Feature status](features.md).
+Version: 0.1.0-dev, development build. This article covers verified [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10). [Feature status](features.md).
 
 Goal: customize a starter layout and check navigation without programming.
 
@@ -23,7 +23,7 @@ The [practice course](practice.md) covers templates and reusable objects. Contin
 
 ## What a custom visual template retains
 
-Master pages, content slots, themes and global styles, window shape, Morph routes and local overrides are saved with the template. Instantiation remaps references to fresh IDs; the source project is unchanged. Multi-page workspace positions remain editor-only and are not compiled into the launcher. Arbitrary user C# and full hybrid modules require separate project export.
+Master pages, content slots, themes and global styles, window shape, Morph routes and local overrides are saved with the template. Instantiation remaps references to fresh IDs; the source project is unchanged. Multi-page workspace positions remain editor-only and are not compiled into the launcher. Legacy user source is not included in a visual template; use a full project backup.
 
 ## Configure text for multiple launchers
 
@@ -224,9 +224,9 @@ If the color is invalid, correct it or select a preset. If the image cannot be r
 ![Separate EXE with a new brand and accent](../images/gallery-wizard-result-en.png)
 
 
-## Training server: from Blueprint to C# code
+## Training server: visual Blueprint
 
-In the Barrio RP layout, the setup window includes a Learning example selector. The first option retains the ordinary visual layout; the second adds a no-code data request; the third adds the same graph with a separate C# node. No real game is launched.
+In the Barrio RP layout, the setup window includes a Learning example selector. The first option retains the ordinary visual layout; the second adds a no-code data request. No real game is launched.
 
 1. Select Blueprint: read server data. Create a project and open Tools → Data sources. The project already contains the `gallery-players` source, Local JSON, file `server-status.json`.
 2. In the project's `examples` folder, open the sample file in a text editor:
@@ -238,23 +238,9 @@ In the Barrio RP layout, the setup window includes a Learning example selector. 
 3. Open the graph. The round refresh button triggers a read of `players`. The Success flow updates the first server card; Failure writes a dash. Values are training data until your own service is configured.
 4. Build and launch the EXE. When asked for the data directory, select your `examples` folder and authorize reading the file. Refresh: the first card displays `42/500`. Change `success` to `false` and refresh: a dash replaces the old value. Restore `true`, change the value and retry.
 
-### C# variant
-
-The third option includes `src/User.cs`, which defines the user-owned `FormatPopulation` class implementing `ILauncherBlueprintCustomNode`: name `formatPopulation`, version 1, Text type. The node receives a string and returns formatted text; invalid values return a dash. Blueprint remains responsible for navigation and validating the response.
-
-![Blueprint with a versioned C# node](../images/gallery-learning-hybrid-en.png)
-
-![User C# source in the code editor](../images/gallery-learning-hybrid-code.png)
-
-![Formatted value in a standalone EXE](../images/gallery-learning-hybrid-result-en.png)
-
-![Rejected response clears the previous count](../images/gallery-learning-hybrid-error-en.png)
-
-Ordinary Preview does not execute user C# or grant access to external files. Use Trusted Preview only for your own reviewed code, or build a separate EXE. See [Blueprint](blueprint.md), [code and build](code-and-build.md) and [data sources](data-sources.md).
-
 ### Extend an existing project without starting over
 
-Save a backup. Add a separate source to your existing project with a unique ID, required text field `players` and required success flag `success`. In your existing graph select a refresh button and data card, connect the nodes as shown above and retain existing navigation and files. To extend it with C#, create a separate source file with unique class and node names, choose the node's version and type, and connect its value to Set text. Compile, build and test the EXE before replacing the sample source with your service. Transfer the whole project including user source when needed; visual ZIP is not a full hybrid-project export.
+Back up the project. Add a separate source with required players and success fields. Connect the refresh button to reading the data and separate success and error actions. Preserve existing pages and navigation; test the standalone EXE.
 
 
 ## Language and window size checks

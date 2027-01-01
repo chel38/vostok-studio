@@ -2,7 +2,7 @@
 
 Project author: chel38. [All Wiki chapters](https://github.com/chel38/vostok-studio/blob/main/docs/en/README.md).
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Installation](installation.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Installation](installation.md).
 
 [Русский](../ru/user-guide.md)
 
@@ -87,7 +87,6 @@ Click a numbered pin to edit, toggle **Resolved** or delete. Click the count bes
 Select a button and set **On click** to the next, previous, first, last or home page. Next and previous wrap around at the ends. Home uses the project default. **Back in preview** returns to the last page left using a button. The preview remembers up to 100 transitions until the project is closed or reloaded. Switching tabs does not add a transition. Click **Test navigation** or Alt-click the canvas button to open the destination in Studio. A normal click selects the button. With a single button selected on the canvas, press Alt+Enter to preview its action. Choose **No action** to remove navigation. Setting changes support undo and redo. Page navigation can also be tested after building the launcher.
 
 
-
 Inspector detail, Russian interface, `0.1.0-dev`.
 
 
@@ -128,7 +127,6 @@ Open **Pages** on the left. `+` adds `Page N`; rename it in the Inspector. **Pro
 
 Choose **Tools → Launcher window** to set the window size and frame. **Start fullscreen** opens the saved Preview and exported EXE on the entire current monitor. In either application, `F11` switches between windowed and fullscreen modes and `Esc` returns to windowed mode. Exiting fullscreen restores the previous position, size, frame and maximized state. Content follows the selected Fit or Shrink only scaling policy. Save the project before previewing or exporting.
 
-The Studio code editor follows the workspace light or dark theme; changing themes does not alter source files.
 
 ## Blueprint
 
@@ -146,10 +144,6 @@ Accent button text is chosen for contrast, and keyboard focus in shared controls
 
 Under **Settings** switch **Dark/Light** theme and **Русский/English** interface language immediately. **Accent color** offers five fixed presets (Gold, Blue, Green, Orange, Violet), applied immediately to selections/buttons/active elements and saved locally. Hover over a swatch for its name. The selected color code appears below the swatches. For a custom color open **Settings → Appearance**. Use RGB sliders or enter #RRGGBB. Pick a font and an optional canvas surround color. Clear the background field to use the default. **Apply** saves the theme for this layout. **Import** previews a theme and **Export** writes the displayed values to `*.vostok-theme.json`. Cancel keeps the current appearance. The project page color stays unchanged. The **"Auto-save changes after 1.5 s"** checkbox enables periodic writes of the changed project (off by default). Grid/snap changes apply to all open pages. The **Last server** field stores one `host:port` (default `127.0.0.1:7777`, up to 300 chars) used to prefill the SA-MP server query; it is not used to launch the game and stores no nickname or password. Reset layout restores panel defaults. Changing theme/language does not rewrite project files.
 
-
-The code editor follows Studio language and theme. The right-click menu has its own readable background. Changing the language preserves unsaved text; C# syntax stays unchanged.
-
-![Code editor context menu in English](../images/editor-context-menu-light-en.png)
 
 ## Rulers and guides
 
@@ -230,8 +224,7 @@ Studio retries a briefly blocked settings replacement. If the file stays locked,
 
 ## Progress bar
 
-Choose **Components → Progress bar**. Set a value from 0 to 100 and fill color in Inspector. Undo and redo are supported. Launcher scripts can set progress through `ILauncherProgress`. Build and C#.
-
+Choose **Components → Progress bar**. Set a value from 0 to 100 and fill color in Inspector. Undo and redo are supported. Link the value to actual operation progress using data binding.
 
 
 Actual Russian-language workspace at 72%; the panel containing the local path is cropped out.
@@ -241,7 +234,7 @@ Actual Russian-language workspace at 72%; the panel containing the local path is
 **Help → Documentation** opens the Wiki inside Studio. Search all articles above the contents. To search the current article, enter a query in Find in guide and press Enter; F3 and Shift+F3 move between matches. Search switches to Copyable text. Mark completed exercises in Practice tasks; the counter lasts until the window closes. Open online opens the browser manual. The Studio version is in the status bar and About.
 
 
-Files and servers | Known issues | C# and building
+Files and servers | Known issues | Launcher build
 
 ## Ready-made blocks and manual data
 

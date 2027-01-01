@@ -1,6 +1,6 @@
 # Blueprint: логика без программирования
 
-Автор проекта: chel38. Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Стабильный выпуск ещё не готов. [English](../en/blueprint.md) | [Оглавление](README.md)
+Автор проекта: chel38. Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Стабильный выпуск ещё не готов. [English](../en/blueprint.md) | [Оглавление](README.md)
 
 **Статус проверки:** окно Blueprint интегрировано в локальный кандидат. Основные операции графа, предпросмотр и экспорт проверены локально; Проверка всех узлов ещё не завершена.
 
@@ -43,7 +43,7 @@ Blueprint — схема действий. Вместо длинного тек�
 
 В просмотре последовательности смотреть, какой узел выполнялся и где возникла ошибка. Закрыть просмотр, изменить условие, повторить. Цвет и положение узла помогают ориентироваться, но проверять нужно значение, а не только внешний вид.
 
-Гибридный режим совмещает граф и C# из пользовательского проекта. Контракты описаны в [C# и SDK](code-and-build.md). Не запускать неизвестный код. Полная библиотека узлов, расширенные циклы и обработка ошибок, гибридная отладка и проверка реальной игры ещё требуют приёмки. Не считать пример гарантированным для публичного выпуска.
+Новые проекты используют визуальную схему. Старые узлы пользовательского кода сохраняются только для совместимости; заменяйте их визуальными блоками по мере переноса.
 
 ## Отладка
 
@@ -117,57 +117,13 @@ Blueprint — схема действий. Вместо длинного тек�
 ![Отдельный тестовый EXE: второй запуск показывает сохранённое число](../images/blueprint-storage-launch.png)
 
 
-## C# и Blueprint с несколькими параметрами (SDK API 1.2)
-
-Добавить узел «C# функция с параметрами», задать имя `combine`, версию `1`, открыть «Параметры функции». Входы: `amount` (число), `label` (текст). Выходы: `total` (число), `caption` (текст). Версия и порядок параметров совпадают с C#. Подключить `success` и `failure`. Значения результата используются только после успеха; `status` показывает причину отказа.
-
-![Параметры функции](../images/hybrid-signature-ru.png)
-
-```csharp
-using System.Collections.Generic;
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class Combine : ILauncherScript, ILauncherBlueprintTypedFunction
-{
-    public string Name => "combine";
-    public int Version => 1;
-    public IReadOnlyList<BlueprintCallPort> Inputs =>
-        new BlueprintCallPort[] { new("amount", BlueprintValueType.Number),
-                                  new("label", BlueprintValueType.Text) };
-    public IReadOnlyList<BlueprintCallPort> Outputs =>
-        new BlueprintCallPort[] { new("total", BlueprintValueType.Number),
-                                  new("caption", BlueprintValueType.Text) };
-    public Task StartAsync(ILauncherContext c, CancellationToken t) => Task.CompletedTask;
-    public Task StopAsync(CancellationToken t) => Task.CompletedTask;
-    public Task<IReadOnlyDictionary<string, BlueprintValue>> InvokeAsync(
-        ILauncherContext c, IReadOnlyDictionary<string, BlueprintValue> input, CancellationToken t)
-    {
-        t.ThrowIfCancellationRequested();
-        IReadOnlyDictionary<string, BlueprintValue> result =
-            new Dictionary<string, BlueprintValue> {
-                ["total"] = BlueprintValue.FromNumber(input["amount"].Number!.Value + 1),
-                ["caption"] = BlueprintValue.FromText(input["label"].Text + "!")
-            };
-        return Task.FromResult(result);
-    }
-}
-```
-
-Из C# можно вызвать именованную функцию Blueprint через `ILauncherBlueprintTypedFunctions.CallBlueprintAsync`. Передать словарь входов, проверить `result.Outcome == LauncherOperationOutcome.Success` и только затем читать `result.Outputs`. Повторный вход в активный граф запрещён (Denied). До восьми входов и восьми выходов. В безопасном Preview пользовательский C# не запускается: узел возвращает Unsupported, а не имитирует успех. Для реального вызова собрать и запустить доверенный EXE.
-
-![Два направления обмена в отдельном EXE](../images/hybrid-typed-exe.png)
-
-![При отказе в безопасном Preview](../images/hybrid-typed-preview.png)
-
 ## Серверы проекта (API 1.3)
 
 Узлы выбора сервера, записи ника, чтения состояния, запроса, запуска и проверки процесса используют общий список [настроенных серверов](platforms.md). Выход успеха не означает подключение игрока к серверу. Проверьте код результата и разрешения.
 
 ## Чтение источников (4.3)
 
-Узел чтения поля использует разрешённый источник по ID, включая HTTP/HTTPS, JSON/CSV и собственный поставщик C#. Успех требует проверенного ответа и подходящего поля. Для подробностей и проверки подключения: [Источники данных](data-sources.md).
+Узел чтения поля использует разрешённый источник по ID, включая HTTP/HTTPS, JSON/CSV. Успех требует проверенного ответа и подходящего поля. Для подробностей и проверки подключения: [Источники данных](data-sources.md).
 
 ## Типизированное чтение данных
 

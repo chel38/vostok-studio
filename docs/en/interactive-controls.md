@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/interactive-controls.md) | [All guides](README.md)
 
@@ -18,7 +18,7 @@ Checkboxes and sliders are suitable for launcher settings. Defaults are saved in
 
 A cropped capture from development build `0.1.0-dev`. Range 0–20, value 12, step 2.
 
-## Bind data without C#
+## Bind data
 
 Add a local source named `status` with path `status.json` using the [Data sources guide](data-sources.md). Save this in a test directory:
 
@@ -36,35 +36,6 @@ Add a local source named `status` with path `status.json` using the [Data source
 
 The `players` path in this capture belongs to a separate test JSON configured in the source settings. For nested fields use `status.players`; for arrays use `0.title`. Text accepts scalar values, checkbox accepts `true/false`, slider and progress accept a number in range. Numeric and boolean controls retain their previous value on failure; a tooltip shows binding status. Saved-layout preview without grants does not read sources.
 
-## C# events
-
-Create `src/InputFeedback.cs`. This script changes a checkbox caption when it is toggled.
-
-```csharp
-using System.Threading;
-using System.Threading.Tasks;
-using Vostok.SDK;
-
-public sealed class InputFeedback : ILauncherScript, ILauncherInputHandler
-{
-    public Task StartAsync(ILauncherContext context, CancellationToken token)
-        => Task.CompletedTask;
-
-    public Task StopAsync(CancellationToken token) => Task.CompletedTask;
-
-    public async Task OnInputChangedAsync(ILauncherContext context,
-        LauncherInputChange change, CancellationToken token)
-    {
-        if (change.Checked is bool enabled)
-            await context.SetComponentTextAsync(change.PageId, change.ComponentId,
-                enabled ? "Enabled" : "Disabled", token);
-    }
-}
-```
-
-For a slider, `change.SliderValue` contains the new number. Use `ILauncherInputState.GetToggleAsync`, `SetToggleAsync`, `GetSliderAsync` and `SetSliderAsync` to read or change current state. Programmatic updates refresh the control without a user callback. Rapid pending changes for one control may be coalesced. `ILauncherDataBindings.RefreshBindingsAsync` refreshes a page from a script and `GetBindingStatus` returns its component status.
-
-See [data sources](data-sources.md) for dynamic lists and caching. Define more complex calculations with Blueprint or your own C#.
 ## Input fields
 
 The Input field section controls mode (single line, multiple lines or password), border style, allowed characters, placeholder, left and right glyphs, placeholder/focus/error colors, padding, maximum length, mask and required status. The background may be solid, transparent, gradient or glass. Clear removes the current value. Password controls can reveal or hide characters; leaving the page clears the secret. It is not stored in the project or generic text state. Sending credentials to a sign-in service requires a separate secure integration.

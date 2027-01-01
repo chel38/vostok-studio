@@ -4,7 +4,7 @@ Project author: chel38. [Русский](../ru/features.md) | [Contents](README.
 
 ## Reading the status
 
-[Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9) (00.01.94c6df968bb9.0250) is published. The table identifies the pre-release that contains each feature, not its first introduction date. “Present” means a screen or action exists; “checked” describes specific evidence. Physical acceptance, live game clients and external services remain separate. A stable release is not yet ready.
+[Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10) (00.01.974c3fabe5a3.0252) is published. The table identifies the pre-release that contains each feature, not its first introduction date. “Present” means a screen or action exists; “checked” describes specific evidence. Physical acceptance, live game clients and external services remain separate. A stable release is not yet ready.
 
 | Feature | Version | State | Instructions |
 |---|---|---|---|
@@ -25,14 +25,14 @@ Project author: chel38. [Русский](../ru/features.md) | [Contents](README.
 | Custom templates, text parameters, ZIP/JSON exchange | Preview 9 | Local import and two independent Preview/EXE checks passed; physical acceptance pending | [Templates](template-first.md) |
 | Portable modules, components and Blueprint functions | Preview 9 / SDK 1.7 | Local compatibility, permission, two EXEs and undo checks; manual acceptance pending | [Modules](template-first.md) |
 | Eight editable layouts, connected downloads, news and servers | Preview 9 | Wizard, animations, 14 pages and separate EXEs verified; hands-on acceptance pending | [Template](template-first.md) |
-| C# diagnostics and EXE build | Preview 9 | Project diagnostics, API 1.0, ID suggestions, rename, test compilation and separate EXE; hands-on acceptance pending | [Code](code-and-build.md) |
-| Blueprint and C# hybrid | Preview 9 | Editor, connections, saving, preview and export checked; full logic acceptance pending | [Blueprint](blueprint.md) |
+| Visual launcher build | 0.1.0-dev | Verify a separate EXE before distribution | [Build](code-and-build.md) |
+| Blueprint | 0.1.0-dev | Visual nodes, connections and result checks | [Blueprint](blueprint.md) |
 | Typed Blueprint actions and local settings | Preview 9 / API 1.1 | Local node, denied action, standalone EXE and persistence checks; physical acceptance pending | [Blueprint](blueprint.md) |
-| Hybrid functions, code layout, part editing and dependency map | Preview 9 / API 1.2 | Local editor, EXE, layout and reference checks; physical acceptance pending | [Blueprint](blueprint.md), [Tools](tools.md) |
-| C# preview | Preview 9 | Separate trusted process, cancellation, temporary copy and denied SDK effects verified locally; not a sandbox | [Code](code-and-build.md) |
+| Visual functions, part editing and dependency map | 0.1.0-dev / API 1.2 | Visual function parameters, references and component links | [Blueprint](blueprint.md), [Tools](tools.md) |
+| Existing project compatibility | 0.1.0-dev | Previous files retained; new logic is visual | [Build](code-and-build.md) |
 | Game platform catalog and custom profile | Preview 9 | 18 entries, separate arguments and game folder, tested UDP fixture; real clients not accepted | [Platforms](platforms.md) |
 | Server directory, nickname, Cfx status, client inspection | Preview 9 / API 1.3 | Local tests and standalone EXE with fixture adapter; live games pending | [Platforms](platforms.md) |
-| HTTP/HTTPS, JSON/CSV, custom C#, connection test | Preview 9 / API 1.4 | Local response, retry, cache, Preview and EXE checks; live service acceptance by author | [Sources](data-sources.md) |
+| HTTP/HTTPS, JSON/CSV, connection test | Preview 9 / API 1.4 | Local response, retry, cache, Preview and EXE checks; live service acceptance by author | [Sources](data-sources.md) |
 | Field picker, typed Blueprint, automatic refresh | Preview 9 | Local examples, actual EXE timer; physical acceptance pending | [Data](data-sources.md), [Blueprint](blueprint.md) |
 | Server queries, archives, download and integrity | Preview 9 | Tools present; acceptance pending | [Files and servers](tools.md) |
 | Editable vectors, Pen, compound shapes and masks | Preview 9 | Preview/EXE checks passed locally; hands-on acceptance pending | [Appearance](appearance.md) |

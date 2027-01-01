@@ -2,7 +2,7 @@
 
 Project author: chel38.
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
 
 [Русский](../ru/tools.md) | [All guides](README.md)
 
@@ -62,7 +62,7 @@ Select a button, group or reusable instance. Open Component Surgery from the rig
 
 ## Dependency Radar
 
-Open Tools → Dependency Radar or the selected component context menu. The current item is in the center, incoming usages on the left and outgoing dependencies on the right. Lists below show links and removal impact. Search by name, ID or type. Missing entries use an exclamation mark, unknown dynamic references a question mark, and cycles an arrow. A cycle is not automatically an error (for example, page navigation). Choose a row and Go to. For a component, select another editable component of the same type on the same page and redirect explicit model references. The original component remains, C# source is not rewritten, and Undo is available. Deleting a referenced item shows a warning. Each opening rebuilds the current model and static C# references, including open editor buffers. Computed values may be unknown; no network or code execution occurs. The window indicates analysis limits.
+Open Tools → Dependency Radar or the selected component context menu. The current item is in the center, incoming usages on the left and outgoing dependencies on the right. Lists below show links and removal impact. Search by name, ID or type. Missing entries use an exclamation mark, unknown dynamic references a question mark, and cycles an arrow. A cycle is not automatically an error (for example, page navigation). Choose a row and Go to. For a component, select another editable component of the same type on the same page and redirect explicit model references. The original component remains, C# source is not rewritten, and Undo is available. Deleting a referenced item shows a warning. Each opening rebuilds the current model and static C# references, in saved legacy files. Computed values may be unknown; no network or code execution occurs. The window indicates analysis limits.
 
 ![Dependency map](../images/radar-en.png)
 
