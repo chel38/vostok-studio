@@ -1,7 +1,7 @@
 {
   "studioVersion": "0.1.0-dev",
   "files": {
-    "ru/README.md": "3c863887add3051cab5353c4e791f5582cac79e558ce5c207ae872f47c2f013a",
+    "ru/README.md": "27f43f4cfcbbf11ed0a4125b77d97015ca75d5e14db0948353bd048259f53273",
     "ru/installation.md": "e42c533a319f42978fc37b07c48eb1632df526e9c4a588a2656132cd6aa850ce",
     "ru/getting-started.md": "aa4fa2b57a92cfc8083c3deff39f8e4b89da1043cce68e6676048471db333a7e",
     "ru/template-first.md": "d634c42b9625cd6487768aff0b9400bb4014ea6085f3dcf3f46b2ce51adf8cdb",
@@ -17,11 +17,11 @@
     "ru/platforms.md": "b326fd9a357a8c3da685ab4a5b31bf34e7172e6bdddc261c0dd164662ad8962a",
     "ru/blueprint.md": "877e2bb60baa4f6973fb69f44c47e9f385472e683e374fbf54c1d474b016983a",
     "ru/code-and-build.md": "e69e9895fa1e3ecd47895ee5c59e7287c75db02958a055c47800883bea105852",
-    "ru/practice.md": "a27379e61b491fad3905d1b1e6dd0e4500df6139c6f02c45a5273c59d19e6023",
+    "ru/practice.md": "9cc3e515451e54b2281484e12dfd1741f647d1ffcb64a6dfb12da83a4e4bbb79",
     "ru/features.md": "f95a615fac574b494de71584cd1cb5c8af3a79008a8f0ac839bdae13fe1940f8",
     "ru/known-issues.md": "c4108e1bc8863500e4219c4abfcb2221a7b790ce779b2a02a1831a33db2e65fa",
     "ru/glossary.md": "0624f6e8be439de6da148a079d4d92072094a65a529a85290912ea2f76856cc2",
-    "en/README.md": "264c24a42852f530e17856b21634affac68c4d66c9169ea5dad65100e28cd4f6",
+    "en/README.md": "4b75435f152967ec5c31074c674c9bcbab8f9c146bc06a2963e83b251030e36e",
     "en/installation.md": "39ab4649e46726373eb50d838bc116b89f354f56861e3b330f8d4838e0ff7410",
     "en/getting-started.md": "40fd9752c0daa31eb68e87ed76877ff556e88063d46b949bd83cd6eeee08d5c0",
     "en/template-first.md": "7cf5ae695f11cf3be1b9ab8879ec87067a43a67a44471e1f6cd4e7e23cb3d24c",
@@ -37,7 +37,7 @@
     "en/platforms.md": "7a482a77983c59cca52d1d32d5dbaad799f4bcb24ec329d234b51bd8d716d6e3",
     "en/blueprint.md": "47639b8fa700b59479776db05be0fdbe4ba8de93db83ef877706eb2d75f5ac28",
     "en/code-and-build.md": "dfc45ee53c14f6c68622e28cf711c8904e581f320fd6ff2c87ec3f0c35129c78",
-    "en/practice.md": "2e6de9bac406cb026a24ebfb3ea93580a6f4b88424e20b0a29d39406b99673a2",
+    "en/practice.md": "693f7c75a5ec1c0db06b93df11f71e6d726b917961c4376ea44a85cf27be1faf",
     "en/features.md": "2e303e1f5b9e4277c1c5cdd478e959058811bfec663728f18f0e751ce3a2862e",
     "en/known-issues.md": "65f5f8d3b4bfcb7f76e12cebcf9008bc6723d672f1995af133b5c92b2e528800",
     "en/glossary.md": "ce6ed9be46bc23d8e940198934a0385c4193c8d982e5a19058e1c650261d97ec",
@@ -402,6 +402,8 @@
     "images/learning-route-exe-en.png": "118eea18ee6b905861b9f7a7f36efd7dd02a0ff678d672424861bf7046de9fdb",
     "images/learning-route-exe-ru.png": "a2d21fa324538c48d56d4a6cb6730a5b0fd65060dab499afdd147ce8f033ea9a",
     "images/learning-route-graph-en.png": "80b5e83fd1f6cdc4bcc3f5753a15aaa3c40b5f89636bda6c91f934cfb349629e",
-    "images/learning-route-graph-ru.png": "eafe2af9d8aa03a4ba9efea7c7713d6290497099d3e0f00737078b9f4ba8eff9"
+    "images/learning-route-graph-ru.png": "eafe2af9d8aa03a4ba9efea7c7713d6290497099d3e0f00737078b9f4ba8eff9",
+    "images/wiki-learning-checklist-en.png": "fe714063f03b8e5ee836c1b32a1f3bd199ab8d05ae5789460866bbd522cba291",
+    "images/wiki-learning-checklist-ru.png": "89a43b414950a9e5c74ff8f398d399de1087bfba18256ab22538618a62b21619"
   }
 }

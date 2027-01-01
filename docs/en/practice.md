@@ -68,3 +68,5 @@ The local development fixture starts with an empty project: five pages, 284 edit
 ![Play state without external grant](../images/rp-integrated-play-ru.png)
 
 Download, Verify and Play states are tested separately from live external effects. The downloader writes training bytes and validates SHA-256 through an isolated test source. A test platform adapter accepts only the fixture connection. External effects remain disabled without grants. Real server downloads and game launch need configuration and later acceptance.
+
+In Studio open Help → Documentation → Practice tasks. Check the eight tasks after completing them, and follow each lesson link. Checks remain manual and reset when the window closes.

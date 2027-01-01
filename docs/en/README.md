@@ -32,3 +32,9 @@ Studio helps create a Windows game launcher. A launcher lets players choose a se
 [Releases](https://github.com/chel38/vostok-studio/releases) | [Report a problem](https://github.com/chel38/vostok-studio/issues)
 
 Screenshots show development builds. A visible button does not mean the entire scenario has passed release acceptance.
+
+## Help inside Studio
+
+Help → Documentation opens the built-in Wiki without a browser. Choose a section on the left, use article contents or search; Copyable text lets you copy a code example. Practice tasks contains eight self-checked steps with lesson links. Checks last until the window closes and are not automated test results. Open online separately opens GitHub.
+
+![Built-in exercise checklist](../images/wiki-learning-checklist-en.png)
