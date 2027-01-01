@@ -3,9 +3,9 @@
   "files": {
     "ru/README.md": "3c863887add3051cab5353c4e791f5582cac79e558ce5c207ae872f47c2f013a",
     "ru/installation.md": "e42c533a319f42978fc37b07c48eb1632df526e9c4a588a2656132cd6aa850ce",
-    "ru/getting-started.md": "bc84e963bfb5a969ebf833f78468c464967fac7c58c689d22c6d406b4055cba2",
-    "ru/template-first.md": "2e377a671bf595a8b4841a2f2483a0447acdf45deddd98b84b2f09fbf37e4209",
-    "ru/from-scratch.md": "c191101402e70dc04c949a71bd3448230787e5de9d1924e42bf1397edc205cb2",
+    "ru/getting-started.md": "aa4fa2b57a92cfc8083c3deff39f8e4b89da1043cce68e6676048471db333a7e",
+    "ru/template-first.md": "d634c42b9625cd6487768aff0b9400bb4014ea6085f3dcf3f46b2ce51adf8cdb",
+    "ru/from-scratch.md": "ecd59da29518ea7e49942133a8f3683b59bb858eb2dce422ce180b116f1e3041",
     "ru/workspace.md": "ae1743fdf0337add66b8fa6c7d8685b649185fca211d95c8a8500d2e04ae5956",
     "ru/appearance.md": "ea92b0738305266daf73248d568533e2f2a1a06e2b3c5e5ecb6fca169aa84ef6",
     "ru/launcher-window.md": "18c07246a5a66d378a308ab22a801093e441f2c735a3e51f304e7511fbd9bc1c",
@@ -23,9 +23,9 @@
     "ru/glossary.md": "0624f6e8be439de6da148a079d4d92072094a65a529a85290912ea2f76856cc2",
     "en/README.md": "264c24a42852f530e17856b21634affac68c4d66c9169ea5dad65100e28cd4f6",
     "en/installation.md": "39ab4649e46726373eb50d838bc116b89f354f56861e3b330f8d4838e0ff7410",
-    "en/getting-started.md": "80d1696d680ecdc8b47dcbc5da390ce8c37b0c569781bd9d8ecfdb765975e4d8",
-    "en/template-first.md": "f0d47fa3063e8b3c602217dd80ba1ea6810bef56924c7ab9eb03603d48c28ac4",
-    "en/from-scratch.md": "337002ce68842ff9787090f1ea426fa694de43a546d79bbea5fa5389c8538f39",
+    "en/getting-started.md": "40fd9752c0daa31eb68e87ed76877ff556e88063d46b949bd83cd6eeee08d5c0",
+    "en/template-first.md": "7cf5ae695f11cf3be1b9ab8879ec87067a43a67a44471e1f6cd4e7e23cb3d24c",
+    "en/from-scratch.md": "38f570e1dfb887534b6ff7325c3dabb549652fd69037e3439b854efe7efb7617",
     "en/workspace.md": "aed52f1e4bbb867d320a575ac6627f4ec5b1d52d4f4d8954e1623d75935d0203",
     "en/appearance.md": "a81258373f5f7e2683d613c42442872020a290b047cfa0b014123358219954e7",
     "en/launcher-window.md": "0b49f20464d17a59ad80a6156eea503abf58abf55a571ee7a0f69a6ca4a48fa5",
@@ -398,6 +398,10 @@
     "images/studio-health-details-en.png": "bff5980d9ec0e52b71947ea2dd7eb3ef531a454f2d11f71c3b7d8615435cc395",
     "images/studio-health-details-ru.png": "ad75a2e822b0a24ed8e34b2e4c5173a5a45480d550ca5c67eb941bdf9c3bd4f0",
     "images/studio-appearance-new-en.png": "ba343848f3c951c0137e0098e3c0881c5f7b5edb22fbafe50852e8e25f50113f",
-    "images/studio-appearance-new-ru.png": "bfb873e0c4d191f8648c076c85540e07ecc5b606d8777a541736c41fe3361e04"
+    "images/studio-appearance-new-ru.png": "bfb873e0c4d191f8648c076c85540e07ecc5b606d8777a541736c41fe3361e04",
+    "images/learning-route-exe-en.png": "118eea18ee6b905861b9f7a7f36efd7dd02a0ff678d672424861bf7046de9fdb",
+    "images/learning-route-exe-ru.png": "a2d21fa324538c48d56d4a6cb6730a5b0fd65060dab499afdd147ce8f033ea9a",
+    "images/learning-route-graph-en.png": "80b5e83fd1f6cdc4bcc3f5753a15aaa3c40b5f89636bda6c91f934cfb349629e",
+    "images/learning-route-graph-ru.png": "eafe2af9d8aa03a4ba9efea7c7713d6290497099d3e0f00737078b9f4ba8eff9"
   }
 }

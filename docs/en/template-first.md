@@ -17,6 +17,7 @@ Goal: customize a starter layout and check navigation without programming.
 | 3 | Choose backgrounds and button colors in Inspector | Appearance updates |
 | 4 | Set a transition to another page and check it | Target page opens |
 | 5 | Save and reopen the project | Text, colors and transitions persist |
+| 6 | File → Build launcher… → new folder → Build | Open app/Vostok.Launcher.exe and check transitions |
 
 The [practice course](practice.md) covers templates and reusable objects. Continue with the [from-scratch lesson](from-scratch.md).
 
