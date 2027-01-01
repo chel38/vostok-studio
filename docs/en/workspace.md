@@ -1,6 +1,6 @@
 # Workspace
 
-Project author: chel38. Version 0.1.0-dev, development build. [Русский](../ru/workspace.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Stable release is not yet ready. [Русский](../ru/workspace.md) | [Contents](README.md)
 
 Studio has its own title bar: its buttons minimize, maximize and restore, and close the window. Full screen is available from the View menu. Drag the free title-bar area to move the window, use edges and corners to resize, and double-click the title bar to maximize. `F11` toggles Studio full screen and `Esc` exits it. Maximized mode leaves room for the taskbar; Studio asks before closing with unsaved changes. The generated launcher's window is configured separately.
 
@@ -118,7 +118,7 @@ In Settings, clear **Hover hints** to hide ordinary explanations. Full names of 
 
 ![Hover hints switch in Settings](../images/studio-hints-en.png)
 
-The User guide button on the start screen opens the built-in reference. The start screen describes available actions; update settings are in Help. The official installer is not published yet.
+The User guide button on the start screen opens the built-in reference. The start screen describes available actions; update settings are in Help. The official pre-release installer is available from [Installation](installation.md).
 
 ## Component catalog
 

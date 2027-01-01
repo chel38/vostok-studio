@@ -4,7 +4,7 @@ Project author: chel38.
 
 [Русский](../ru/template-first.md) | [Contents](README.md) | [Versions](features.md)
 
-Version: 0.1.0-dev, development build. This article covers a development build after [Preview 7](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.7). [Feature status](features.md).
+Version: 0.1.0-dev, development build. This article covers verified [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9). [Feature status](features.md).
 
 Goal: customize a starter layout and check navigation without programming.
 

@@ -2,7 +2,7 @@
 
 Автор проекта: chel38. [Все разделы Wiki](https://github.com/chel38/vostok-studio/blob/main/docs/ru/README.md).
 
-Руководство для разрабатываемой версии 0.1.0-dev. Публичный установщик недоступен.
+Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 9](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.9), 00.01.94c6df968bb9.0250. Стабильный выпуск ещё не готов. [Установка](installation.md).
 
 [English](../en/user-guide.md)
 
