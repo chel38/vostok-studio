@@ -4,7 +4,7 @@ Project author: chel38.
 
 [Русский](../ru/from-scratch.md) | [Contents](README.md) | [Versions](features.md)
 
-Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Feature status](features.md).
+Guide source version: 0.1.0-dev. Verified pre-release: [Preview 11](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.11), 00.01.6bb0c898b7ef.0254. Stable release is not yet ready. [Feature status](features.md).
 
 | Page | Components | Action |
 | --- | --- | --- |

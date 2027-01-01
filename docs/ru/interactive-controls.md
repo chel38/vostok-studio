@@ -2,7 +2,7 @@
 
 Автор проекта: chel38.
 
-Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
+Версия руководства: 0.1.0-dev (исходники). Проверенный предварительный выпуск: [Preview 11](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.11), 00.01.6bb0c898b7ef.0254. Стабильный выпуск ещё не готов. [Состояние возможностей](features.md).
 
 [English](../en/interactive-controls.md) | [Все разделы](README.md)
 
