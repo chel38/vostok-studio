@@ -4,7 +4,7 @@
 
 [English](../en/template-first.md) | [Оглавление](README.md) | [Версии](features.md)
 
-Версия: 0.1.0-dev, сборка разработки. Данная статья описывает проверенный [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10). [Состояние возможностей](features.md).
+Версия: 0.1.0-dev, сборка разработки. Данная статья описывает проверенный [Preview 11](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.11). [Состояние возможностей](features.md).
 
 Цель: настроить готовый макет и проверить переходы без программирования.
 

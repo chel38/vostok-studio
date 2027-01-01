@@ -1,6 +1,6 @@
 # Blueprint: logic without writing code
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/blueprint.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 11](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.11), 00.01.6bb0c898b7ef.0254. Stable release is not yet ready. [Русский](../ru/blueprint.md) | [Contents](README.md)
 
 **Verification status:** the Blueprint window is integrated in the local candidate. Core graph operations, preview and export were checked locally; Not every node has been fully checked yet.
 

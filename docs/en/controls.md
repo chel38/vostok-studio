@@ -1,6 +1,6 @@
 # Buttons, menus and switches
 
-Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 10](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.10), 00.01.974c3fabe5a3.0252. Stable release is not yet ready. [Русский](../ru/controls.md) | [Contents](README.md)
+Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [Preview 11](https://github.com/chel38/vostok-studio/releases/tag/v0.1.0-preview.11), 00.01.6bb0c898b7ef.0254. Stable release is not yet ready. [Русский](../ru/controls.md) | [Contents](README.md)
 
 Labels match the development interface. Repeated commands are listed in their windows; list rows repeat for each item. A visible command does not mean full acceptance. Examples and checks appear in linked chapters.
 
