@@ -31,22 +31,30 @@ Actual English-language development build. Further screenshots and full tutorial
 
 ## Project templates
 
-Choose a starter layout when creating a project.
+In **File → New project**, choose a blank canvas, one of eight built-in layouts or a saved custom template. The built-in layouts contain 14 pages.
 
-| Template | Layout contents |
-| --- | --- |
-| Blank project | Empty canvas |
-| Launcher starter | Main button, nickname field and news area |
-| News and updates | News card |
-| Server browser | Search and server cards |
-| Profile and settings | Nickname and language fields |
-| Showcase launcher | Three pages: Home, Features and About |
+| Layout | Pages | What to try |
+| --- | ---: | --- |
+| Mountain Pass | 1 | Edit the call sign on the glass panel and press Play |
+| Red Lighthouse | 1 | Browse five entries and open an article |
+| Shift | 1 | Choose a racing mode and toggle sound |
+| Thornbloom | 1 | Select a chapter from three illustrations |
+| Kvartal RP | 1 | Change language and volume, then save or reset session settings |
+| Barrio RP · SA-MP | 3 | Find a server, mark it as a favorite, enter a nickname and review the connection screen |
+| Volga · CRMP | 3 | Select components, start a download, cancel it and retry through verification |
+| Sunset Coast | 3 | Select a mode, switch profiles and review the launch summary |
 
-Template text and buttons are editable. Set navigation actions yourself. To reuse a layout, choose **Project → Save project as template…**. Use template export and import for sharing, and Update custom template pages to replace pages. See the practice course for a step-by-step example.
+**The demo runs locally.** Server details, player counts, file checks and game launch are simulated. The layouts do not contact servers, download files or start games. Selections made in the demo last until the window closes.
+
+To customize a button, select its layer and assign an action or edit its Blueprint handler. The three multi-page layouts already link to their destination pages. Replace sample data with your own, save the project and check both Preview and the exported EXE. Titles and illustrations are part of the artwork. When you edit a button caption, Studio draws the new text in the selected font.
+
+To reuse a layout, choose **Project → Save project as template…**. Use template export and import for sharing and Update custom template pages to replace pages. Projects saved from the previous catalog still open.
 
 ### Exchange templates and insert variables
 
 Choose **Project → Template text editor…**, select a template, page and item, edit its text and confirm. To change geometry, create a project from a template, edit the layout and update its template pages. Export supports JSON and ZIP; ZIP holds a single template file up to 64 MiB. Import adds a new local template. Use `{{ProjectName}}`, `{{TemplateName}}`, `{{PageName}}` in template text, then confirm substitution when creating a project.
+New layouts use smooth button states, page fade and timelines on applicable illustrations. Adjust effects in the inspector. When Windows animations are off, effects complete immediately. [Example and screenshots](template-first.md#animation-in-new-layouts).
+
 ## Add components
 
 1. Open **Components** from the left rail.
