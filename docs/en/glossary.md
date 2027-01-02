@@ -6,7 +6,7 @@ Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [
 |---|---|
 | Studio | Application used to make a launcher |
 | Launcher | Window for launching a game and related actions |
-| Project | Folder containing layout, assets and custom code |
+| Project | Folder containing layout, assets and visual logic |
 | Canvas | Area where a window is designed |
 | Component | A button, text, picture or other element |
 | Inspector | Panel showing selected element settings |
@@ -15,8 +15,7 @@ Project author: chel38. Guide source version: 0.1.0-dev. Verified pre-release: [
 | Preview | Check appearance without a full build |
 | EXE | Windows executable file |
 | API | Rules programs follow when exchanging requests |
-| SDK | Tools and rules for writing custom code |
-| C# | Programming language |
+| SDK | Tools required for building the launcher |
 | Blueprint | Connected blocks defining actions |
 | JSON / CSV | Data file formats, such as a server list |
 | IP and port | Server address and entry number |

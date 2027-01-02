@@ -96,6 +96,8 @@ Keep the chosen text color and request a translucent backing or allow a readable
 
 ![Keeping white text and proposing a readable backing](../images/contrast-advisor-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ## Launcher themes and shared colors
 
 Open the theme editor in the inspector. Light and dark themes are starting examples. Add custom themes, name them, choose the default and decide whether to remember the player's selection.
@@ -115,7 +117,11 @@ The palette tool takes two opaque colors: accent and background. It proposes nin
 
 ![Theme editor](../images/theme-editor-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ![Palette suggestions with selectable colors](../images/theme-palette-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ![Exported launcher: dark theme](../images/launcher-theme-dark.png)
 
@@ -163,6 +169,8 @@ Import your own SVG or PNG with its author and license. A `*.vicons.zip` pack co
 
 ![Icon styling controls](../images/icon-library-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ![Icons in an actual exported EXE](../images/icon-gallery-runtime.png)
 
 ## Video and audio
@@ -200,6 +208,8 @@ A single short event sound channel avoids overlap and rapid repetition. Each exc
 
 ![Component sound settings](../images/sound-editor-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ## Timeline and motion
 
 Select a component and open Timeline and motion. Choose a property track, enter a time in milliseconds and a value, then add a key. Give the next key a different time. Studio calculates the intermediate values. Drag a key along the track, copy and paste it at the playhead, zoom the timeline and add markers. The 50 ms snap helps align keys. Play, Pause and Stop preview the sample; the time slider shows any frame. Save, then verify the complete launcher in Preview.
@@ -216,11 +226,17 @@ Auto play runs the motion on page entry; Repeat starts from the beginning. Maxim
 
 ![Timeline](../images/motion-timeline-en.png)
 
+Actual Timeline playback was recorded on 2027-01-02 as GIF in both languages and the dark theme. In the [product repository](https://github.com/chel38/vostok-studio), after the documentation update, open README → Training projects → Timeline recording. Built-in help renders PNG; GIF requires separate viewer support.
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ## Pointer response
 
 In component properties, open Pointer response and light. Choose the response area (component or page), parallax depth, offset, rotation, tilt, scale, smoothing and return. Enable a dynamic highlight separately and set its color, radius and intensity. Move the pointer over the sample, then test the whole launcher in Preview. The highlight does not intercept clicks. Motion affects the visual layer rather than saved layout; the pointer outside the window is not tracked.
 
 ![Pointer response and light](../images/pointer-options-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ## Page transitions
 
@@ -228,11 +244,15 @@ In page properties, open Page transition. Choose fade, slide in one of four dire
 
 ![Page transition](../images/transition-options-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ## Custom cursor
 
 In page properties open Launcher cursor for a shared style, or Component cursor in component properties to set its hover pointer. Import PNG, a safe simple SVG or a single 32-bit CUR image. Images larger than 128×128 are resized. Enter the X and Y hotspot inside the frame and Apply. Up to 16 frames create animation with an interval of 80–1000 ms; use Up and Down to order frames. Move the pointer into the preview area. Standard cursor resets the pointer. Reduced motion uses the first frame. Windows cursor settings outside the launcher are unchanged.
 
 ![Launcher cursor](../images/cursor-editor-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ## Global styles and inheritance
 
@@ -270,3 +290,61 @@ Choose a pattern, set three colours, scale, detail and opacity. The seed number 
 ![Materials in the exported launcher](../images/procedural-launcher.png)
 
 When motion is disabled, patterns remain still. The launcher limits animation to 12 procedural materials per page; extra materials remain still. Import normal images for photographs.
+
+## Initial component dimensions
+
+Double-click a component in the palette to add it, then select it on the canvas. The Inspector shows its size and applicable properties. These are initial values in layout units; ready-made templates may override them. Font size, corner radius and border apply only to components that support them.
+
+| Component | Width × height | Font | Radius | Border |
+| --- | --- | --- | --- | --- |
+| List (`component.choice-list`) | 230 × 160 | 14 | 6 | 0 |
+| Tabs (`component.tabs`) | 320 × 58 | 14 | 6 | 0 |
+| Menu (`component.menu`) | 180 × 180 | 14 | 6 | 0 |
+| Table (`component.table`) | 360 × 180 | 14 | 6 | 0 |
+| Chart (`component.chart`) | 320 × 180 | 14 | 6 | 0 |
+| Video (`component.video`) | 400 × 225 | 14 | 6 | 0 |
+| Audio (`component.audio`) | 280 × 64 | 14 | 6 | 0 |
+| Text (`component.text`) | 180 × 32 | 16 | 0 | 0 |
+| Heading (`component.heading`) | 320 × 48 | 30 | 0 | 0 |
+| Button (`component.button`) | 160 × 44 | 15 | 4 | 0 |
+| Rectangle (`component.rectangle`) | 160 × 100 | 16 | 0 | 1 |
+| Ellipse (`component.ellipse`) | 96 × 96 | 16 | 0 | 1 |
+| Line (`component.line`) | 180 × 40 | 16 | 0 | 2 |
+| Polyline (`component.polyline`) | 180 × 100 | 16 | 0 | 2 |
+| Bézier curve (`component.vector`) | 180 × 100 | 16 | 0 | 3 |
+| Polygon (`component.polygon`) | 120 × 100 | 16 | 0 | 2 |
+| Image (`component.image`) | 240 × 160 | 16 | 0 | 0 |
+| Panel (`component.panel`) | 320 × 200 | 16 | 0 | 1 |
+| Progress bar (`component.progress`) | 240 × 24 | 16 | 0 | 1 |
+| Input field (`component.input`) | 240 × 42 | 15 | 4 | 1 |
+| Checkbox (`component.toggle`) | 220 × 42 | 16 | 4 | 1 |
+| Slider (`component.slider`) | 240 × 36 | 16 | 4 | 1 |
+
+### Using the components
+
+| Component | Purpose | Configure and verify |
+| --- | --- | --- |
+| List | Server or news list | Add manual rows or bind a source array; configure empty state. |
+| Tabs | Tab selectors | Add options and an initial selection; compare behavior in Preview. |
+| Menu | Navigation menu | Set entries and their actions; check selection and navigation. |
+| Table | Data rows and columns | Configure headings and rows; test narrow width. |
+| Chart | Comparison of numerical values | Add labels and numeric values; check range and legibility. |
+| Video | Video in the layout | Choose a local resource, playback mode and fallback image. |
+| Audio | Local audio control | Choose a media library resource; configure volume and playback. |
+| Text | Short caption or server status | Set typography, color and text; optionally bind a source string. |
+| Heading | Page heading | Set font size, color and alignment; check wrapping in a narrow window. |
+| Button | Command or navigation | Set caption, appearance, state and click action; test navigation. |
+| Rectangle | Backing or frame | Set color/gradient, border, opacity, radius and dimensions. |
+| Ellipse | Round indicator | Use equal width and height for a circle; configure fill and border. |
+| Line | Divider | Choose stroke color and width; configure endpoints. |
+| Polyline | Polyline | Configure points and stroke width; check shape bounds. |
+| Bézier curve | Custom vector path | Use vector point tools; check scale and shape. |
+| Polygon | Closed shape | Set points, fill and stroke; check corners. |
+| Image | Logo or illustration | Select a library image, fit or cover mode, and check clipping. |
+| Panel | Container for multiple objects | Configure layout mode, spacing, clipping and child items. |
+| Progress bar | Numeric indicator, 0–100 | Set a training value of 50; bind a number or update it with Blueprint. |
+| Input field | Nickname or other text field | Set hint and input rules; check valid and invalid input. |
+| Checkbox | Settings checkbox | Choose initial state and caption; connect its change event in Blueprint. |
+| Slider | Numeric setting | Set minimum, maximum, step and initial value; check extremes. |
+
+[Interactive components](interactive-controls.md) | [Command reference](controls.md)

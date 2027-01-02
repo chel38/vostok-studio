@@ -65,7 +65,7 @@ A module is a portable `.vmodule` file. It can contain reusable components and a
 
 When importing a function, enter a prefix to avoid matching existing names. For example, `calculate` becomes `sample_calculate`. Choose a different prefix when adding it again. Undo restores both the library and graph. Adding a file does not download or launch anything. Configure file and game actions separately in the target project.
 
-Portable calculations, text, conditions, local function variables and notifications are supported. Arbitrary C#, passwords, a previous project's service API references or file references, third-party DLLs and automatic events are not transferred. Copy the full project when its data sources, media and code are needed. Legacy `.vcomponent` files can be reviewed and imported in the same way; they do not carry author or version metadata.
+Portable calculations, text, conditions, local function variables and notifications are supported. Arbitrary C#, passwords, a previous project's service API references or file references, third-party DLLs and automatic events are not transferred. Copy the full project when its data sources and media are needed. Legacy `.vcomponent` files can be reviewed and imported in the same way; they do not carry author or version metadata.
 
 ![Creating the module file](../images/portable-module-export-en.png)
 
@@ -91,6 +91,26 @@ In **File → New project**, choose a blank canvas, one of eight built-in layout
 **The demo runs locally.** Server details, player counts, file checks and game launch are simulated. The layouts do not contact servers, download files or start games. Selections made in the demo last until the window closes.
 
 To customize a button, select its layer and assign an action or edit its Blueprint handler. The three multi-page layouts already link to their destination pages. Replace sample data with your own, save the project and check both Preview and the exported EXE. Titles and illustrations are part of the artwork. When you edit a button caption, Studio draws the new text in the selected font.
+
+### Actual captures of the eight layouts
+
+Captures 2027-01-02, standalone training EXEs built locally from Preview 11 source, without external game connection. RU is 1280×720, EN is 960×540. Branding remains part of the authored artwork.
+
+![Pass](../images/preview11-gallery-pass-en.png)
+
+![Ginger Beacon](../images/preview11-gallery-beacon-en.png)
+
+![Shift](../images/preview11-gallery-shift-en.png)
+
+![Thorn Bloom](../images/preview11-gallery-thorn-en.png)
+
+![Block RP](../images/preview11-gallery-block-en.png)
+
+![Barrio RP · SA-MP](../images/preview11-gallery-barrio-en.png)
+
+![Volga · CRMP](../images/preview11-gallery-volga-en.png)
+
+![Sunset Coast](../images/preview11-gallery-vice-en.png)
 
 ### Animation in new layouts
 

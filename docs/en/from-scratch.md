@@ -41,11 +41,7 @@ Save the project at each checkpoint. Do not include keys or passwords in trainin
 
 Add the On start event and connect its flow output to Branch. Add a Boolean value, enable True, and connect it to the condition input. Add two Set text nodes: in both select Settings and the Waiting heading. Connect the True and False branches to the respective actions. Add two Text values, `Blueprint ready` and `Blueprint error`, and connect them to the text inputs. Validate, save, open Blueprint Preview and navigate to Settings. With True disabled, expect the second caption; when enabled, expect the first. To check with a particular button, replace On start with Component clicked for that button.
 
-```text
-On start → Branch ── true ──→ Set text ← Blueprint ready
-           ↑      false ─→ Set text ← Blueprint error
-      True / False
-```
+![Training graph that changes text](../images/preview11-diagram-from-scratch-en.png)
 
 ![Actual training project graph](../images/learning-route-graph-en.png)
 

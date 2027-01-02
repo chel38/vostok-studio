@@ -113,7 +113,7 @@ Add a Package transfer progress source with location current. Bind /percent to a
 
 ![Verified files](../images/package-launcher-ready-en.png)
 
-Use /verified together with server selection and nickname so the game starts only after verification. Blueprint supports Verify files without replacement, Download files, Verify and repair, and Cancel file operation. Connect success and failure branches to update button text, change page or show errors. SDK 1.6 offers the same result through `RequestEffectResultAsync(LauncherEffect.CheckIntegrity, cancellationToken)` and status through `ILauncherPackageStatus`.
+Use /verified together with server selection and nickname so the game starts only after verification. Blueprint supports Verify files without replacement, Download files, Verify and repair, and Cancel file operation. Connect success and failure branches to update button text, change page or show errors.
 
 ![Successful Blueprint branch in separate EXE](../images/package-launcher-blueprint-en.png)
 

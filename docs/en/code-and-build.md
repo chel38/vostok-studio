@@ -6,13 +6,11 @@ Guide source version: 0.1.0-dev. Verified pre-release: [Preview 11](https://gith
 
 [Русский](../ru/code-and-build.md) | [Manual](README.md)
 
-```text
-Visual layout + Blueprint → Preview → EXE build → Installer
-```
+![Launcher build stages](../images/preview11-diagram-code-and-build-en.png)
 
 ## Preview without building
 
-Save the layout and choose **File → Preview saved layout…**. A separate window opens with the launcher appearance, progress bars and page navigation. Preview requires the .NET 10 Desktop Runtime. User C# is not loaded or compiled and external actions are disabled. After editing in Studio, save the layout, close the preview window and open it again.
+Save the layout and choose **File → Preview saved layout…**. A separate window opens with the launcher appearance, progress bars and page navigation. Preview requires the .NET 10 Desktop Runtime. External actions are disabled in this mode. After editing in Studio, save the layout, close the preview window and open it again.
 ## Build a first EXE
 
 1. Install the .NET 10 SDK x64, version `10.0.405` or a later patch in the same `10.0.4xx` feature band. Running the application requires the .NET 10 Desktop Runtime.
@@ -43,7 +41,7 @@ Existing source files are preserved; legacy scripts may execute in a separately 
 
 | Setting | Result |
 | --- | --- |
-| Source project off | app contains the EXE, resources and required compiled libraries. No C# source is delivered. |
+| Source project off | app contains the EXE, resources and required compiled libraries. The authored project is omitted. |
 | Source project on | The same app plus a separate source folder: pages, Blueprint, saved visual project data, generated IDs and compiled libraries. |
 
 README.txt in source contains the rebuild command for the .NET 10 SDK x64. Studio source is not included in the exported launcher project. Compiled libraries are separate dependencies; executable code cannot be made absolutely impossible to inspect or decompile. Never include passwords or private keys in launcher code.
@@ -94,7 +92,7 @@ Lite is not a guaranteed speedup. Measurements depend on project complexity and 
 1. Open Launcher variants and select a preset or add a custom variant.
 2. Set an independent product name, EXE name, publisher, version, theme, default server or window dimensions. Empty values inherit the common settings. Overriding dimensions retains the base's other window settings.
 3. Select a page, component and property, for example color `#FFD43B`, new text or size. Apply the property. Select images and media from the project library. Reset a listed component override to inherit it again.
-4. Preview the variant or compare it side by side with the base. Safe preview never starts custom C# or external actions. Build an EXE to verify complete behavior.
+4. Preview the variant or compare it side by side with the base. External actions are disabled in safe preview. Build an EXE to verify complete behavior.
 5. Save variants and the project. Select one or multiple variants in the build window. Each output has its own folder, executable, version metadata, identity and checksums; the base project is preserved.
 
 ![Variant configuration](../images/variant-editor-en.png)
