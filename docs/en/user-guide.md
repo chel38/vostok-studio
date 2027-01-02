@@ -130,7 +130,7 @@ Choose **Tools → Launcher window** to set the window size and frame. **Start f
 
 ## Blueprint
 
-Open a saved project and choose **Tools → Blueprint…**. Find and add a node, then connect compatible ports; right-click a port to disconnect it. **Save** applies the graph to the open project; save the project afterwards. **File → Blueprint preview…** previews the saved graph: F5 resumes execution and closing the preview opens the trace. Preview does not compile user C# or grant external effects. Full acceptance of every node and physical device is pending.
+Open a saved project and choose **Tools → Blueprint…**. Find and add a node, then connect compatible ports; right-click a port to disconnect it. **Save** applies the graph to the open project; save the project afterwards. **File → Blueprint preview…** previews the saved graph: F5 resumes execution and closing the preview opens the trace. Preview does not grant external effects. Full acceptance of every node and physical device is pending.
 
 ## Settings, themes, language
 

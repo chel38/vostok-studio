@@ -35,3 +35,11 @@ Test the file in Video and audio library. A filename extension does not guarante
 
 
 X-Ray samples 25 points, not a complete pixel map. Contrast is approximate. GPU counters are unavailable. The training RP project does not start a real game; fixture states and adapter do not grant external effects.
+
+## Outdated start screen wording
+
+Preview 11 still mentions the C# editor on the start screen and in the About dialog. The editor was retired from the release. For new projects use the Design and Blueprint tabs. When opening a legacy project, preserve a backup and migrate logic using visual blocks.
+
+## Layout appearance after language changes and resizing
+
+Standalone gallery EXEs in the current Preview 11 verification build switch language and size, although automated action checks cannot establish perfect appearance. EN at 960×540 shows rectangular text backings, remnants of earlier captions and some truncated labels; dark areas cover parts of the illustrations in Thorn Bloom. Barrio RP rows can show overlapping counts and labels. Before distributing your launcher, inspect each size and language and adjust text dimensions, placement and background if needed. [Actual gallery captures](template-first.md).

@@ -49,7 +49,7 @@ Add source status of kind local-json, path status.json, required field players=N
 | `Unavailable` | File missing, connection failed or HTTP response unsupported |
 | `Timeout` | Read or request exceeded its deadline |
 
-Caller cancellation via `CancellationToken` propagates. [Scalar visual bindings](interactive-controls.md) are available for text, checkbox, slider and progress. Read retries and caching are available. Data submission and account authorization are separate integrations.
+[Scalar visual bindings](interactive-controls.md) are available for text, checkbox, slider and progress. Read retries and caching are available. Data submission and account authorization are separate integrations.
 
 ## Multiple properties from one source
 
@@ -66,6 +66,8 @@ Caller cancellation via `CancellationToken` propagates. [Scalar visual bindings]
 For example, `players` with a number format and prefix `Players: ` displays `Players: 1,234.5` in English. `progress` updates the bar to 75%. `active` must be a true Boolean, not a string. Colors use HEX. An incompatible value uses the configured fallback; without one, the original appearance or value is restored. A numeric fallback uses the same multiplier and offset.
 
 ![Property binding and sample test](../images/typed-binding-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ## Data-driven list, table and chart
 
@@ -88,6 +90,8 @@ Add a list, menu, tabs, table or chart. Open **Dynamic data rows**. Set the sour
 Choose icons from the local library and assign them to keys manually. Image URLs from responses are never downloaded automatically. The sample test shows the number of rows and first values. The exported launcher reads only authorized sources. For CSV, use `$` and column names.
 
 ![Dynamic rows editor](../images/dynamic-rows-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ![Live data in the launcher](../images/typed-data-preview.png)
 
@@ -149,11 +153,19 @@ This is not a successful result. Its status explains the cause: schema, service 
 
 ![Required field configuration](../images/data-mapping-schema-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
+
 ![Pick a field from an actual response](../images/data-mapping-field-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 ![Configured visual binding](../images/data-mapping-binding-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
+
 ![List mapping](../images/data-mapping-rows-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 Dotted paths (`status.players`) and slash paths work together. `/news.title` is the exact key `news.title`; `news.title` is the nested field `title` under `news`. Slash and tilde characters in keys are escaped automatically.
 
@@ -211,11 +223,17 @@ RSS and Atom are feed addresses a site publishes for news. The launcher reads a 
 
 ![Feed test](../images/news-source-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
+
 ![Card setup](../images/news-rows-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 ![Standalone launcher: initial news](../images/news-launcher-initial-en.png)
 
 ![Standalone launcher: updated news](../images/news-launcher-updated-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 ### WebSocket
 

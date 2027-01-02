@@ -60,3 +60,5 @@ Create a separate page with the background, menu and shared elements. It must no
 A list can automatically display site titles, descriptions, dates, approved images and links. [Connect the source](data-sources.md).
 
 ![Cards in EXE](../images/news-launcher-updated-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.

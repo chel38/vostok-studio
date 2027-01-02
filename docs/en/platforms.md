@@ -56,15 +56,16 @@ Fields: `{host}` is IP/hostname, `{port}` is game port, `{endpoint}` is address 
 
 ## Test launch without a game
 
-For a practice test, create a profile named `fixture`, EXE `where.exe`, empty file list, argument `/?` on one line, status query disabled, nickname required. This is a Windows system utility requiring no game. Add a button and the file `src/PlatformFeedback.cs`:
-
-[Build the EXE](code-and-build.md), start it and choose the system utility directory (usually `C:\Windows\System32`). Click the button and review the displayed EXE and arguments. `where.exe` starts only after confirmation. The button displays `Success` when the process starts or `Denied` when permission is refused. The script handles every button, so use a separate test layout.
+1. In Platform profiles create a training profile `fixture`. Choose a custom launch method, EXE `where.exe`, an empty required file list, argument `/?`, and disable server queries. This is a Windows system utility; no game is required.
+2. Add a launch button to a new page and open Blueprint. Add Component clicked for that button and Launch client using the `fixture` profile. Connect the action to the launch node input.
+3. Connect address, port and nickname values `127.0.0.1`, `7777` and `Practice_01` using Text, Number and Text nodes. Connect success and failure branches to notifications; validate the graph and save.
+4. [Build the EXE](code-and-build.md), launch it and choose the system utility folder (usually `C:\Windows\System32`). Click the button and review the EXE name and arguments in confirmation. `where.exe` runs after approval; refusal should trigger the failure branch. Use a separate training project.
 
 ## Query status
 
-In a script with profile ID `samp` and protocol `samp`, call `QueryPlatformAsync("samp", new PlatformEndpoint(host, port), token)`. Querying requires a separate permission at launch. `Success` contains the server name, player count and capacity in `Status`. An exceeded deadline returns `Timeout`, refusal returns `Denied`, invalid input returns `InvalidRequest`, and another failure returns `Failed`.
+Add Query server in Blueprint, select the `samp` profile, then connect a text address and numeric port for your authorized server. Connect name and player count to Set text nodes (convert the number to text first), and failure to a notification. Queries need player permission in the finished EXE. `Success` means status received, `Timeout` means the time elapsed, `Denied` means refused, `InvalidRequest` means invalid input, and `Failed` means another error.
 
-`LaunchPlatformAsync` validates required files and confirms each launch. `Success` means the process started. `ManualConnectionRequired` means the client opened and the player joins manually in the game menu. `Unsupported` means the operation is not offered. Additional protocols and actual game-client acceptance remain under development.  [Data sources](data-sources.md) support configurable HTTPS/JSON and CSV.
+Launch client checks required files and requests consent. `Success` indicates process startup. `ManualConnectionRequired` means the client opened and the player must use its game menu to connect manually. `Unsupported` indicates an unavailable operation. Real clients and protocols need separate checks. [Data sources](data-sources.md) support HTTP/HTTPS, JSON and CSV.
 
 ## Server directory and nickname without code
 
@@ -76,15 +77,21 @@ In a script with profile ID `samp` and protocol `samp`, call `QueryPlatformAsync
 
 ![Server directory](../images/server-directory-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
+
 ![Design with a shared directory](../images/server-directory-design-en.png)
 
 ![Example launcher with selected server](../images/server-directory-runtime-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 ## Installed game inspection
 
 Open file verification in the platform editor. Additional verification is disabled by default. When enabled, enter an EXE version prefix, relative names of selected files and expected SHA-256 hashes. Choose whether a mismatch warns or blocks launch. The test button lets the author select a test folder and view the result without opening the game. Test folders are not saved to the project. Missing mandatory launch files block launch regardless of optional verification. Matching versions or hashes do not establish ownership. Ownership checks require an authorized official service.
 
 ![File inspection result](../images/platform-verify-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 ## FiveM: public server status
 

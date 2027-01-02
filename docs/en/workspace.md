@@ -196,11 +196,11 @@ The last 120 samples are retained. Save samples writes a CSV at the chosen path;
 
 Version: 0.1.0-dev. Status: local history, branch, comparison and restoration checks passed; final acceptance is pending.
 
-Choose “Project Time Machine” from the project menu. This separate history storage captures pages, settings, used assets and the project's C# source. Identical files are stored once. Repositories, access keys and unrelated files are not copied. Checkpoints never send anything online.
+Choose “Project Time Machine” from the project menu. This separate history storage captures pages, settings, used assets and saved legacy project files, if present. Identical files are stored once. Repositories, access keys and unrelated files are not copied. Checkpoints never send anything online.
 
 1. Enter a checkpoint name and optional description. Select “Save checkpoint”.
 2. Change the launcher and save a second checkpoint. Select the first in the version graph and the second in “Compare against version”. Select “Show changes”.
-3. “Side-by-side Preview” opens both saved variants. This is safe preview, not execution of a game or custom C#.
+3. “Side-by-side Preview” opens both saved variants. This is safe preview, with no game execution.
 4. Select an earlier checkpoint and “Create branch”. Choose a name and a parent folder. Studio creates a new subfolder; the original project remains unchanged. Select the branch on the left and “Open branch” to switch.
 
 ![Version graph, branches and comparison](../images/time-machine-compare-en.png)

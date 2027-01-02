@@ -33,11 +33,7 @@ Select Validate logic to see the number of detected problems. A red badge on a b
 
 Create a training project with a button and save it. Open Blueprint from Tools. Choose the button event, then add a condition and actions from the available list. Connect the event output to the condition input, connect the true branch to a success action and the other to error handling. Save and run the Blueprint preview. Use fixture values instead of a live server address.
 
-```text
-Button click → Condition
-                 ├─ Yes → Action
-                 └─ No  → Show a message
-```
+![Two branches of a condition](../images/preview11-diagram-blueprint-en.png)
 
 ![Execution trace](../images/blueprint-trace-dark-en.png)
 
@@ -72,9 +68,15 @@ Add a Function node, supply a name, then open Inputs and outputs. Define up to e
 
 ![Function parameters](../images/blueprint-signature-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ![States](../images/application-state-editor-en.png)
 
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
+
 ![Notification settings](../images/notification-editor-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source.
 
 ![Installation state](../images/launcher-state-install-en.png)
 
@@ -130,6 +132,8 @@ The field-read node uses a permitted source by ID, including HTTP/HTTPS, JSON/CS
 Read source field, Read source number and Read source boolean share source and field selection, a field picker from the tested response, and separate success/failure outputs. Connect a number to progress, a boolean to a toggle or condition. A wrong type follows the failure branch. Additional outputs: HTTP status with a separate presence flag, failure reason, attempts, elapsed read time and cache flag. Use the value after success; zero or false on failure is not a received value. Port captions are localized; connection IDs remain unchanged.
 
 ![Numeric node and response status](../images/data-mapping-blueprint-en.png)
+
+Capture 2027-01-02, EN, dark theme; local 0.1.0-dev verification build from Preview 11 source, fixture data.
 
 [Configure and test a source](data-sources.md).
 
